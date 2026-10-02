@@ -1,0 +1,2 @@
+# 本项目只使用 Python 标准库（argparse、importlib、threading、time、tkinter 等），
+# 无需额外安装第三方依赖。保留本文件是为了满足提交结构要求。
