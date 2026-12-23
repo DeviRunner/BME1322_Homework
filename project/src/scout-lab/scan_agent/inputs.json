@@ -1,0 +1,292 @@
+[
+ {
+  "location": "abc_eval/data/ixi/T1/IXI506.nii.gz",
+  "sha256": "3f69441e06f1dda09be88721439e8b04be36a25b41f74e4dd7da6836825f81b2",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI413.nii.gz",
+  "sha256": "fd7fe6af88ebba1f5ccff6d51e365c81937561885b0b19a4afff58ebd11dbc53",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI140.nii.gz",
+  "sha256": "df6c333e699f8ccda35d5c669f03d5e73ccb0ce29b7cc0e1a81eb6c407b758a8",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI086.nii.gz",
+  "sha256": "07a11da57b9aca098ab92d90788f27161dac40ea0f137b1796eb2551a4864137",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI091.nii.gz",
+  "sha256": "d8076ba458520157c6742dc585c7d9be0b7fa680121a9a621da371937553bd1c",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI066.nii.gz",
+  "sha256": "c97608d97f60840e6aa460331582188dd9a9c851f43ff14d2464fcb127906055",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI265.nii.gz",
+  "sha256": "317faf612b8e8a4e319fe3ec67404561b928ea9090fc23d1da20ce0900257950",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI409.nii.gz",
+  "sha256": "a700a1f8d091d0aa570b70837b755e1e430e62386203f5367f97ab1582b5b83f",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI393.nii.gz",
+  "sha256": "34115838544e8355f79f46eca16ac1f0f329c3eddf2a8162995a34b9810b08c7",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI117.nii.gz",
+  "sha256": "e1df758fd6fdbc63b863630e1f8d093b026202f3aff7c204d145caf7317e41b6",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI076.nii.gz",
+  "sha256": "e9f8ea4e9bbcfc6a361f4ca55db523155728ec11f359a1fa689ab6a5db76bb96",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI078.nii.gz",
+  "sha256": "4ccd0a5ad89cdc6a5166207ee28ac9521116a07e98f144b8858798616706b7d4",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI252.nii.gz",
+  "sha256": "301f6b0f9088f689a9a63b399c492045d2f8c4393c480d4a9fda9ee0a3777be1",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI354.nii.gz",
+  "sha256": "f8dfd174b5d3326e96a7e5b1113b46c3e028ceb83db08a8ec21cd113fe80172f",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI329.nii.gz",
+  "sha256": "81dbd691b9961e9059e4ab55a0bf8132557a90480031b6fb002f5a5d188a2649",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI386.nii.gz",
+  "sha256": "a1aea675747e6e1a615ea145c5a3a049dd088c0bf5effc2a034ea15bd570c177",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI258.nii.gz",
+  "sha256": "ec9498d31e3cfc69c36f09a0074025f48523ec97447a234ac4fec62ef215266b",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI276.nii.gz",
+  "sha256": "0ae8d42ca0cdcb73f3757fd33958f13c98e6aa0b1b1ffc506b9f4e937a209b2e",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI453.nii.gz",
+  "sha256": "6784006d0e40e712a5f7fe89749b131ac3ab91adc6c2fbefbbf18416fb14eade",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI259.nii.gz",
+  "sha256": "14d9eb516286bfe512a2511f64926f0a01eb3955a9470920eac1befe9ff52cbd",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI257.nii.gz",
+  "sha256": "f8b7bd42fd1821e303605151a64f9839b0c0fde3975b60636bacc23d7334a2aa",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI274.nii.gz",
+  "sha256": "3d4a391b76255b494050f3f8192a9a6ecf668579aa53fe4056b7e57982209b8b",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI296.nii.gz",
+  "sha256": "e3f520f3963e0246198ff00cf3174b324a2e33978c809c4fe39a56a8aea8eda0",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI444.nii.gz",
+  "sha256": "5ba0cba1f74da01e63252667357392cc85300e74bb99ad59667f8654e93d7bd0",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI442.nii.gz",
+  "sha256": "5e1cdd67c5b729258058074695838284ce3baf32482a1dae75aa95ba87603556",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI434.nii.gz",
+  "sha256": "e4abacbea43f414dd3eb71b6d5edd78c886ce99a80382a048e5d8dabec5fce2b",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI435.nii.gz",
+  "sha256": "6e597172aec935254261f892b3703b7302f465cf667ed0a0347ddbbabca9e03e",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI473.nii.gz",
+  "sha256": "631666b278b901ab1b844728b935235ed046afb17be9fcc68aeaf32b4a50c67b",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI345.nii.gz",
+  "sha256": "51e7bc76aae4110ad9de59a978768b0ee2283796e99ddcec94a4ad17edd50b35",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI478.nii.gz",
+  "sha256": "556ad86b582bd839375225b675556fce38a3e83c69c633b17d1aa1495beca398",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI477.nii.gz",
+  "sha256": "34e5f8b216431bbbea4fa9aa507d2adf37f6948fff5da5f8887e402d0742ec2f",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI470.nii.gz",
+  "sha256": "ac139f677842eb656acef37792d79fc0ecd4520977db88f08b091739be43fbb8",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI474.nii.gz",
+  "sha256": "dfb395b0982d8dbe87585745c1b4dbf181c3f1c46bcd07bdcf2ee92c03f1d9b4",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI340.nii.gz",
+  "sha256": "40bb9fc292826915b194c8fa55be74610a3c88f0f5b2899ddb635c208526e72b",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI464.nii.gz",
+  "sha256": "d1247546f980752ac683c02fe847af7fb14b0d921e7d0892bd961b1200d0b3ad",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ixi/T1/IXI476.nii.gz",
+  "sha256": "5e0933385ee3d4cb0cf2f4049624de36093802aa51a972855d47e928b45464d2",
+  "source": "ixi"
+ },
+ {
+  "location": "abc_eval/data/ds001168/T1/LEI01.nii.gz",
+  "sha256": "227c428bb570f6c997f59226b7279823cda1f33c47f00949c6f6f93052194470",
+  "source": "leipzig"
+ },
+ {
+  "location": "abc_eval/data/ds001168/T1/LEI02.nii.gz",
+  "sha256": "0fde61583094e7b9466323196e29ed519e40f4f14bf84ab3d6d4cbabd3de5f49",
+  "source": "leipzig"
+ },
+ {
+  "location": "abc_eval/data/ds001168/T1/LEI03.nii.gz",
+  "sha256": "66f0b845ca4c890fb7cc2df33afd9951682e1d65110fdeb890cea96e677eb1b2",
+  "source": "leipzig"
+ },
+ {
+  "location": "abc_eval/data/ds001168/T1/LEI04.nii.gz",
+  "sha256": "b7a49c83379c0754bacde70ad5f8fcef4b9ac7534d2d33bf3c4efbaa1330d656",
+  "source": "leipzig"
+ },
+ {
+  "location": "abc_eval/data/ds001168/T1/LEI05.nii.gz",
+  "sha256": "f0485f622324c431dad335443633e71c08336c82ba0508d98f2818cc6e2e151d",
+  "source": "leipzig"
+ },
+ {
+  "location": "abc_eval/data/ds001168/T1/LEI06.nii.gz",
+  "sha256": "5b33ef561d95e4ae57cc99e2eaea36a77684788b855343bd7f73a49384af9046",
+  "source": "leipzig"
+ },
+ {
+  "location": "abc_eval/data/ds001168/T1/LEI07.nii.gz",
+  "sha256": "cd56e901717c35f19805f776d51387805f697466b6563347c86771c4f61a246c",
+  "source": "leipzig"
+ },
+ {
+  "location": "abc_eval/data/ds001168/T1/LEI08.nii.gz",
+  "sha256": "f048d04ed74680dda720cbdde2c6bfdbaefccb3432e9863205cad7896ea3b5dd",
+  "source": "leipzig"
+ },
+ {
+  "location": "abc_eval/data/ds001168/T1/LEI09.nii.gz",
+  "sha256": "4bbdf5589a7143b3da06d46a0e23233f58a1139554b5270413e5aeaba7afc06a",
+  "source": "leipzig"
+ },
+ {
+  "location": "abc_eval/data/ds001168/T1/LEI10.nii.gz",
+  "sha256": "fc4f02e2fc4ec3c7595ba6740a198807cf1420548a763cbee5615cdff6ce34b1",
+  "source": "leipzig"
+ },
+ {
+  "location": "abc_eval/data/ds001168/T1/LEI11.nii.gz",
+  "sha256": "f27615f025dab370f29e79bb70c03f93a4a4a7b47abb8cc3a07f568ec5452a9e",
+  "source": "leipzig"
+ },
+ {
+  "location": "abc_eval/data/ds001168/T1/LEI12.nii.gz",
+  "sha256": "7ea88f35ded80b71897f25011e5a4e699249b5fb514bb1009cda6c65b6c38f93",
+  "source": "leipzig"
+ },
+ {
+  "location": "abc_eval/data/ds001168/T1/LEI13.nii.gz",
+  "sha256": "8028c940e4e5d9b956180e7cebf87a177042c788463e276af38b3322aa8f42f9",
+  "source": "leipzig"
+ },
+ {
+  "location": "abc_eval/data/ds001168/T1/LEI14.nii.gz",
+  "sha256": "c4c71fc869fe72a554f361c7e59f78078d5eb18066e1008fea66106f03782380",
+  "source": "leipzig"
+ },
+ {
+  "location": "abc_eval/data/ds001168/T1/LEI15.nii.gz",
+  "sha256": "a4bdaa40f8fc68e68b5b69503ced161f07cae3f81c9e10d7bf79ce13c4212905",
+  "source": "leipzig"
+ },
+ {
+  "location": "abc_eval/data/ds001168/T1/LEI16.nii.gz",
+  "sha256": "ecc4fd26c5e34a45681d12d6314eb4c0e18c48f96083151828f34f55be50c3e0",
+  "source": "leipzig"
+ },
+ {
+  "location": "abc_eval/data/ds001168/T1/LEI17.nii.gz",
+  "sha256": "1c720f736c5a54cc02a8dbaad6f9f45352f26cd36167d6a96e2dabcf5dd67dfd",
+  "source": "leipzig"
+ },
+ {
+  "location": "abc_eval/data/ds001168/T1/LEI18.nii.gz",
+  "sha256": "e94aaf37a821e5133f10ec3627572f099f3d104d5b1fd795863c26b849f63ee8",
+  "source": "leipzig"
+ },
+ {
+  "location": "abc_eval/data/ds001168/T1/LEI19.nii.gz",
+  "sha256": "2effa62464996916eb8b236f9c6205d7208369b91c4bc12d5cd7bec16881407c",
+  "source": "leipzig"
+ },
+ {
+  "location": "abc_eval/data/ds001168/T1/LEI20.nii.gz",
+  "sha256": "1c99e357920c968aa3a3fa8e57cbabf1bb6dfc9690c9d157a2fe02dea0d6c3cc",
+  "source": "leipzig"
+ },
+ {
+  "location": "abc_eval/data/ds001168/T1/LEI21.nii.gz",
+  "sha256": "b0c219d89ae091641463ac8f0f3b95926cfb241b72ea491457605f8ed1978ba9",
+  "source": "leipzig"
+ },
+ {
+  "location": "abc_eval/data/ds001168/T1/LEI22.nii.gz",
+  "sha256": "a2d75d101044c3471795fa8b9912410af8e334cfe7ea0859a118f686a6069c36",
+  "source": "leipzig"
+ }
+]

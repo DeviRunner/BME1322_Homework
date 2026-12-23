@@ -1,0 +1,1342 @@
+{
+  "study": "Retrospective. Acquired NIfTI geometry is a proxy for operational practice, not verified manual placement.",
+  "cohorts": {
+    "NFBS": 125,
+    "LHSCPD": 40,
+    "SNSX": 20
+  },
+  "views": {
+    "NFBS": "sagittal",
+    "LHSCPD": "axial",
+    "SNSX": "sagittal"
+  },
+  "seed": "BME1332-acquired-grid-20261220-v1",
+  "participants": [
+    {
+      "id": "A00028185",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00028185.nii.gz",
+      "sha": "de0a5e82647d5c7ca10c1dfd907d47d464351b4c0fe495c1a98fef87912f998e",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00028352",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00028352.nii.gz",
+      "sha": "ea116d8d3db341e7c89d3682722c943088f3f376c180d30ebdb57904d7a5fa26",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00032875",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00032875.nii.gz",
+      "sha": "55f25340502779423a02ffcfa74840f0f99d91c0ec954273c9777f1195bac99b",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00033747",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00033747.nii.gz",
+      "sha": "053b03683ffdad10a48f3649969247e9726beed669a0f96fd7307c8c39706577",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00034854",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00034854.nii.gz",
+      "sha": "1d96e8c275c4a2aa4e7be6fa85769e275f025109b39c94aad4b2bb79a07bd325",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00035072",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00035072.nii.gz",
+      "sha": "4039b39375ece7cff67ee270676fd101afd24128235ac7d28d41c4f76d6a65c5",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00035827",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00035827.nii.gz",
+      "sha": "7e9ebbaa0c1631c9476abe6df40efdeb1aa35b80c89e811fd2611b099c929e81",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00035840",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00035840.nii.gz",
+      "sha": "3e6dee112a380b9416a6e1ee767378ad9e80fac825106d31922a5e2a940cf76c",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00037112",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00037112.nii.gz",
+      "sha": "5ddfe01d3adf914bc61aabc2d05f20da67b6232f12504e924178f14b220e5011",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00037511",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00037511.nii.gz",
+      "sha": "1d2dcc77e9e45d8239d4342b34f8ae2adfa22de98c15b9efc0b7ea5b6700d32a",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00037848",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00037848.nii.gz",
+      "sha": "ccbb69bd5b49abc041fe3ea589c3085e09525d206989500717216c813fc174b3",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00038642",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00038642.nii.gz",
+      "sha": "ae907810e68cde0db79c925b91b732de24815d7c60f550c9437b13e3f6b56eb2",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00038998",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00038998.nii.gz",
+      "sha": "1df6a360d4610a1ca91eefadfdea10f530a456cc53004a820b6a16bbcd70ad06",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00039391",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00039391.nii.gz",
+      "sha": "da46797ca9a3b3846032190683c6435a454fbf6b6261cfc3b046f97debe06d61",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00039431",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00039431.nii.gz",
+      "sha": "6bd1689a090be829edcf744a247ce9cebddf2cefa831f2087b47fa54c712fd4d",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00040151",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00040151.nii.gz",
+      "sha": "98a58f53a77218f5b03656b1b5d60d352b0c8ab97a209efaccd9b0549f8dd16c",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00040193",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00040193.nii.gz",
+      "sha": "58412290f927269690157fc3f78e7ffb6a05eecca4ec049f110a0ae93e984ab6",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00040524",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00040524.nii.gz",
+      "sha": "52a982080c1a1688e8567d118c9f3a5605493c6c6ab2a4764ce2ae7840b86cff",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00040573",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00040573.nii.gz",
+      "sha": "85baaa43ab8d95583555c17ff092ca3ab392d05f7f3f8ac4b3b18cdacb45eb9c",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00040623",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00040623.nii.gz",
+      "sha": "10a18a006f6f9deed0a384c9e20df8c01af535fda47ce762027851a68648c381",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00040628",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00040628.nii.gz",
+      "sha": "624f81db935e3e741218d7fe7054962c985f8524ddda61dcccb6a8fc1afc0138",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00040640",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00040640.nii.gz",
+      "sha": "e113a9e306731e8b0d725f28ae2421b1a4b30902202cc5159167c073b527c4e4",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00040944",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00040944.nii.gz",
+      "sha": "a4722881383dc02cd8147a122e3d35d6ca11195186130d7ac45c7d0da814e244",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00043299",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00043299.nii.gz",
+      "sha": "ade06485b81cb1206200e6a1add15daa7dd0bce8057ba5356f91052f25e46a58",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00043520",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00043520.nii.gz",
+      "sha": "ef210ca7509cae7fde17850e98b47eaf4dada133278fa9abe668dac46ecbeae0",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00043677",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00043677.nii.gz",
+      "sha": "5f50e2f42185d054e1471675df991304f83d8d4fa52b8c015208d94efeb70027",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00043704",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00043704.nii.gz",
+      "sha": "80ee72e2f388d875ed3b8d74b0a556e7aec2ba42fbf4d0d815b6a6c717e19d16",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00043721",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00043721.nii.gz",
+      "sha": "135b13c2d2cb55d7640663031121e8d6c10acb93326b25c21e3e62bd3df39760",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00043722",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00043722.nii.gz",
+      "sha": "83e9e45bf444932624ac5124f1cfc6c988ddf17a46647f08cf63efd56634031e",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00043998",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00043998.nii.gz",
+      "sha": "fa3b804647d7aadc4f198edc5adee59b2a2bb932edf889a9d8dd5041eb42ba15",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00045590",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00045590.nii.gz",
+      "sha": "9eb58db61178711fdae35bbf560e239c7cf6719e80e10af7ae759df1734b729e",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00050940",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00050940.nii.gz",
+      "sha": "6ae19c2240dbbb0becc95b444b7b5fe709c792efad786581b84219da98574d54",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00051539",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00051539.nii.gz",
+      "sha": "0fc6711b0107e653b94487d3fb52e5aa8904bb9564ca18cdfbd8f4ad1244d7eb",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00051548",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00051548.nii.gz",
+      "sha": "ca34b51cd7b3a0d6ac5fa90c0f51e47597cf05aee39601924751de85b586f7d7",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00051676",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00051676.nii.gz",
+      "sha": "cd3eb418b72b0dfd896e5cbdb7497129d720c2263aafd774fec2b188b7de270d",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00051927",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00051927.nii.gz",
+      "sha": "f93b1f16bb1002878dee7a5528cca44fb232c38f7cc65c5d0b603bd5079245fc",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00052125",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00052125.nii.gz",
+      "sha": "fe21da639b75368d2cafa697f2c7dcc50d6d2234a069fa99732db4f4019b52e2",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00052181",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00052181.nii.gz",
+      "sha": "723077c158a861d8015d086422dbd428f851e21e57e4fddfe838d3b355e89307",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00052340",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00052340.nii.gz",
+      "sha": "da6da2fda299ce14a4d4424bd188f9779c9df8b735cfdf0f5ff1a14919a16882",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00052500",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00052500.nii.gz",
+      "sha": "68ede1629480c0c77a965f8a0ae231221b33cf3ffdda23db168e8e161f7a0552",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00052560",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00052560.nii.gz",
+      "sha": "5e223fe6660010c39f7bc16e37e8b697496cc353e64a3e3211f9092b09aeafc3",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00053455",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00053455.nii.gz",
+      "sha": "3d46f51f7b1c0d7ccccf089037667e33905646655752d18d1b470912ccc70cf9",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00053473",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00053473.nii.gz",
+      "sha": "f303f88d6e0f171e9f73d15199d9ccb88ff8c1978cbc69ac29c32b97cfbffe3e",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00053475",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00053475.nii.gz",
+      "sha": "2d87d00fe96d0987480846e231d0c672b5d4ca8aac213bf8f0859fa1459a4bc7",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00053850",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00053850.nii.gz",
+      "sha": "0b01943c3222c77716b7a803ced13e0f53d7594b83ad8e0fbb6a92b0d81c293f",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00053851",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00053851.nii.gz",
+      "sha": "0ce61a743899f7215065b7c022dd252d1ca25467b6f51e2fdd7fa9606e01c127",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00053902",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00053902.nii.gz",
+      "sha": "e5ca22fb774bf63c576db492b0e789cc4370c2d238567dec851988a957a946ba",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00054019",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00054019.nii.gz",
+      "sha": "427922710666df302e46944c13b66220ed5b50af74c834cd4d3ae3ab1026f2cc",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00054441",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00054441.nii.gz",
+      "sha": "e7824e2874052796b3f375358b33d681cb7d25c13d081f402962e7165e597a08",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00054504",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00054504.nii.gz",
+      "sha": "cbcab93fab2fa799e6b642b4bcece3d45b3116e31b2cda0fd04840d717acdcb6",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00054857",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00054857.nii.gz",
+      "sha": "cc8d140db94d057bad8cc02373147537e15729c6a1e75e99380dfe3188a80fd0",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00054914",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00054914.nii.gz",
+      "sha": "8e916c17d2a52de0baad2f6e2594992f30d30c6608a18d119207350b7756a60e",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00055121",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00055121.nii.gz",
+      "sha": "e43b6fa97a7cbaabfe0bd150b9561d3c6432accce2955862401bcc4df418f905",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00055373",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00055373.nii.gz",
+      "sha": "baf610a711918871485f719f1ba927234817508aab3c1c55beffd9a46721a69e",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00055446",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00055446.nii.gz",
+      "sha": "d59bc57b18ffae2a4ef7ff953d969e49e16b16831a1e567971d985e463a15bd7",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00055447",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00055447.nii.gz",
+      "sha": "e18ee869f250e4bba79a26a654905a6402186cd171b5e1320c0604411f969092",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00055542",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00055542.nii.gz",
+      "sha": "def5ef20333dde261a377085a91ae5fcda1764c6ce353d254a82717348ffa695",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00055738",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00055738.nii.gz",
+      "sha": "6e2872f597ec2617fe9ca7cba4cba1e20007755ba6ed2c018c1265f4f99228ec",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00055763",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00055763.nii.gz",
+      "sha": "80636389eaba3147b6bd6194f58821c43763768503d1047684a56f00101b8497",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00055806",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00055806.nii.gz",
+      "sha": "0345666f3bf7249e855448178d636049aa3454f6fa69aaa7c8ab0e902877d24f",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00056097",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00056097.nii.gz",
+      "sha": "e8929c01190ca7a315ddbdcff228f573381d3140285e75972cabb773dbd0d46b",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00056306",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00056306.nii.gz",
+      "sha": "04ce0ce232ed2a31325c4a16deb1b1153a03d156e113a9888345efd5ec66dec1",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00056452",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00056452.nii.gz",
+      "sha": "539cef1108974bf2aaf668caa2a4d30ea965cc56a6ba9d99c7e09432b5c794f3",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00056556",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00056556.nii.gz",
+      "sha": "b67136c190bf5a265d5ca4b34bdb03789f2e945bc89208431310c38a5b80117c",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00056627",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00056627.nii.gz",
+      "sha": "92f3928ec18606852957c3ef27b19772732838e755bc330c4a2678f61ff4de77",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00056898",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00056898.nii.gz",
+      "sha": "b4677b40a3a7ae40a325ff812d4b4aae1cb264d4be690ef4340198ef47978602",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00056949",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00056949.nii.gz",
+      "sha": "67af900689ced6a29089dacb03475b3a06ed67df422217174cce474bf5ceedc7",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00057005",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00057005.nii.gz",
+      "sha": "32a8ca2d11994f4537e087fec509d12ae3951329a1bbdd042d64907f84c8fc41",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00057035",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00057035.nii.gz",
+      "sha": "a44b967443e6493b3cc20d23e3969a7bf466608ca5f0a8ce99e95aa4f63a9d0a",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00057182",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00057182.nii.gz",
+      "sha": "7eb083d0da4c015dbd51956f998d337d2a5cabcec7c7db4b330a2931adfe2baa",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00057203",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00057203.nii.gz",
+      "sha": "39b0b4c2fe70eff4d10a9ec4263ae996cdf488078ba31a1946a5a15ede95d68d",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00057235",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00057235.nii.gz",
+      "sha": "5e7a2bbf6e03c61d926915cc315ba3b76b1bf05430c5ee5ce7676ac127f77f59",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00057372",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00057372.nii.gz",
+      "sha": "25d20c80954d791022144964e1fe3c5d0077cebf090ed99b4aa5fed6f71cda49",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00057444",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00057444.nii.gz",
+      "sha": "0f2430c0501275bbf38d85be2724347a1411c612a07531071663f61582e34bb8",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00057786",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00057786.nii.gz",
+      "sha": "22ac55bc8250f7ca6c86d270ae7eb3a3a918aa0be51070ea37c94f9357916208",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00057808",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00057808.nii.gz",
+      "sha": "832b39c858b38812ae8714d1159af54d3ef517364fd8de8010aa980919aee856",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00057965",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00057965.nii.gz",
+      "sha": "f017443ca1b83b0ab9f214da6e131019da546154fb42b76e725fb33c6c86a5e2",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00058214",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00058214.nii.gz",
+      "sha": "1f1bdc975a5e02e4814b5c5f9ae9aa25d6176dbbaa83341743652bc2a185c07f",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00058218",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00058218.nii.gz",
+      "sha": "47ad6eebb8c7d77684f7166e45227b444c6b81c3a73c891b956865ae35110101",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00058503",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00058503.nii.gz",
+      "sha": "596aad97490918cde0634d39eb550aa7d912f5190213d35778d9e3845105b7fb",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00058552",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00058552.nii.gz",
+      "sha": "1aa1097c9ed0165c5f52d78cf8471a0a3d40b771aae25a99f45ca64521c3e079",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00058667",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00058667.nii.gz",
+      "sha": "e49920cb6388890cf12b9bd1d1d54f58759a33b3eb3cfa576acc6c7761cb48fe",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00058952",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00058952.nii.gz",
+      "sha": "3627e14765ff39ac55245a9ab7b8a57e04e158547af76a31a18bf7abbfc4c7e5",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00058999",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00058999.nii.gz",
+      "sha": "4f3a09220e1d521d2c1e3bb76703633866169df521ec93224707848180861315",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00059344",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00059344.nii.gz",
+      "sha": "824c4101d293f640394d6c55de151b0ed2d83b13076aad3f1de7bc49361bd112",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00059346",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00059346.nii.gz",
+      "sha": "9fc0345dcfef04522ddf33d7737f6b34662fc4c1ea47d0e1083cdc880b74209b",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00059428",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00059428.nii.gz",
+      "sha": "6f369e80c3ed8775b6189384a0574e95289f5050dadc17752adacfe57b77fdea",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00059756",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00059756.nii.gz",
+      "sha": "d3def4659ccf68ff188ca728a45159d7d2dbf87d4ae91322a3ea9edbd605f508",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00059845",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00059845.nii.gz",
+      "sha": "dc75f4e315d4fe1b42cf04edb9d9a432308de49f12fee8bd560251b7aed0b5db",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00059911",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00059911.nii.gz",
+      "sha": "48257c1dca814c6791ad295d3c1b8ad8d19b8e78cdf9ccb0783aca85ca5f0168",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00060006",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00060006.nii.gz",
+      "sha": "66f0f8453806ed571e656cd1241eb0488a8ca5fae137bf5f5a471572060c7f29",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00060093",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00060093.nii.gz",
+      "sha": "434a07ce14f38007b44e91b8d6f27d07ddb4b8b709584d6185da55920df892fa",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00060169",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00060169.nii.gz",
+      "sha": "6da0243e5320443867b49bd1b30bc622acb8dd4ed333efe05d12c4bd97f789a8",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00060259",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00060259.nii.gz",
+      "sha": "7acdc7639f0bd322041767507dcc429230eb75b0e88e14a2499230033ae08d7d",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00060279",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00060279.nii.gz",
+      "sha": "97b58e6d6797ff6fdf15e7b2557e23aa78e3ec63f00f598625ef383e06aa4d25",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00060372",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00060372.nii.gz",
+      "sha": "dabeef22d97eb622c63a7f8f75d40e42eec34d330b2e116f5e0af57378b4c54c",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00060407",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00060407.nii.gz",
+      "sha": "6fd09f5d8300c08a6f4aafb8c2c5779a1a212fbf640bd3d53f58d840bd7fecb1",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00060430",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00060430.nii.gz",
+      "sha": "7956587ce4d892fab4ff01090f60bb6135729ab5508deb5329cb2f28cea7546e",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00060471",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00060471.nii.gz",
+      "sha": "ca04649370f4ea846ea23d2ae7edf21f1c334b742bcc88dbaedd730c2813a713",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00060480",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00060480.nii.gz",
+      "sha": "98a079a55461cdffdb38443a72ddf338b381715d7526d7b07fa2539e49474cbe",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00060516",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00060516.nii.gz",
+      "sha": "8723a6bd65e6be5a36918133f660d9fc4fd4d725db45e19fc7960fb1c4cf5507",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00060632",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00060632.nii.gz",
+      "sha": "a467a47eabb15e6d4ec44841e04fca2ab761e62f582494dddcd1e134fbd6f410",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00060848",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00060848.nii.gz",
+      "sha": "914fde3ee502035c5881a75bbb043f971d18b095dd8108d85d1a6c241ad5b8c4",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00060925",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00060925.nii.gz",
+      "sha": "de7bd9cd895f5efeebbe00dcaa1c06351a7cd78b104628cf4b5899a5f6510bac",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00061204",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00061204.nii.gz",
+      "sha": "944a196d353a7d64f4fe2b87ee509dc789ea684e5b9556d7e4ca9a0a62d62f8e",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00061276",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00061276.nii.gz",
+      "sha": "0fe4e431376caad376107d3326c2a04ebe641c3f8c21017c5d1e28f0c977fdd7",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00061387",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00061387.nii.gz",
+      "sha": "2718023bb27347c3229fe64e22436d1edce1107da87c76a579e85e7d1e2a9ad9",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00061709",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00061709.nii.gz",
+      "sha": "c4fdb2e4038f929e86a6b80be7019b58961618b113e3fdc69ba2918fa006cded",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00061711",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00061711.nii.gz",
+      "sha": "0fce77fd9b5939bd583731ad95971b8b51b216271f531790eeb9b75c79037905",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00061806",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00061806.nii.gz",
+      "sha": "dcac0c793984299139afc5d77a654129bb92b385ba00df7997024d6fba3c2380",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00062210",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00062210.nii.gz",
+      "sha": "b233aa8da774c1913fb005def0a9d09d5cc3bd291123f79fe07abaacc0021fbc",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00062248",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00062248.nii.gz",
+      "sha": "751d9934a8753b30409270eccb543997c5928520d48eee0e14dc13b52bb2d645",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00062266",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00062266.nii.gz",
+      "sha": "0c88f279322a7e7485af1a97373941a4e1bd81b0a1d5b834793abb63a36ad528",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00062282",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00062282.nii.gz",
+      "sha": "d3a62ebcb55dbb735644afbfaaca52c65b09717d6f58bb6d79746909686206d7",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00062288",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00062288.nii.gz",
+      "sha": "e4fd61a828031bcca5721fc4693b139184a6fd19fc9081c5ea2b10d687ce5917",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00062351",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00062351.nii.gz",
+      "sha": "43741d3cf7c32f547805af0814f1727ce62dc98dfeb24a95a33124562a2164f7",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00062917",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00062917.nii.gz",
+      "sha": "504bfadd47a97a7948197a78f3e3e5fbedbf3a0f44dad2e3f37c18556232620d",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00062934",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00062934.nii.gz",
+      "sha": "f0ce015fa7f30ad2c873dd0e46a586615a375f99c9adcd0c817a1de6c3dac27c",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00062942",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00062942.nii.gz",
+      "sha": "2e74863244736d268b07abe9911fed56e2912f315ee8cf5781bedbf81c056d90",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00063008",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00063008.nii.gz",
+      "sha": "bfc230f7f47b8509c438d2025cadae152a480b42bdf247f0588b159c53638f99",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00063103",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00063103.nii.gz",
+      "sha": "719d38c02e0bb1894aff370430f8c1d56bed922335cb1dce68dd33a124ee1718",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00063326",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00063326.nii.gz",
+      "sha": "3ff67e9c191b19a4a37385284283a90d312e73b76776a6e704e1d076d0d5dac9",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00063368",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00063368.nii.gz",
+      "sha": "ebbc286eb2e508057df53e962115aa6b69e572e8c6843ddeba0acf683d9e6d9e",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00063589",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00063589.nii.gz",
+      "sha": "1f02f6cfa03efc608971dd114447ffe7c2df2da9b0ba673d85980931664fde59",
+      "role": "nfbs"
+    },
+    {
+      "id": "A00064081",
+      "cohort": "NFBS",
+      "source": "proposal_eval/local/nfbs/t1/A00064081.nii.gz",
+      "sha": "1352378278c3691d078ee76a9a045abdbe2bdb194544f0a340d9bd4a0efddb3a",
+      "role": "nfbs"
+    },
+    {
+      "id": "sub-087",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-087.nii.gz",
+      "sha": "1d4f0574ec8569680d0a135cd0d0987ff689c69e77bc286d19eb6eaac81245c9",
+      "role": "lhsdev"
+    },
+    {
+      "id": "sub-093",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-093.nii.gz",
+      "sha": "2a3176c566a76baa4e8d551e987fa044bf7d5c808f74f7823ceb6f0ab5b3f035",
+      "role": "lhstest"
+    },
+    {
+      "id": "sub-103",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-103.nii.gz",
+      "sha": "ec1b36a5331d4d8a912d58cc854b2206990b12b2fd8d72df3a7eae90888f7969",
+      "role": "lhsdev"
+    },
+    {
+      "id": "sub-106",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-106.nii.gz",
+      "sha": "4af1b5589231d76f845351156428a314070a90a820aa5df1405db66c86ea335e",
+      "role": "lhsdev"
+    },
+    {
+      "id": "sub-107",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-107.nii.gz",
+      "sha": "81f900bb5a1297581ae1b867da946635b5752150265be5b915cfa0ee95930fe9",
+      "role": "lhsdev"
+    },
+    {
+      "id": "sub-113",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-113.nii.gz",
+      "sha": "ef308bb4db7d64369669e11aa832b8b7002bee66afb59b82e40d3a5044c32c0b",
+      "role": "lhsdev"
+    },
+    {
+      "id": "sub-115",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-115.nii.gz",
+      "sha": "340ce09e2b41839fe8a20e5a48f9a60064ae6e31fef7ac78996625e6c67164bb",
+      "role": "lhstest"
+    },
+    {
+      "id": "sub-116",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-116.nii.gz",
+      "sha": "b98a328f7b05298a8434a58ba3c16932ef6cc487465926dc7f9ef346c69c10f0",
+      "role": "lhsdev"
+    },
+    {
+      "id": "sub-118",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-118.nii.gz",
+      "sha": "381bc5459601e97a6d0c5eb28de95f218eff3651761f3fa82924ec3237a4a890",
+      "role": "lhsdev"
+    },
+    {
+      "id": "sub-120",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-120.nii.gz",
+      "sha": "84e83cd6bf6fe67fd932fdbaec956bea16c3c76874253d09984ef245827ebe0c",
+      "role": "lhstest"
+    },
+    {
+      "id": "sub-122",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-122.nii.gz",
+      "sha": "e561bb9490c4004e0d84479de0d1c1520cb76faa459bf609ad2dd26c89742045",
+      "role": "lhsdev"
+    },
+    {
+      "id": "sub-124",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-124.nii.gz",
+      "sha": "3e9c2ce33e46d51b6aae6c41e47cc3f6dd9a8901cd85bdc644a314e9f599edff",
+      "role": "lhsdev"
+    },
+    {
+      "id": "sub-125",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-125.nii.gz",
+      "sha": "5b2f7eb0856d27bcd7273697b0a4f865e8aa576a8340fd0278600fb9ba8b4fc2",
+      "role": "lhstest"
+    },
+    {
+      "id": "sub-126",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-126.nii.gz",
+      "sha": "92fef435e59ecafd603ccf5408e1a3fe435b82e4fc2285e0abba8bacdd12fc87",
+      "role": "lhstest"
+    },
+    {
+      "id": "sub-127",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-127.nii.gz",
+      "sha": "8b9cf52d5ad05e83c1180a6f40a7efee8e46a8bea3ed8bb93086d0f393594175",
+      "role": "lhsdev"
+    },
+    {
+      "id": "sub-128",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-128.nii.gz",
+      "sha": "6333977912b1e0415407c40bb84bb18cc00a7f5e12ac0becfddc462184b54796",
+      "role": "lhstest"
+    },
+    {
+      "id": "sub-131",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-131.nii.gz",
+      "sha": "d5eba9ac3c7d63cb14a92fb35d13bc60f7f17daf71842336ec3af2ed3939849f",
+      "role": "lhstest"
+    },
+    {
+      "id": "sub-132",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-132.nii.gz",
+      "sha": "fc74e26ed699f34e0dd67c2b1d15e1bf6302ae7df7210b2f99136dac9d8d0b34",
+      "role": "lhsdev"
+    },
+    {
+      "id": "sub-133",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-133.nii.gz",
+      "sha": "7e7ce1c8657aeefc1b06a0d8cb1b71e489f4fb3c588d2c5ee51d58961573cd27",
+      "role": "lhsdev"
+    },
+    {
+      "id": "sub-135",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-135.nii.gz",
+      "sha": "09da252cc1542a816e067f026a5313cfc80cd046f991dcaf4e934ede98c11abf",
+      "role": "lhstest"
+    },
+    {
+      "id": "sub-136",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-136.nii.gz",
+      "sha": "7d66ec8a746970c0efc310b368baeaeb2ae0449d80f25e09f5570ffe5039d911",
+      "role": "lhsdev"
+    },
+    {
+      "id": "sub-138",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-138.nii.gz",
+      "sha": "c54dbd31a2b4a11092ba4f85245e848723aad5c3079c399fd5cb8223480c2187",
+      "role": "lhstest"
+    },
+    {
+      "id": "sub-139",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-139.nii.gz",
+      "sha": "dbe989fcc6eccb10ba23f3be7419eef898f4b69ce6c47daa0ba00d3e9fbcacc9",
+      "role": "lhstest"
+    },
+    {
+      "id": "sub-141",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-141.nii.gz",
+      "sha": "95012cb1248373887d7547d38c3a17f5e7a1de31cd546deb6ec68a0ec6b0d488",
+      "role": "lhsdev"
+    },
+    {
+      "id": "sub-145",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-145.nii.gz",
+      "sha": "12fd04f18f2c8ed2a32676b4274eb62cc7801b1ba94e510288a83aa50dd65a47",
+      "role": "lhsdev"
+    },
+    {
+      "id": "sub-146",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-146.nii.gz",
+      "sha": "c9fa3ecdee8a71470ce59d1b8e5ae21b87957091d1c99e66d608e6fea17ab327",
+      "role": "lhstest"
+    },
+    {
+      "id": "sub-147",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-147.nii.gz",
+      "sha": "2d133696a8219a8032958271bf5b0ab1264f668e16c7eabf1767cc50107ae844",
+      "role": "lhstest"
+    },
+    {
+      "id": "sub-148",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-148.nii.gz",
+      "sha": "cc0511fd161bf4b540c033f3d2ee151f8b1906c01ad073b618a38a064215c6d8",
+      "role": "lhsdev"
+    },
+    {
+      "id": "sub-149",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-149.nii.gz",
+      "sha": "7fd5d87d0e8776ff71f67c232ac5a9481de21079eea3d12293c0cbc1aec4655f",
+      "role": "lhstest"
+    },
+    {
+      "id": "sub-150",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-150.nii.gz",
+      "sha": "f2c61a855947816e9d196cd81d12710dcbdaecb74e920f2bf4e7260453548fe5",
+      "role": "lhstest"
+    },
+    {
+      "id": "sub-151",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-151.nii.gz",
+      "sha": "820f21a50263ec2b8d21053e2ea3b478d500a468fc1bcb85d1a342f9c7f75514",
+      "role": "lhstest"
+    },
+    {
+      "id": "sub-152",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-152.nii.gz",
+      "sha": "636fe7663462c581375563e1387d7dffdecc705a48a93d9969c94c3effd09538",
+      "role": "lhsdev"
+    },
+    {
+      "id": "sub-153",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-153.nii.gz",
+      "sha": "d1d9c353ef38265e1cbab4bca59695d33181f25e329c725cbae274b6210deb45",
+      "role": "lhstest"
+    },
+    {
+      "id": "sub-156",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-156.nii.gz",
+      "sha": "03aea16c248985aaed7cc3c52746874c3417db83ce1ced90fb9a04814d958a6e",
+      "role": "lhstest"
+    },
+    {
+      "id": "sub-157",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-157.nii.gz",
+      "sha": "e3bb4ffaf0526ea37d1a604c45f5bd778db0bc1f28309a178029f7fe9ed1b895",
+      "role": "lhsdev"
+    },
+    {
+      "id": "sub-158",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-158.nii.gz",
+      "sha": "e7a4e70085f572b008b0d0431ece7031f4ec7a23563633a50e0d6861f7c4af46",
+      "role": "lhsdev"
+    },
+    {
+      "id": "sub-161",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-161.nii.gz",
+      "sha": "932ea18eec6249b1bf76f30409f81635a074abb079c8854e40f4c6a112e493fc",
+      "role": "lhstest"
+    },
+    {
+      "id": "sub-162",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-162.nii.gz",
+      "sha": "83d2c14d70f002d3f1b4f04566fe36fcee54ce4a030cc137d52dc265e416607c",
+      "role": "lhstest"
+    },
+    {
+      "id": "sub-163",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-163.nii.gz",
+      "sha": "430c72c4d3ff312d668a697e0f743e2ba9981c2a8a3d62f8204bac7d43245dc4",
+      "role": "lhsdev"
+    },
+    {
+      "id": "sub-168",
+      "cohort": "LHSCPD",
+      "source": "external/data/images/sub-168.nii.gz",
+      "sha": "f61ea15782c9bf6690e0850659801e45829a1e7b7ce3100fb929ce612b233c78",
+      "role": "lhstest"
+    },
+    {
+      "id": "sub-C013",
+      "cohort": "SNSX",
+      "source": "data/ds004470/sub-C013_T1w.nii.gz",
+      "sha": "9e79774dffa99a0ec8db0c4e25982d6f2098779d721617b15e9be2ae1129503f",
+      "role": "snsx"
+    },
+    {
+      "id": "sub-C015",
+      "cohort": "SNSX",
+      "source": "data/ds004470/sub-C015_T1w.nii.gz",
+      "sha": "05bfa2e1c4444e48fd63ec3504d8c65b44ddbd36f369788a23f6a3a43462c942",
+      "role": "snsx"
+    },
+    {
+      "id": "sub-C016",
+      "cohort": "SNSX",
+      "source": "data/ds004470/sub-C016_T1w.nii.gz",
+      "sha": "9643bc05a427229229665603edad0d7fd1bb5336f9c64b6db2900b5b9f7acb0c",
+      "role": "snsx"
+    },
+    {
+      "id": "sub-C018",
+      "cohort": "SNSX",
+      "source": "data/ds004470/sub-C018_T1w.nii.gz",
+      "sha": "46607eeddc95ad7d45b814ac8df90d769c873f48a169b74ec26ab36bffcb40d5",
+      "role": "snsx"
+    },
+    {
+      "id": "sub-C019",
+      "cohort": "SNSX",
+      "source": "data/ds004470/sub-C019_T1w.nii.gz",
+      "sha": "721677432e19b0517bf080f871aef4ff4b4e22f60f2f55a0ec4dac5aa8dd4000",
+      "role": "snsx"
+    },
+    {
+      "id": "sub-C020",
+      "cohort": "SNSX",
+      "source": "data/ds004470/sub-C020_T1w.nii.gz",
+      "sha": "a6c713888474e5c32fd5cab2dacbe2ed5eda642649442168b83405c386c84722",
+      "role": "snsx"
+    },
+    {
+      "id": "sub-C021",
+      "cohort": "SNSX",
+      "source": "data/ds004470/sub-C021_T1w.nii.gz",
+      "sha": "c5cc929dfef594473d43756d1925b57633427cac1803a5b1829ff737bf8f9e56",
+      "role": "snsx"
+    },
+    {
+      "id": "sub-C022",
+      "cohort": "SNSX",
+      "source": "data/ds004470/sub-C022_T1w.nii.gz",
+      "sha": "5b7f834ca498d6f3f0952caefb801772b37cceb87fc009049d4a3f6e3a2ac997",
+      "role": "snsx"
+    },
+    {
+      "id": "sub-C023",
+      "cohort": "SNSX",
+      "source": "data/ds004470/sub-C023_T1w.nii.gz",
+      "sha": "1ed63a54a301db5a1090b42b7374aa328d3b247cdc60ec7f2dc6dcc9036412de",
+      "role": "snsx"
+    },
+    {
+      "id": "sub-C024",
+      "cohort": "SNSX",
+      "source": "data/ds004470/sub-C024_T1w.nii.gz",
+      "sha": "806834cb0f1f32924b91e70bc233717f7f254aef5538f68faa385b8aa6019319",
+      "role": "snsx"
+    },
+    {
+      "id": "sub-C025",
+      "cohort": "SNSX",
+      "source": "data/ds004470/sub-C025_T1w.nii.gz",
+      "sha": "3225e3af960dad2e7959b3f0a8f2d572174266221e760260689e63d30f3ce375",
+      "role": "snsx"
+    },
+    {
+      "id": "sub-C026",
+      "cohort": "SNSX",
+      "source": "data/ds004470/sub-C026_T1w.nii.gz",
+      "sha": "7f10d4e42da98d430efa39e7e04e1b9a62ee2ef34d91e4f9f9e2161fc9938e42",
+      "role": "snsx"
+    },
+    {
+      "id": "sub-C027",
+      "cohort": "SNSX",
+      "source": "data/ds004470/sub-C027_T1w.nii.gz",
+      "sha": "a0c06d951e3e3bf1d9fc156c6952d2835b9b3af023c5e1d2ecf63b02102e893a",
+      "role": "snsx"
+    },
+    {
+      "id": "sub-C028",
+      "cohort": "SNSX",
+      "source": "data/ds004470/sub-C028_T1w.nii.gz",
+      "sha": "61e15dc57467a4b0e458d14fcb343fb4b1e9d12304c4a9fa8af4114fd8075765",
+      "role": "snsx"
+    },
+    {
+      "id": "sub-C029",
+      "cohort": "SNSX",
+      "source": "data/ds004470/sub-C029_T1w.nii.gz",
+      "sha": "400cb714a9eebc4f24dfc91f231364a1467f3d30e97aeb177a9f7b681d14040a",
+      "role": "snsx"
+    },
+    {
+      "id": "sub-C030",
+      "cohort": "SNSX",
+      "source": "data/ds004470/sub-C030_T1w.nii.gz",
+      "sha": "1a9ff5e76ecb63cb3476c4fe55f187a7a7ed044b33ef6eb24183d32d5776998f",
+      "role": "snsx"
+    },
+    {
+      "id": "sub-C031",
+      "cohort": "SNSX",
+      "source": "data/ds004470/sub-C031_T1w.nii.gz",
+      "sha": "16b539f8349bf2d5bcecec7798c941d96aa1b1f1ca13fecc2cf7ca2fd123a321",
+      "role": "snsx"
+    },
+    {
+      "id": "sub-C032",
+      "cohort": "SNSX",
+      "source": "data/ds004470/sub-C032_T1w.nii.gz",
+      "sha": "aaf157dbc3abc44552dbc95e8ead7535ece2b5ed3228b3738c9338c4fe43b891",
+      "role": "snsx"
+    },
+    {
+      "id": "sub-C033",
+      "cohort": "SNSX",
+      "source": "data/ds004470/sub-C033_T1w.nii.gz",
+      "sha": "95ce5114f57dc9ec5cf97953f91fdb67beba0998fd5773ba2eb534c8a650801a",
+      "role": "snsx"
+    },
+    {
+      "id": "sub-C034",
+      "cohort": "SNSX",
+      "source": "data/ds004470/sub-C034_T1w.nii.gz",
+      "sha": "f728299dc327c088aea8b943e00db5f409a69a4c472fa981211b591ac255f53c",
+      "role": "snsx"
+    }
+  ],
+  "eligibility": "All NFBS, LHSCPD, SNSX historical test only. Distinct from B training and validation by public ID and image SHA. Keep warnings and all native grids.",
+  "acquisition": "T1 source header grid. 000 scanner origin proxy at NIfTI world zero, not the volume centre. No random motion for primary. Three new independent GUI motions for robustness.",
+  "plan": "Frozen B and production solve_plan C, whole brain, no regional search. Use original GUI plans with 3 mm and 220 mm square FOV. Never fit the previous experimental adaptive size/centre estimator.",
+  "reference": "NFBS manual-corrected whole brain mask centroid. LHSCPD and SNSX all 32 manually placed consensus AFIDs. In-plane projection, no clipping or visibility selection. No atlas-derived target.",
+  "main": "Pairwise RMS distance of corresponding positions between different participants in mm. At common native FOV this isolates position/orientation. Three separate cohort tests. Smaller is more consistent, not necessarily correct.",
+  "methods": [
+    "acquired",
+    "gui",
+    "matched_size"
+  ],
+  "comparisons": "Actual GUI normalized position is descriptive because the FOV differs. Matched size changes width and height only. Report warning, central bias, coverage, and evidence limits separately.",
+  "statistics": "Two-sided within-person swaps on difference in squared D. Exact to 20 subjects, otherwise 200000 random swaps plus observed. Holm over 3 cohorts. 20000 paired subject bootstrap percentile intervals on D difference. One participant is one independent unit.",
+  "controls": "Hold-out half and all 40 LHSCPD separately. AC/PC and midline corpus callosum named. Repeated perturbations separately. Agent-native matching uses only the native output size in scoring. Preserve all participants.",
+  "files": {
+    "acquired_eval/__init__.py": "594b93f561c634bc630b3a3e0e60b08c4055f56820e46654541b5e18b24e8ab2",
+    "acquired_eval/infer.py": "21334c65501c4e4a464a13951a6ceb38594384da74470eaa484acb2279642b92",
+    "geometry.py": "ebcae340b8e58893684ff7c8df3153aacddca95f32cf7119c47ea12278bd7293",
+    "simulate.py": "73809490e064ab7fdbb69edb2de4dc6fc9d42b62385193ca1699411c93f971ba",
+    "scan_agent/scanner.py": "866c402d1785a15f4bfa0f917e69b00403a2d3be007e46bf3f52bbf36fc9bf00",
+    "scan_agent/indirect.py": "11f7f6ffde79144652c067771a18159a21966225e7fbaae4b766d22d7e720667",
+    "proposal_eval/data/atlas.json": "20e81cc4f292f8e3c50f76c55fc29b8de25aae4523244e3c40b68e2ff4eace55",
+    "proposal_eval/data/acquisition.json": "f19ba1c8fe3201e20e096e41a5f27819d3800c7047b470a060dfa6366a91c7d9",
+    "proposal_eval/data/split.json": "7ad683e75c200a08726ae8e00a7c4021e480baa0a53ada4bcc74f0fb35a3bb33",
+    "abc_eval/manifests/images.json": "61daa3df8b114ba6ef027ad915b576bbfe999e1406ae88648451a4dba4ecd42a",
+    "abc_eval/manifests/manual_subjects.json": "c073c8ec6267f7cef8dead3afe47fde19a69f50f85321bb83c8f5d407f1dd98e",
+    "abc_eval/engine.py": "e5a50a786926be75633f2dd39ecdb8568ce1eeec517b4dea9e49a7a2e5600c08",
+    "abc_eval/portable.py": "e4136a3cf51c8f24396d5a739158635f72329c51dfe3b879ba9dc9ad8210e3eb",
+    "abc_eval/models/cnn/portable.npz": "f11b54ea0bd8d2d05d7dc0696b3905599b42c9d3171a47bd267537cfbd7b3f7d",
+    "abc_eval/models/fit.json": "e733cdbc9e4ddb8c8f9ebebb86ce8f4eff06b4cacb78e30edeaa6f9130e26505",
+    "abc_eval/models/pyramid/index.json": "6d170aabde872ab30c49d4774e34f34e9cea52e577c415ffc9db7b50e207cc89"
+  }
+}

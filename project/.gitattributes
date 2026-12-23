@@ -1,0 +1,9 @@
+# Preserve the exact bytes used by the frozen file hashes on Windows.
+src/** -text
+*.csv -text
+*.tsv -text
+*.png binary
+*.webp binary
+*.npz binary
+*.gz binary
+*.mp4 binary

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "chu",
+    "author": "Chu et al. 2025",
+    "title": "A paired dataset of multi-modal MRI at 3 Tesla and 7 Tesla with manual hippocampal subfield segmentations",
+    "url": "https://doi.org/10.1038/s41597-025-04586-9",
+    "data": "https://doi.org/10.25452/figshare.plus.26075713.v1",
+    "target": "hippocampus",
+    "group": "chu",
+    "comparison": "按图注锁定 10、12 号。论文图 1 有多序列，图 2 有 12 号的冠状层与海马标注。"
+  },
+  {
+    "id": "winterburn",
+    "author": "Winterburn et al. 2013",
+    "title": "A novel in vivo atlas of human hippocampal subfields using high-resolution 3 T magnetic resonance imaging",
+    "url": "https://doi.org/10.1016/j.neuroimage.2013.02.003",
+    "data": "https://github.com/CoBrALab/atlases/tree/master/hippocampus-subfields",
+    "target": "hippocampus",
+    "group": "cobra",
+    "comparison": "使用论文配套的 5 例高分辨率 T1 和海马亚区人工标注。核对体积覆盖，不推断原图层号。"
+  },
+  {
+    "id": "park",
+    "author": "Park et al. 2014",
+    "title": "Derivation of high-resolution MRI atlases of the human cerebellum at 3T and segmentation using multiple automatically generated templates",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24657354/",
+    "data": "https://github.com/CoBrALab/atlases/tree/master/cerebellum",
+    "target": "cerebellum",
+    "group": "cobra",
+    "comparison": "同一组 5 例，改为小脑目标。以公开小脑分区的并集评价。"
+  },
+  {
+    "id": "tullo",
+    "author": "Tullo et al. 2018",
+    "title": "Warping an atlas derived from serial histology to 5 high-resolution MRIs",
+    "url": "https://doi.org/10.1038/sdata.2018.107",
+    "data": "https://github.com/CoBrALab/atlases/tree/master/5-atlas-subcortical",
+    "target": "thalamus",
+    "group": "cobra",
+    "clarified": "我想观察双侧丘脑，横断位，只覆盖目标区，层厚1毫米",
+    "comparison": "标题没有给出脑区。另起一轮按正文补充丘脑。图 3 未注明五人中的哪一位，使用人工修订标注评价整组。"
+  },
+  {
+    "id": "treadway",
+    "author": "Treadway et al. 2015",
+    "title": "Illness progression, recent stress, and morphometry of hippocampal subfields and medial prefrontal cortex in major depression",
+    "url": "https://doi.org/10.1016/j.biopsych.2014.06.018",
+    "comparison": "标题给出两个目标。可演示结构定位，但本地没有该研究的患者与压力评分，不能复现组间统计结论。"
+  }
+]

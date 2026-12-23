@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>相同解剖结构在视野中的位置 · MRI 模拟研究</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#183346;--light:#627889;--teal:#007969;--blue:#446e9b;--edge:#d6e1e6;--faint:#f2f7f8;--rust:#aa4624;--num:Inter,"Segoe UI",sans-serif}
+body{margin:0;background:#f4f7f8;color:var(--ink);font:15px/1.58 "Microsoft YaHei",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1330px;margin:auto;padding:24px clamp(14px,3.3vw,48px)}
+header{display:flex;justify-content:space-between;gap:20px;align-items:center}
+h1,h2,p{margin:0}h1{font-size:clamp(21px,2vw,30px);letter-spacing:.015em;font-weight:650}h2{font-size:18px;font-weight:650}
+.eyebrow{color:var(--teal);font-weight:700;font-size:12px;letter-spacing:.09em;margin-bottom:5px}
+nav{display:flex;gap:18px;font-size:14px}a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:.28em}
+.inputs{display:grid;grid-template-columns:1.05fr 1fr .67fr 1.2fr;gap:15px;margin:20px 0 16px}
+label{display:flex;flex-direction:column;gap:4px;min-width:0;color:var(--light);font-size:13px}
+select,button{font:inherit;color:var(--ink);cursor:pointer}
+select{font-size:15px;border:1px solid #b9cbd2;border-radius:7px;background:white;padding:9px;min-width:0;width:100%}
+select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #58b6b2;outline-offset:2px}
+.layout{display:grid;grid-template-columns:minmax(0,1.94fr) minmax(342px,1fr);gap:16px;align-items:stretch}
+.paper{background:white;border:1px solid var(--edge);border-radius:13px;min-width:0;overflow:hidden}
+.left{padding:19px 22px 17px}.line{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.note{color:var(--light);font-size:13px}.small{font-size:12px;color:var(--light)}
+.zoom{border-radius:7px;border:1px solid var(--edge);font-size:13px;background:var(--faint);padding:5px 12px}
+.plots{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}
+.plot{min-width:0}.plot .label{font-size:14px;font-weight:600}.plot .val{font:600 25px/1.15 var(--num);margin-left:5px}
+.old{color:var(--blue)}.new{color:var(--teal)}.chartHead{display:flex;justify-content:space-between;align-items:baseline;gap:6px;padding:0 5% 0 12%}
+svg{display:block;width:100%;height:auto;max-height:358px;overflow:visible}
+svg text{font:12px var(--num);fill:var(--light)}
+svg .dot{stroke:white;stroke-width:1.1;cursor:crosshair;opacity:.86}
+svg .dot.hi{opacity:1;stroke:#132d40;stroke-width:2.6}
+.changes{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap;padding:10px 0 5px;border-top:1px solid var(--edge)}
+#detail{min-height:24px;font-size:13px;color:var(--light);font-family:var(--num),"Microsoft YaHei",sans-serif}
+.right{display:flex;flex-direction:column;padding:19px 0 0;min-height:0}.right h2,.right p{padding:0 18px}.right p{margin-top:3px}
+.scroll{flex:1 1 0;min-height:354px;max-height:563px;overflow:auto;margin-top:13px;scrollbar-width:thin}
+table{border-spacing:0;width:100%;font-size:13px;line-height:1.35}
+th,td{padding:11px 7px;border-bottom:1px solid #e6eef1;text-align:right;white-space:nowrap}
+th{position:sticky;z-index:1;top:0;background:#f1f6f7;color:#445e70;font-weight:500}
+td:first-child,th:first-child{padding-left:17px;text-align:left;white-space:normal}
+td:last-child,th:last-child{padding-right:15px}
+td:first-child{max-width:185px;overflow-wrap:anywhere}td button{font:inherit;border:0;background:none;text-align:left;padding:0}
+tbody tr{cursor:pointer}tbody tr:hover{background:#f6fafb}tr.sel{background:#e4f5f1!important;font-weight:650}
+tr.sel td:first-child{box-shadow:inset 3px 0 0 var(--teal)}
+.up{color:var(--rust)}.down{color:var(--teal)}
+footer{margin-top:18px;color:#50697b;display:grid;grid-template-columns:1fr 1fr;gap:26px;font-size:13px}
+footer b{color:var(--ink);font-weight:600;display:block;margin-bottom:4px}
+.details{margin:5px 0 0}
+@media(max-width:940px){.layout{grid-template-columns:1fr}.scroll{flex-basis:auto;min-height:0;max-height:380px}.inputs{grid-template-columns:1fr 1fr}.right{padding-top:15px}}
+@media(max-width:600px){header{display:block}nav{margin-top:7px}.inputs{gap:9px;margin:14px 0}select{font-size:14px;padding:8px 5px}.left{padding:14px 12px}
+.chartHead{padding:0;flex-direction:column;gap:1px;align-items:center}.plot .val{font-size:20px}.plot .label{font-size:13px}
+footer{grid-template-columns:1fr;gap:10px}td,th{padding:10px 4px;font-size:12px}td:first-child,th:first-child{padding-left:10px}td:last-child,th:last-child{padding-right:8px}svg text{font-size:17px}.plots{gap:2px}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div><div class="eyebrow">MRI 视野研究　/　首个模拟头位</div><h1>同一脑结构在不同人画面中的位置</h1></div>
+    <nav><a href="position.png">总体比较 ↗</a><a href="structures.png">截面示意 ↗</a><a href="README.md">方法与限制 ↗</a></nav>
+  </header>
+  <div class="inputs">
+    <label>测量对象<select id="kind"><option value="point">人工标志点投影</option><option value="section">中央 5 mm 截面质心</option><option value="volume">三维结构质心投影</option></select></label>
+    <label>数据集与场强<select id="group"></select></label>
+    <label>规划切面<select id="view"><option value="axial">轴位</option><option value="sagittal" selected>矢状位</option></select></label>
+    <label>解剖位置<select id="target"></select></label>
+  </div>
+  <div class="layout">
+    <section class="paper left">
+      <div class="line">
+        <h2 id="name"></h2>
+        <button class="zoom" id="zoom" type="button">显示完整视野</button>
+      </div>
+      <p class="note details" id="info"></p>
+      <div class="plots">
+        <div class="plot"><div class="chartHead old"><span class="label">● 固定 FOV</span><span class="val" id="old"></span></div><svg id="p0" viewBox="0 0 340 330" role="img" aria-label="固定视野的个体位置"></svg></div>
+        <div class="plot"><div class="chartHead new"><span class="label">◆ 自适应 FOV</span><span class="val" id="new"></span></div><svg id="p1" viewBox="0 0 340 330" role="img" aria-label="自适应视野的个体位置"></svg></div>
+      </div>
+      <div class="changes"><strong id="change" aria-live="polite"></strong><span class="note">每点 1 人　·　两图共用刻度</span></div>
+      <p id="detail"></p>
+    </section>
+    <section class="paper right">
+      <h2>各结构的跨人距离 D</h2>
+      <p class="note">D 越小，位置越集中。差值按原始精度计算。</p>
+      <div class="scroll">
+        <table aria-label="各结构位置离散度和纳入人数"><thead><tr><th>解剖位置</th><th>人数</th><th>固定</th><th>自适应</th><th>差值</th></tr></thead><tbody id="targets"></tbody></table>
+      </div>
+    </section>
+  </div>
+  <footer>
+    <p><b>怎么看这两个点云</b>横轴为从左起占图宽的百分比，纵轴为从上起占图高的百分比。D 为任意两人同一标志或质心之间的均方根距离，单位为百分点。单个目标只作描述，差值为自适应减固定。</p>
+    <p><b>投影与切片的区别</b><span id="caution"></span> 两种方法共用配准、切面和中心。面内毫米坐标相同。分析纳入全部规划候选，包括配准有警告者。</p>
+  </footer>
+</main>
+<script id="data" type="application/json">__RESEARCH_DATA__</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id), DATA=JSON.parse(el('data').textContent);
+const labels={LHSCPD:'LHSCPD · 1.5T',SNSX:'SNSX · 7T',UNC_3T:'UNC · 3T',UNC_7T:'UNC · 7T'};
+const fmt=x=>Number.isFinite(x)?x.toFixed(2):'—',signed=x=>Number.isFinite(x)?(x>0?'+':'')+x.toFixed(2):'—';
+let zoom=true;
+function D(pts,m){
+  let s=0,n=0,k=1+2*m;
+  for(let i=0;i<pts.length;i++)for(let j=0;j<i;j++){
+    s+=(pts[i][k]-pts[j][k])**2+(pts[i][k+1]-pts[j][k+1])**2;n++;
+  }
+  return n?Math.sqrt(s/n):NaN;
+}
+const all=()=>DATA[el('kind').value][el('group').value][el('view').value];
+function setOptions(id,entries,choice){
+  const q=el(id);q.replaceChildren(...entries.map(([k,v])=>new Option(v,String(k))));
+  if([...q.options].some(x=>x.value===String(choice)))q.value=choice;
+}
+function setup(init=false){
+  const groups=Object.keys(DATA[el('kind').value]);
+  const keep=groups.includes(el('group').value);
+  setOptions('group',groups.map(k=>[k,labels[k]]),el('group').value);
+  if(!init&&!keep)el('view').value='axial';
+  setOptions('target',all().map(x=>[x.number,x.label]),init?19:keep?el('target').value:1);
+  render();
+}
+function ranges(points){
+  if(!zoom||!points.length)return [0,0,100];
+  const xs=points.flatMap(p=>[p[1],p[3]]),ys=points.flatMap(p=>[p[2],p[4]]);
+  let span=Math.max(Math.max(...xs)-Math.min(...xs),Math.max(...ys)-Math.min(...ys));
+  const width=[8,12,16,20,24,32,40,60,80,100].find(x=>x>span*1.22)||100;
+  const origin=v=>Math.min(100-width,Math.max(0,Math.round((Math.min(...v)+Math.max(...v)-width)/2)));
+  return [origin(xs),origin(ys),width];
+}
+function inspect(p){
+  document.querySelectorAll('.dot').forEach(d=>d.classList.toggle('hi',!!p&&d.dataset.who===p[0]));
+  el('detail').textContent=p
+     ?'编号 '+p[0]+'　固定 ('+fmt(p[1])+', '+fmt(p[2])+')　→　自适应 ('+fmt(p[3])+', '+fmt(p[4])+')'+
+       (p[5]==null?'':'　距层中心 '+fmt(Math.abs(p[5]))+' mm')
+     :'选择一个点可对照同一人的坐标。';
+}
+function scatter(row,m,box){
+  const svg=el('p'+m),[x0,y0,w]=box;
+  let s='<rect x="42" y="15" width="280" height="280" fill="#f6fafb"/>';
+  const x=v=>42+(v-x0)*280/w, y=v=>15+(v-y0)*280/w;
+  for(let i=0;i<=4;i++){
+    const u=x0+w*i/4,v=y0+w*i/4;
+    s+='<path stroke="#d8e4e9" fill="none" d="M42 '+y(v)+'h280 M'+x(u)+' 15v280"/>';
+    s+='<text x="'+x(u)+'" y="317" text-anchor="middle">'+u+'</text><text x="33" y="'+(y(v)+4)+'" text-anchor="end">'+v+'</text>';
+  }
+  if(!row.points.length)s+='<text x="182" y="161" text-anchor="middle">无人相交</text>';
+  for(const p of row.points){
+    const X=x(p[1+2*m]),Y=y(p[2+2*m]);
+    const attrs=' class="dot" data-who="'+p[0]+'" tabindex="0" role="img" aria-label="编号 '+p[0]+'，横向 '+fmt(p[1+2*m])+'%，纵向 '+fmt(p[2+2*m])+'%"';
+    s+=m?'<path'+attrs+' fill="#007969" d="M'+X+' '+(Y-6.2)+'l6.2 6.2 -6.2 6.2 -6.2 -6.2Z"/>'
+        :'<circle'+attrs+' fill="#446e9b" cx="'+X+'" cy="'+Y+'" r="5.1"/>';
+  }
+  svg.innerHTML=s;
+  svg.querySelectorAll('.dot').forEach((d,i)=>{
+    for(const event of ['focus','pointerenter','click'])d.addEventListener(event,()=>inspect(row.points[i]));
+  });
+}
+function render(){
+  const list=all(),row=list.find(r=>r.number===Number(el('target').value));
+  const sections=el('kind').value==='section',volume=el('kind').value==='volume';
+  const n=row.points.length;
+  const hit=sections?n:row.points.filter(p=>Math.abs(p[5])<=2.5).length;
+  el('name').textContent=row.label+(sections?' · 截面质心':volume?' · 三维质心投影':' · 标志点投影');
+  el('info').textContent=sections
+    ?'有截面的参与者 '+hit+'/'+row.n+' 人。两组纳入相同的人。'
+    :'投影纳入 '+n+' 人，其中 '+hit+' 人的'+(volume?'三维质心':'标志点')+'位于中央 5 mm 内。';
+  el('caution').textContent=sections?'仅比较中央 5 mm 内有该结构截面的人。少于两人时不计算 D。'
+     :volume?'整个结构的质心可以落在层外，即使该结构的一部分与该层相交。':'层外标志也可垂直投影到画面，投影点不代表在当前层看得到。';
+  const box=ranges(row.points);
+  for(let i=0;i<2;i++)scatter(row,i,box);
+  const before=D(row.points,0),after=D(row.points,1),delta=after-before;
+  el('old').textContent='D '+fmt(before);el('new').textContent='D '+fmt(after);
+  el('change').className=delta<0?'down':delta>0?'up':'';
+  el('change').textContent=n<2?'可比较人数不足':('差值 '+signed(delta)+' 个百分点'+(before?'　('+signed(100*delta/before)+'%)':''));
+  inspect(null);
+  if(n===0)el('detail').textContent='可切换到三维结构质心投影，查看层外的位置。';
+  el('zoom').textContent=zoom?'显示完整视野':'放大点云';
+  el('targets').replaceChildren(...list.map(r=>{
+    const tr=document.createElement('tr');
+    if(r===row)tr.className='sel';
+    const a=D(r.points,1),f=D(r.points,0);
+    const first=tr.insertCell(),btn=document.createElement('button');
+    btn.type='button';btn.textContent=r.label;btn.title=r.source;btn.setAttribute('aria-pressed',String(row===r));
+    first.appendChild(btn);
+    for(const v of [r.points.length,fmt(f),fmt(a),signed(a-f)])tr.insertCell().textContent=v;
+    tr.lastChild.className=a<f?'down':a>f?'up':'';
+    tr.addEventListener('click',()=>{el('target').value=r.number;render()});
+    return tr;
+  }));
+  const selected=document.querySelector('tr.sel'),pane=document.querySelector('.scroll');
+  const y=selected.getBoundingClientRect().top-pane.getBoundingClientRect().top;
+  if(y<42||y+selected.offsetHeight>pane.clientHeight)pane.scrollTop+=y-pane.clientHeight/2;
+}
+el('kind').onchange=()=>setup(false);
+for(const id of ['group','view','target'])el(id).onchange=render;
+el('zoom').onclick=()=>{zoom=!zoom;render()};
+setup(true);
+</script>
+</body></html>

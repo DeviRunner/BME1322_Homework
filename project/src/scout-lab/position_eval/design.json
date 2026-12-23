@@ -1,0 +1,59 @@
+{
+  "status": "Retrospective reanalysis of existing T1 simulation data. No tuning or subject exclusion by QC.",
+  "participants": {
+    "lhstest": "LHSCPD",
+    "snsx": "SNSX"
+  },
+  "n_per_cohort": 20,
+  "views": [
+    "axial",
+    "sagittal"
+  ],
+  "methods": [
+    "standard",
+    "fixed",
+    "adaptive"
+  ],
+  "primary_pose": 1,
+  "target": "Equal weight of all 32 consensus AFIDs. Compare only identically named points across people.",
+  "coordinates": "Orthogonal projection to the image, u=100*(.5+x/W), v=100*(.5-y/H), top left origin, no clipping. Keep z in mm. Projection is not visibility.",
+  "metric": "D=sqrt(mean over unordered participant pairs and landmarks of squared Euclidean distance in u,v). Units are percentage points. Smaller means less dispersion.",
+  "contrast": "Adaptive minus fixed (identical first B transformation, centre and plane). Standard to fixed isolates in-plane centering. No QC-based removal.",
+  "primary_family": "2 cohorts x 2 views. Exact paired swaps of participant methods on D squared differences, two-sided. Holm within 4. CIs for delta D by paired subject percentile bootstrap.",
+  "bootstrap": 20000,
+  "seed": 261220,
+  "sensitivity": [
+    "Normalize each axis to the same cohort geometric mean FOV as fixed. Report the unscaled mm endpoint as a physical control.",
+    "All first poses separately by point, plus AC-PC on axial and ten midline landmarks on sagittal. Keep normal offsets and central +/-2.5 mm inclusion separate.",
+    "Evaluate poses 2 and 3 separately. Within-person 1 vs 2, 1 vs 3 RMS. Leave one participant out and check change in all-landmark D.",
+    "Secondary estimate from central slab only, same 5 mm depth for both methods. Same-point pairs jointly present. Give counts. No primary inference on selected pairs."
+  ],
+  "midline": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    14,
+    19,
+    20
+  ],
+  "complementary": "UNC T1, 10 paired participants at 3T and 7T. Same frozen generic FOV pipeline, no labels until predictions locked. Group by field. Both sides separately of caudate, putamen, thalamus and hippocampus. Measure projected 3D centroids and centres of intersections with a 5 mm central slab. Descriptive only.",
+  "exclusions": "No NFBS synthetic internal landmarks, no development scans, no tuning of the planner, no pooling across sites or field strengths. Only T1 within the size estimator domain.",
+  "files": {
+    "position_eval/__init__.py": "3dba8494cfa565fa20ce2370c90349a6f9411af34f2bb1203a1a4c7bcf68a5b1",
+    "position_eval/design.py": "81812659b422579ba958807f5d34fbfbdee71ebdd0b0a50ca264d3dcba44a4c8",
+    "abc_eval/manifests/manual_subjects.json": "c073c8ec6267f7cef8dead3afe47fde19a69f50f85321bb83c8f5d407f1dd98e",
+    "abc_eval/manifests/plan_subjects.json": "495064643b12e96a6f0492d1c8f3416b01b25f76e46d3483cc732af5d86560e0",
+    "proposal_eval/data/fov_lock.json": "ce496c47d494236b710ef83dff76c27c8e5ef32325bed6ed10ec702befb51778",
+    "proposal_eval/data/split.json": "7ad683e75c200a08726ae8e00a7c4021e480baa0a53ada4bcc74f0fb35a3bb33",
+    "proposal_eval/data/acquisition.json": "f19ba1c8fe3201e20e096e41a5f27819d3800c7047b470a060dfa6366a91c7d9",
+    "proposal_eval/data/scout_support.npz": "d353841c600c9dabfbc95757774b9e786940e63c55868ea236af24165353d339",
+    "proposal_eval/out/plans_seal.json": "a9b02686fc70df46b2b941fc229b5ad48cab57cc817169160bc7654905ac7b79",
+    "proposal_eval/out/score_seal.json": "22cf4a523d500f9b90c581c6e5f47b9b324c8662763686e735e7a80bc574010a",
+    "proposal_eval/out/plans.json": "bb033faef1ee13e01a41dfe94f6580d88f17ff548e5056e07e6cec18d27ec8d1",
+    "proposal_eval/out/fov.csv": "a32d85a25ccc8bfc98359a21ac6e3159a5a88cbc6fe5ef74ae59ef9a7a0d6b33"
+  }
+}

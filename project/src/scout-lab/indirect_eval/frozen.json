@@ -1,0 +1,138 @@
+{
+  "utc": "2026-12-19T05:18:03.492472+00:00",
+  "files": {
+    "indirect_eval/__init__.py": "3172167d151e7f12f9ac4af47c1ac2a7e0bf9a0954039c724e0c8d701fb551c3",
+    "indirect_eval/study.py": "0d14b54318328f9097d8bec9298c9373680be1a0d3acdda7bb515c701a314d8b",
+    "indirect_eval/acquire.py": "f1cfd12dff057455dc6d760c5f358bb1eb024e90f33283c05e36ef525045d477",
+    "indirect_eval/predict.py": "d2ef870f9e841cf3fae7c9554b5ca4a56fa2877d7929546feac105356fbe48d8",
+    "indirect_eval/score.py": "2b77f9262610cbfd3def6c384ba3051233257bc6082316fca18efd2b10c82aec",
+    "indirect_eval/metrics.py": "72da5fde2e6c3f8910a58b693c6e568d773f45d703b684a9622932d310f799a4",
+    "indirect_eval/prescribe.cjs": "7d310f5321538a37ce67924c787dee0a30a1451d85728a54475d1a45452f5778",
+    "indirect_eval/plans.json": "2338a0d6ab040a0cfeaa3c627f08bcaf60046e798021df6899cf05946d98ed25",
+    "geometry.py": "ebcae340b8e58893684ff7c8df3153aacddca95f32cf7119c47ea12278bd7293",
+    "estimator.py": "88a5a21cd073b6601de8faffd6dbf4b514b3139b609be51d0eef5bc71fbf2f61",
+    "simulate.py": "73809490e064ab7fdbb69edb2de4dc6fc9d42b62385193ca1699411c93f971ba",
+    "references.py": "58ff15725e2ed75718798efc16073c50ac76433db1a5a804712b526bec6fa390",
+    "data/atlas/T1w.nii.gz": "f675946c0a077e0682885c3d6085f10acb0dd22b2274a6cbbf04969c08a77258",
+    "abc_eval/__init__.py": "2c7fe68b0b73a7548f6a2099d4db73dde1d0fc248b2956999285c3f495e238e0",
+    "abc_eval/motion.py": "a3a2ae0d7a2b04ab76a9ad322f04f1523fc42ae9400b3b776aee6748ebe4cd74",
+    "abc_eval/portable.py": "e4136a3cf51c8f24396d5a739158635f72329c51dfe3b879ba9dc9ad8210e3eb",
+    "abc_eval/pyramid.py": "698d1ac5cdf828f8b830fd7f333c0c72dc6e541809668329c9e1dbeca23a707e",
+    "abc_eval/engine.py": "e5a50a786926be75633f2dd39ecdb8568ce1eeec517b4dea9e49a7a2e5600c08",
+    "abc_eval/prepare.py": "ef91c51cb62754c7b15abe0372740692c2d309fd2e7de2eaeaf68c5f0d3bdb91",
+    "generalize/teacher.py": "30a13a08b675fbcaed09bcf457ecf4851b24af93226428f2c6b80edc5bfa8805",
+    "scan_agent/scanner.py": "a3670ec2c0fd5b71cf248d3dd5c80d14d693b707a3b59882ce09f9e4af8031f7",
+    "scan_agent/indirect.py": "11f7f6ffde79144652c067771a18159a21966225e7fbaae4b766d22d7e720667",
+    "scan_agent/masks.json": "18101170b4025e38fbeeccb8b2825d68990a596eafa23a88cb26b6120a5e3bd9",
+    "scan_agent/web/language.js": "3c430692030a6bc24ee35ef519501c4e098e08928ebc20a396d2b4706d474221",
+    "scan_agent/web/indirect-data.js": "fd417a2e5f64b1c94e2687f3ada68ec46942da050b525614b9a02aeaae5d8f74",
+    "scan_agent/web/indirect.js": "b2b17eb115e842fa7405c611e3a0d912ebc09ac22cca0038ce7a386aad4277f5",
+    "targeting/regions.py": "c6559f86c20c5d3c20e869965ffa3bcd296f4b809407a86a9c1ce0b24e7e5779",
+    "targeting/observe.py": "0e155b3cb11f3da939525f9d4826fbec4ffbeccb432f7e67966826e8e52300ee",
+    "abc_eval/manifests/manual_subjects.json": "c073c8ec6267f7cef8dead3afe47fde19a69f50f85321bb83c8f5d407f1dd98e",
+    "abc_eval/manifests/images.json": "61daa3df8b114ba6ef027ad915b576bbfe999e1406ae88648451a4dba4ecd42a",
+    "abc_eval/manifests/subjects.json": "943ec5ea558b81935f0c9cef3fe325ddde293d17ddc6bd8e9b3be3805ba05de9",
+    "abc_eval/manifests/development_people.json": "6b4a4fad86fd68ea51e66c744e5bfa02541794fd9447d42241ab343f5adf9cb8",
+    "abc_eval/manifests/plan_subjects.json": "495064643b12e96a6f0492d1c8f3416b01b25f76e46d3483cc732af5d86560e0",
+    "abc_eval/manifests/field_subjects.json": "6eaf2554ff2666fc6c2480ab62dd4875a30c5ea2eebdf3b38c8296e5e4912b00",
+    "abc_eval/manifests/field_images.json": "795e4e2d3e5ba91f57428d8d115cca003f658467a6bc4b9734a250858d62a384",
+    "abc_eval/manifests/reg_frozen.json": "4c7f36423c18cba6cffd931beb8f332dee8c544b642ec34e9c873add032b986a",
+    "abc_eval/models/cnn/cnn.json": "30298b7a34d2a9547bc5a89fbfd826dce990b8d1571cdeb4552bb515cb3535ea",
+    "abc_eval/models/cnn/portable.npz": "f11b54ea0bd8d2d05d7dc0696b3905599b42c9d3171a47bd267537cfbd7b3f7d",
+    "abc_eval/models/fit.json": "e733cdbc9e4ddb8c8f9ebebb86ce8f4eff06b4cacb78e30edeaa6f9130e26505",
+    "abc_eval/models/pyramid/index.json": "6d170aabde872ab30c49d4774e34f34e9cea52e577c415ffc9db7b50e207cc89",
+    "abc_eval/models/pyramid/MNI0.npy": "ec93ff67c11ea939c94923669ccf9d9c6807e59a3ebab4cc661c77ad410c9023",
+    "abc_eval/models/pyramid/MNI1.npy": "ce89843f8a1dda6aff6556caa52b90e7a28407ca2a3a32582b615e790a3140c3",
+    "abc_eval/models/pyramid/MNI2.npy": "7a3a1289ca1e2ce73634ca7f35529e422c09a2821d407e0948a1eb2149786abc",
+    "abc_eval/models/pyramid/PD0.npy": "75e9b95970459437b75ae2557587ffdcd0f9d474c1025b1162ab37404a531271",
+    "abc_eval/models/pyramid/PD1.npy": "2b95c73cafc4207fbe731acf2b52a4b5cb0ff4bd3e3fa186a1cdcfd60296cbab",
+    "abc_eval/models/pyramid/PD2.npy": "3b451eeb39983b4ca60e6d867cb03e321c67737f34796430f9aad4177b1d5104",
+    "abc_eval/models/pyramid/T10.npy": "8432129694c5655d4c03af1b446faa37d81f5d67a098ac36dd4c26bdef28eacb",
+    "abc_eval/models/pyramid/T11.npy": "a988cdb43520e3ac768fc5182fcb77e0b0bbe39fb81c52c4be4cc7d9add8da5e",
+    "abc_eval/models/pyramid/T12.npy": "21e9a850566b1815bc0d7e4bf1d00a658bc56b459b71ca12c59cb540e2176330",
+    "abc_eval/models/pyramid/T20.npy": "6e321590637332f53ca6da8ce369babe1fdbb42809b396a9f14fcbd59ee4ff76",
+    "abc_eval/models/pyramid/T21.npy": "c7ffe88d08c0400ceb0822a309b12e9038aaf64d4ee5fa9c37df5cd134472629",
+    "abc_eval/models/pyramid/T22.npy": "27920aaf11cc7526b0930d5f9110bad67084a5545722bee6fdbaade0659eb78d"
+  },
+  "shared_atlas": {
+    "atlas-data.js": "657fb9ef0edad224b9c818764d0468a099e4f01922efc65de0aa15cb0f08cbf5",
+    "anatomy.js": "db7f844175bfb296aa5ee6ef3b0f65e484ff88ad986ff10a815171539df6085f",
+    "intent.js": "e9e010b16131ce46a0aa321b972c1ac18a71ff389b067304e078d3251c63fe0e",
+    "agent.js": "2d7d2de26c16ca31c1e9d13fb13d733495544be34a1245f67bd7bd9ff865908b",
+    "volume.js": "5bd14c04d8e89ec132753690217366f5693dc73f6eb311e77036e2d264e539f2",
+    "planner.js": "a358baf30573ede330117b054626c876bd6cd1008a689c924f34f3421d909db4",
+    "planning-intent.js": "43022feede078275d4109c7f9ee8b5cc873d96b20c95671bc1d4342fa05a86c3",
+    "brain-envelope.js": "d34e423181100904c389ab68758cbbdfb9875207bb00e7738acebbaf01ee0ef1"
+  },
+  "audit": {
+    "cohorts": {
+      "SNSX": 20,
+      "LHSCPD": 40
+    },
+    "people": 60,
+    "files": 60,
+    "compared": {
+      "train": {
+        "people": 92,
+        "files": 204,
+        "shared_id": 0,
+        "shared_sha256": 0
+      },
+      "valid": {
+        "people": 26,
+        "files": 62,
+        "shared_id": 0,
+        "shared_sha256": 0
+      },
+      "reg": {
+        "people": 58,
+        "files": 152,
+        "shared_id": 0,
+        "shared_sha256": 0
+      },
+      "plan": {
+        "people": 22,
+        "files": 71,
+        "shared_id": 0,
+        "shared_sha256": 0
+      },
+      "paired_field": {
+        "people": 11,
+        "files": 99,
+        "shared_id": 0,
+        "shared_sha256": 0
+      }
+    },
+    "historical": true,
+    "snsX_train": 12
+  },
+  "targets": {
+    "pineal": 14,
+    "pmj": 4
+  },
+  "purpose": "Retrospective task holdout. No patient AFIDs or template target points in inference. Reused previous registration audit participants, new objectives, poses and scouts. The template landmarks were historically public and inspected. Not a prospective or new external cohort.",
+  "endpoints": "Primary: 3D Euclidean error in scanner RAS of the estimated pineal centre vs AFID14, mm. PMJ AFID4 is exploratory. No inference about mask Dice, angle or disease.",
+  "cohorts": "Show SNSX n=20 and LHSCPD n=40 separately. No pose-level pseudoreplication, pooling or exclusions.",
+  "perturbations": {
+    "namespace": "indirect-audit-v1-canonical",
+    "trials": [
+      1,
+      2,
+      3
+    ],
+    "translation_mm": "each axis U(-10,10)",
+    "rotation_deg": "axis uniformly random, one angle in each third of [0,10), scanner origin",
+    "data": "Native input T1w, no participant recentering. Three 161x161 T1-based scout proxies, 1.5 mm in-plane, 5 mm thick, same noise per pair."
+  },
+  "inference": "Question parsed locally through the GUI modules. Point-free B + C uses the CNN and the frozen contrast pyramid, plus the visible local anchors. No API. B learned pose partly using 12 distinct training subjects' manual midline fit including 14 and 4, never test subject AFIDs. A+C uses fixed MNI only.",
+  "comparisons": {
+    "anchor": "B + projected posterior commissure for pineal. B + brainstem centroid for PMJ. No relation.",
+    "prior": "B + relation only, no local matching.",
+    "agent": "B + relation + current C on anchors, with all fallbacks and QC flags retained.",
+    "rigid": "A + same relation/C without trained weights, training templates or participant annotations.",
+    "labelled": "Scoring-only control: project the actual template target AFID using frozen B. No search."
+  },
+  "secondary": "Participant averages of 3D error, TRE <= 3 and <= 5 mm, absolute normal offset, point within recommended slice (+/-0.5mm) or central 5 or full finite 19-slice FOV. Repeatability = within-person RMS of predicted locations mapped back into native RAS. Same 1 mm sagittal package per target for all methods.",
+  "tests": "Two-sided paired t-tests on participant means for pineal agent - anchor and agent - prior, Holm family of 4 tests (2 cohorts x 2 contrasts). Paired individual bootstrap 10000 draws, percentile 95% CI, deterministic seed. Other contrasts and PMJ descriptive. Negative mm difference favours agent.",
+  "examples": "Choose nearest to median and worst participant mean in each cohort, then nearest to their own mean and worst trial respectively. Show actual recommended slices and normal offsets."
+}

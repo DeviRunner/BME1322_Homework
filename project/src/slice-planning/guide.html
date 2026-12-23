@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark"><meta name="referrer" content="no-referrer">
+<title>切片组规划 · Atlas MRI</title>
+<style>/*STYLES*/</style>
+</head>
+<body>
+<header>
+<div class="bar wrap"><div class="brand"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M2 10L16 3L30 10L16 17Z" stroke="#6bedd9" stroke-width="2.6" stroke-linejoin="round"/><path d="M2 16L16 23L30 16M2 22L16 29L30 22" stroke="#379c96" stroke-width="2.6" stroke-linejoin="round"/></svg>Atlas <span>MRI</span></div>
+<span class="badge">标准脑模拟 · 仅供教学</span>
+<a class="jump" href="#evidence">定位依据 ↘</a></div>
+</header>
+<main class="wrap">
+  <div class="heading"><div><h1>同样看海马，切片组怎么摆？</h1><p>在同一个标准脑上切换定位规则，比较基线、覆盖范围和实际切面。</p></div><div class="meta">MNI152NLin6Asym &nbsp; / &nbsp; T1 &nbsp; / &nbsp; 1 mm</div></div>
+  <section aria-label="切片组规划演示" id="lab">
+    <nav id="protocols" aria-label="选择定位规则">
+      <button data-key="acpc" aria-pressed="true"><b>常规横断位</b><small>全脑 · AC–PC</small></button>
+      <button data-key="callosal" aria-pressed="false"><b>常规横断位</b><small>全脑 · 胼胝体前后缘</small></button>
+      <button data-key="long" aria-pressed="false"><b>海马斜横断位</b><small>专项 · 平行长轴</small></button>
+      <button data-key="short" aria-pressed="false"><b>海马斜冠状位</b><small>专项 · 垂直长轴</small></button>
+    </nav>
+    <div class="tools">
+      <div class="legend"><span class="l-cyan">当前层</span><span class="l-gold">解剖基线</span><span class="l-lilac">正中面交线</span><span class="l-pink">海马分割</span></div>
+      <div class="switches">
+        <label><input type="checkbox" id="marks" checked>参考线</label>
+        <label><input type="checkbox" id="slices" checked>逐层线</label>
+        <label><input type="checkbox" id="overlay" checked>海马</label>
+      </div>
+    </div>
+    <div class="views">
+      <figure>
+        <figcaption><span><i>01</i><strong id="name1">正中矢状位</strong></span><button id="side" class="micro" hidden>换看右侧</button><span id="xnote">X ≈ 0</span></figcaption>
+        <canvas width="744" height="706" id="sag" aria-label="矢状位参考线与切片组交线"></canvas>
+        <div class="caption" id="hint1">正在读取本地模板…</div>
+      </figure>
+      <figure>
+        <figcaption><span><i>02</i><strong id="name2">冠状位校正</strong></span><button id="roll" class="micro" aria-pressed="false">模拟侧倾 10°</button></figcaption>
+        <canvas width="744" height="706" id="check" aria-label="正交视图中的定位线"></canvas>
+        <div class="caption" id="hint2"></div>
+      </figure>
+      <figure class="result">
+        <figcaption><span><i>03</i><strong id="name3">计划切面</strong></span><span id="idx"></span></figcaption>
+        <canvas width="744" height="706" id="preview" aria-label="从标准脑三维 T1 中重采样的当前层"></canvas>
+        <div class="caption" id="hint3"></div>
+      </figure>
+    </div>
+    <div class="scrub">
+      <div class="scroll"><button id="prev" aria-label="上一层">−</button><div class="track"><div id="roiBand"></div><input id="step" aria-label="预览层号" type="range" min="1" max="33" value="14"></div><button id="next" aria-label="下一层">＋</button></div>
+      <output id="pos" for="step"></output><button id="reset">回到海马层</button>
+    </div>
+    <div class="analysis"><div><span class="kicker" id="policy">全脑覆盖</span><p id="conclusion" aria-live="polite"></p></div>
+    <div class="fact"><span id="angleLabel">基线倾角</span><b id="angle"></b></div>
+    <div class="fact"><span>层数 × 层厚</span><b id="dims"></b></div>
+    <div class="fact"><span>层组总厚度</span><b id="depth"></b></div>
+    </div>
+    <p id="note"></p><noscript>请用启用 JavaScript 的新版 Edge 或 Chrome 打开此文件。</noscript>
+  </section>
+  <article id="evidence">
+    <div class="section-head"><h2>定位依据</h2><a href="#lab">回到演示 ↑</a></div>
+    <p>先说明要做常规全脑还是海马专项。选定协议后，在两个参考面上确定方向，最后检查层组的首末端与面内视野。单个目标点只能说明哪里需要被看见。</p>
+    <div class="refs">
+      <section><h3>联影的常规颅脑流程</h3>
+        <p>上海科技大学托管的<a href="https://eshare.shanghaitech.edu.cn/sbme/yxyx/!upload/file/20220325140903_90536.pdf#page=4">联影《磁共振规范化扫描·颅脑》V1.0 第 4–8 页</a>先用三平面 scout 定位，再规划 T2 横断位。矢状像确定前后倾角，冠状像以双侧颞叶底部定左右倾角。其余常规横断序列复用 T2 的几何定位。复用前应确认头位未变。</p>
+        <p>第 5 页使用“胼胝体前后联合”这一含混表述，图中也没有逐点定义。这里将两种有明确出处的常规方案分开演示。未核实联影单独的海马 SOP，专项规则另列来源。</p>
+      </section>
+      <section><h3>全脑横断位的两种基线</h3>
+        <p><a href="https://cmab.yiigle.com/uploads/guide_html/MRI检查技术专家共识.html">《MRI检查技术专家共识》颅脑（一）</a>采用前后连合线，范围从枕骨大孔到颅顶。这里按 AFIDs 使用 AC、PC 中心。<a href="https://academy.siemens-healthineers.com/_/zh-cn/brain-scanning-standard-protocol-zh/">西门子《磁共振颅脑常规扫描推荐》图 1</a>采用胼胝体前后缘。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6111434/">定位基线综述图 6、7</a>另有胼胝体膝部与压部的下缘连线。</p>
+        <p>在冠状位核对左右高低，在横断位核对框内前后轴与大脑纵裂是否同向。左右颞底连线与中线的垂线只在近似对称时一致，出现冲突需人工检查。</p>
+      </section>
+      <section><h3>常规矢状位和冠状位</h3>
+        <p>常规矢状位以大脑纵裂走行为参照，在横断位与冠状位复核正中方向。常规冠状位在横断像上与纵裂正交，在矢状像上顺着脑干调整。可对照<a href="https://eshare.shanghaitech.edu.cn/sbme/yxyx/!upload/file/20220325140903_90536.pdf#page=9">联影颅脑第 9–10 页图示</a>和<a href="https://cmab.yiigle.com/uploads/guide_html/MRI检查技术专家共识.html">中华医学会常规颅脑条款</a>。</p>
+        <p>针对静脉的 <a href="https://eshare.shanghaitech.edu.cn/sbme/yxyx/!upload/file/20220325142835_40902.pdf#page=5">联影非增强颅内静脉 PC 3D MRV 第 5 页</a>展示了全颅覆盖的矢状位层块。说“上矢状窦”时仍应区分解剖预览与静脉成像目的。</p>
+      </section>
+      <section><h3>海马专项的双定位</h3>
+        <p><a href="https://cmab.yiigle.com/uploads/guide_html/阿尔茨海默病MR检查规范中国专家共识.html">《阿尔茨海默病MR检查规范中国专家共识》图 6–14</a>在能显示海马全长的旁矢状层上选方向。斜横断位沿长轴，在冠状面核对双颞叶。斜冠状位切过长轴的短径，在横断面使定位线垂直于大脑中线。要检查从头到尾的覆盖。</p>
+        <p><a href="https://cmab.yiigle.com/uploads/guide_html/MRI检查技术专家共识.html">颞叶与海马条款（三）</a>还区分全脑扫描和专项扫描。<a href="https://www.ilae.org/files/ilaeGuideline/RecommendationsForUseOf-StructuralMRI-Bernasconi_et_al-2019-Epilepsia.pdf#page=7">ILAE 2019 图 2</a>用垂直长轴的高分辨率冠状 T2 观察海马内部结构，针对癫痫评估。</p>
+      </section>
+    </div>
+    <section class="limits"><h3>如果只有以 (0, 0, 0) 为中心的三张定位像</h3>
+      <p>本例的 x = 0 正中层没有海马标签。首扫中心也未必就是受检者的解剖中线。Agent 可以给出模板先验和置信状态，无法确认海马长轴时应请求含海马的旁矢状参考像、已有结构像或技师确认。全脑 AC–PC 方案也要单独判断两点是否可辨。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6111434/">低质量定位像的局限</a></p>
+      <p>评估时分别比较基线夹角、中心偏差、面内四边留量和首末层覆盖。用另一位标注者或技师的独立方案作参照。随访或跨人比较要固定基线定义，再报告重复摆位的变异。</p>
+    </section>
+    <details><summary>几何计算、标志点与数据来源</summary>
+      <p>本页使用同一份 <a href="https://github.com/templateflow/tpl-MNI152NLin6Asym">TemplateFlow MNI152NLin6Asym 1 mm T1</a>、全脑掩膜和 <a href="https://fsl.fmrib.ox.ac.uk/fsl/docs/other/datasets.html">Harvard–Oxford HOSPA</a> 25% 标签 9、19。图像使用 RAS+ 毫米坐标，屏幕左侧对应解剖左侧。强度按三线性插值，标签按最近邻显示。超出模板的部分留黑，单层预览没有模拟层厚引起的部分容积效应。</p>
+      <p><a href="https://github.com/afids/tpl-MNI152NLin6Asym/blob/3fe7da44a7ce069a08ec4066723ef7e6b816583c/tpl-MNI152NLin6Asym_res-01_desc-groundtruth_afids.fcsv">AFIDs 多人平均标志点</a>按 <a href="https://slicer.readthedocs.io/en/v5.12.0/developer_guide/modules/markups.html">FCSV 编码 0</a> 解释为 RAS。AC 约 (0.40, 2.57, −5.31)，PC 约 (0.53, −25.47, −2.26)。<a href="https://afids.readthedocs.io/en/latest/AFIDSprotocol.html">标注手册</a>将 19 号点定在胼胝体前缘，20 号点定在压部下缘，不能直接当作前后两端。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10338502/">数据论文</a></p>
+      <p>胼胝体前后缘由本例模板目测近似取点 (0, 32.5, 3) 与 (0, −43.5, 13)。冠状位的颞底线取左右约 ±40、Y = −20、Z = −35.5 mm 作为对称示意。这些点尚未由技师复核。两侧海马先分别把标签投到矢状平面，各自拟合第一主轴，再将两个无向角等权平均。图中金线展示共同方向在该视图上的投影，端点是投影范围。切换左右只更换参考层。</p>
+      <p>界面用 0° 表示模板的水平线，向后上方抬起为正。所有层组含模板左右轴，面内视野设为 220 × 220 mm。若选常规，投影全脑掩膜作为覆盖代理，专项则投影双侧海马。沿法向取两端各加 3 mm 后，以 5 或 2 mm 的无间隔示意层向上取整。预览默认选择离两侧质心中点最近的一层。第二幅图只模拟参考图中头部相对屏幕的旋转，未估计个体头位。</p>
+      <p>影像与标志点的许可说明<br>Copyright (C) 1993–2009 Louis Collins, McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University.
+Permission to use, copy, modify, and distribute this software and its documentation for any purpose and without fee is
+hereby granted, provided that the above copyright notice appear in all copies.
+The authors and McGill University make no representations about the suitability of this software for any purpose.
+It is provided "as is" without express or implied warranty. The authors are not responsible for any data loss,
+equipment damage, property loss, or injury to subjects or patients resulting from the use or misuse of this software package.</p>
+      <p>MNI template copyright © 1993–2004 Louis Collins, McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University. Harvard–Oxford atlas contributors include the Harvard Center for Morphometric Analysis. See the FSL atlas reference above.</p>
+    </details>
+  </article>
+</main><footer class="wrap">BME1332 &nbsp; · &nbsp; Atlas MRI &nbsp; / &nbsp; 标准脑模拟，不连接扫描设备。</footer>
+<script>/*DATA*/</script>
+<script>/*GEOMETRY*/</script>
+<script>/*DRAW*/</script>
+<script>/*APP*/</script>
+</body></html>

@@ -1,0 +1,39 @@
+{
+  "files": {
+    "scout-lab/proposal_eval/semantic.py": "4b89067688cc4a7b356aa0a9cca0682730357174dbed6fc0fee8f1d5bdeb7f7f",
+    "scout-lab/proposal_eval/language.cjs": "4858745899638a984d020abb6c61674335a2d0eaf2ed38269aeabde68c2d5f7b",
+    "scout-lab/proposal_eval/data/prompts.csv": "1831422f5ea5265c59f2008211eaf59db3b3b53af5a97d1f0a873eabdec477e9",
+    "scout-lab/proposal_eval/data/intent_lr.json": "2e11cdcf5a7d7b59ca346d4faec5790accdaa56321f76424ce404827236da531",
+    "atlas-agent/anatomy.js": "db7f844175bfb296aa5ee6ef3b0f65e484ff88ad986ff10a815171539df6085f",
+    "atlas-agent/intent.js": "e9e010b16131ce46a0aa321b972c1ac18a71ff389b067304e078d3251c63fe0e",
+    "atlas-agent/agent.js": "2d7d2de26c16ca31c1e9d13fb13d733495544be34a1245f67bd7bd9ff865908b",
+    "atlas-agent/volume.js": "5bd14c04d8e89ec132753690217366f5693dc73f6eb311e77036e2d264e539f2",
+    "atlas-agent/planner.js": "a358baf30573ede330117b054626c876bd6cd1008a689c924f34f3421d909db4",
+    "atlas-agent/planning-intent.js": "43022feede078275d4109c7f9ee8b5cc873d96b20c95671bc1d4342fa05a86c3",
+    "atlas-agent/brain-envelope.js": "d34e423181100904c389ab68758cbbdfb9875207bb00e7738acebbaf01ee0ef1",
+    "atlas-agent/atlas-data.js": "657fb9ef0edad224b9c818764d0468a099e4f01922efc65de0aa15cb0f08cbf5",
+    "scout-lab/scan_agent/web/indirect-data.js": "fd417a2e5f64b1c94e2687f3ada68ec46942da050b525614b9a02aeaae5d8f74",
+    "scout-lab/scan_agent/web/indirect.js": "b2b17eb115e842fa7405c611e3a0d912ebc09ac22cca0038ce7a386aad4277f5",
+    "scout-lab/scan_agent/web/language.js": "3c430692030a6bc24ee35ef519501c4e098e08928ebc20a396d2b4706d474221"
+  },
+  "audit": {
+    "exact_test_collisions": 0,
+    "prior_unique_strings": 670,
+    "groups": 100,
+    "note": "No identical test request after normalisation. Lexical or conceptual familiarity is still possible."
+  },
+  "labels": "Task-specified synthetic requests. No independent human adjudication yet.",
+  "primary": [
+    "gui",
+    "keyword"
+  ],
+  "secondary": [
+    "lr",
+    "hybrid"
+  ],
+  "selected": {
+    "C": 0.25,
+    "valid_f1": 0.8994949494949495,
+    "valid_accuracy": 0.9
+  }
+}

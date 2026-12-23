@@ -1,0 +1,402 @@
+[
+  {
+    "id": "ucla-10678",
+    "site": "UCLA",
+    "name": "sub-10678/anat/sub-10678_T1w.nii.gz",
+    "split": "train",
+    "age": 24,
+    "sex": "F",
+    "group": "CONTROL",
+    "device": "35343"
+  },
+  {
+    "id": "ucla-10940",
+    "site": "UCLA",
+    "name": "sub-10940/anat/sub-10940_T1w.nii.gz",
+    "split": "train",
+    "age": 25,
+    "sex": "M",
+    "group": "CONTROL",
+    "device": "35343"
+  },
+  {
+    "id": "ucla-11044",
+    "site": "UCLA",
+    "name": "sub-11044/anat/sub-11044_T1w.nii.gz",
+    "split": "train",
+    "age": 40,
+    "sex": "M",
+    "group": "CONTROL",
+    "device": "35343"
+  },
+  {
+    "id": "ucla-11062",
+    "site": "UCLA",
+    "name": "sub-11062/anat/sub-11062_T1w.nii.gz",
+    "split": "train",
+    "age": 49,
+    "sex": "F",
+    "group": "CONTROL",
+    "device": "35426"
+  },
+  {
+    "id": "ucla-11082",
+    "site": "UCLA",
+    "name": "sub-11082/anat/sub-11082_T1w.nii.gz",
+    "split": "train",
+    "age": 25,
+    "sex": "F",
+    "group": "CONTROL",
+    "device": "35426"
+  },
+  {
+    "id": "ucla-11090",
+    "site": "UCLA",
+    "name": "sub-11090/anat/sub-11090_T1w.nii.gz",
+    "split": "train",
+    "age": 24,
+    "sex": "M",
+    "group": "CONTROL",
+    "device": "35426"
+  },
+  {
+    "id": "ucla-50013",
+    "site": "UCLA",
+    "name": "sub-50013/anat/sub-50013_T1w.nii.gz",
+    "split": "train",
+    "age": 30,
+    "sex": "M",
+    "group": "SCHZ",
+    "device": "35343"
+  },
+  {
+    "id": "ucla-50014",
+    "site": "UCLA",
+    "name": "sub-50014/anat/sub-50014_T1w.nii.gz",
+    "split": "train",
+    "age": 22,
+    "sex": "M",
+    "group": "SCHZ",
+    "device": "35343"
+  },
+  {
+    "id": "ucla-50021",
+    "site": "UCLA",
+    "name": "sub-50021/anat/sub-50021_T1w.nii.gz",
+    "split": "train",
+    "age": 41,
+    "sex": "F",
+    "group": "SCHZ",
+    "device": "35343"
+  },
+  {
+    "id": "ucla-50056",
+    "site": "UCLA",
+    "name": "sub-50056/anat/sub-50056_T1w.nii.gz",
+    "split": "train",
+    "age": 49,
+    "sex": "F",
+    "group": "SCHZ",
+    "device": "35426"
+  },
+  {
+    "id": "ucla-50058",
+    "site": "UCLA",
+    "name": "sub-50058/anat/sub-50058_T1w.nii.gz",
+    "split": "train",
+    "age": 38,
+    "sex": "F",
+    "group": "SCHZ",
+    "device": "35426"
+  },
+  {
+    "id": "ucla-50083",
+    "site": "UCLA",
+    "name": "sub-50083/anat/sub-50083_T1w.nii.gz",
+    "split": "train",
+    "age": 40,
+    "sex": "M",
+    "group": "SCHZ",
+    "device": "35426"
+  },
+  {
+    "id": "ucla-60001",
+    "site": "UCLA",
+    "name": "sub-60001/anat/sub-60001_T1w.nii.gz",
+    "split": "train",
+    "age": 48,
+    "sex": "M",
+    "group": "BIPOLAR",
+    "device": "35343"
+  },
+  {
+    "id": "ucla-60036",
+    "site": "UCLA",
+    "name": "sub-60036/anat/sub-60036_T1w.nii.gz",
+    "split": "train",
+    "age": 45,
+    "sex": "F",
+    "group": "BIPOLAR",
+    "device": "35343"
+  },
+  {
+    "id": "ucla-60038",
+    "site": "UCLA",
+    "name": "sub-60038/anat/sub-60038_T1w.nii.gz",
+    "split": "train",
+    "age": 26,
+    "sex": "M",
+    "group": "BIPOLAR",
+    "device": "35343"
+  },
+  {
+    "id": "ucla-60055",
+    "site": "UCLA",
+    "name": "sub-60055/anat/sub-60055_T1w.nii.gz",
+    "split": "train",
+    "age": 46,
+    "sex": "M",
+    "group": "BIPOLAR",
+    "device": "35426"
+  },
+  {
+    "id": "ucla-60072",
+    "site": "UCLA",
+    "name": "sub-60072/anat/sub-60072_T1w.nii.gz",
+    "split": "train",
+    "age": 25,
+    "sex": "F",
+    "group": "BIPOLAR",
+    "device": "35426"
+  },
+  {
+    "id": "ucla-60084",
+    "site": "UCLA",
+    "name": "sub-60084/anat/sub-60084_T1w.nii.gz",
+    "split": "train",
+    "age": 32,
+    "sex": "F",
+    "group": "BIPOLAR",
+    "device": "35426"
+  },
+  {
+    "id": "ucla-70021",
+    "site": "UCLA",
+    "name": "sub-70021/anat/sub-70021_T1w.nii.gz",
+    "split": "train",
+    "age": 33,
+    "sex": "M",
+    "group": "ADHD",
+    "device": "35343"
+  },
+  {
+    "id": "ucla-70029",
+    "site": "UCLA",
+    "name": "sub-70029/anat/sub-70029_T1w.nii.gz",
+    "split": "train",
+    "age": 24,
+    "sex": "F",
+    "group": "ADHD",
+    "device": "35343"
+  },
+  {
+    "id": "ucla-70046",
+    "site": "UCLA",
+    "name": "sub-70046/anat/sub-70046_T1w.nii.gz",
+    "split": "train",
+    "age": 32,
+    "sex": "M",
+    "group": "ADHD",
+    "device": "35343"
+  },
+  {
+    "id": "ucla-70061",
+    "site": "UCLA",
+    "name": "sub-70061/anat/sub-70061_T1w.nii.gz",
+    "split": "train",
+    "age": 31,
+    "sex": "F",
+    "group": "ADHD",
+    "device": "35426"
+  },
+  {
+    "id": "ucla-70065",
+    "site": "UCLA",
+    "name": "sub-70065/anat/sub-70065_T1w.nii.gz",
+    "split": "train",
+    "age": 24,
+    "sex": "M",
+    "group": "ADHD",
+    "device": "35426"
+  },
+  {
+    "id": "ucla-70083",
+    "site": "UCLA",
+    "name": "sub-70083/anat/sub-70083_T1w.nii.gz",
+    "split": "train",
+    "age": 46,
+    "sex": "F",
+    "group": "ADHD",
+    "device": "35426"
+  },
+  {
+    "id": "ucla-10631",
+    "site": "UCLA",
+    "name": "sub-10631/anat/sub-10631_T1w.nii.gz",
+    "split": "valid",
+    "age": 21,
+    "sex": "F",
+    "group": "CONTROL",
+    "device": "35343"
+  },
+  {
+    "id": "ucla-10708",
+    "site": "UCLA",
+    "name": "sub-10708/anat/sub-10708_T1w.nii.gz",
+    "split": "valid",
+    "age": 25,
+    "sex": "M",
+    "group": "CONTROL",
+    "device": "35343"
+  },
+  {
+    "id": "ucla-50064",
+    "site": "UCLA",
+    "name": "sub-50064/anat/sub-50064_T1w.nii.gz",
+    "split": "valid",
+    "age": 31,
+    "sex": "F",
+    "group": "SCHZ",
+    "device": "35426"
+  },
+  {
+    "id": "ucla-50075",
+    "site": "UCLA",
+    "name": "sub-50075/anat/sub-50075_T1w.nii.gz",
+    "split": "valid",
+    "age": 33,
+    "sex": "M",
+    "group": "SCHZ",
+    "device": "35426"
+  },
+  {
+    "id": "ucla-60008",
+    "site": "UCLA",
+    "name": "sub-60008/anat/sub-60008_T1w.nii.gz",
+    "split": "valid",
+    "age": 36,
+    "sex": "F",
+    "group": "BIPOLAR",
+    "device": "35343"
+  },
+  {
+    "id": "ucla-60011",
+    "site": "UCLA",
+    "name": "sub-60011/anat/sub-60011_T1w.nii.gz",
+    "split": "valid",
+    "age": 31,
+    "sex": "M",
+    "group": "BIPOLAR",
+    "device": "35343"
+  },
+  {
+    "id": "ucla-70069",
+    "site": "UCLA",
+    "name": "sub-70069/anat/sub-70069_T1w.nii.gz",
+    "split": "valid",
+    "age": 40,
+    "sex": "M",
+    "group": "ADHD",
+    "device": "35426"
+  },
+  {
+    "id": "ucla-70077",
+    "site": "UCLA",
+    "name": "sub-70077/anat/sub-70077_T1w.nii.gz",
+    "split": "valid",
+    "age": 23,
+    "sex": "F",
+    "group": "ADHD",
+    "device": "35426"
+  },
+  {
+    "id": "ucla-11112",
+    "site": "UCLA",
+    "name": "sub-11112/anat/sub-11112_T1w.nii.gz",
+    "split": "test",
+    "age": 29,
+    "sex": "M",
+    "group": "CONTROL",
+    "device": "35426"
+  },
+  {
+    "id": "ucla-11128",
+    "site": "UCLA",
+    "name": "sub-11128/anat/sub-11128_T1w.nii.gz",
+    "split": "test",
+    "age": 28,
+    "sex": "F",
+    "group": "CONTROL",
+    "device": "35426"
+  },
+  {
+    "id": "ucla-50010",
+    "site": "UCLA",
+    "name": "sub-50010/anat/sub-50010_T1w.nii.gz",
+    "split": "test",
+    "age": 41,
+    "sex": "M",
+    "group": "SCHZ",
+    "device": "35343"
+  },
+  {
+    "id": "ucla-50023",
+    "site": "UCLA",
+    "name": "sub-50023/anat/sub-50023_T1w.nii.gz",
+    "split": "test",
+    "age": 49,
+    "sex": "F",
+    "group": "SCHZ",
+    "device": "35343"
+  },
+  {
+    "id": "ucla-60065",
+    "site": "UCLA",
+    "name": "sub-60065/anat/sub-60065_T1w.nii.gz",
+    "split": "test",
+    "age": 37,
+    "sex": "F",
+    "group": "BIPOLAR",
+    "device": "35426"
+  },
+  {
+    "id": "ucla-60068",
+    "site": "UCLA",
+    "name": "sub-60068/anat/sub-60068_T1w.nii.gz",
+    "split": "test",
+    "age": 46,
+    "sex": "M",
+    "group": "BIPOLAR",
+    "device": "35426"
+  },
+  {
+    "id": "ucla-70004",
+    "site": "UCLA",
+    "name": "sub-70004/anat/sub-70004_T1w.nii.gz",
+    "split": "test",
+    "age": 26,
+    "sex": "F",
+    "group": "ADHD",
+    "device": "35343"
+  },
+  {
+    "id": "ucla-70010",
+    "site": "UCLA",
+    "name": "sub-70010/anat/sub-70010_T1w.nii.gz",
+    "split": "test",
+    "age": 48,
+    "sex": "M",
+    "group": "ADHD",
+    "device": "35343"
+  }
+]

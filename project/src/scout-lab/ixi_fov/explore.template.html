@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>原始扫描和三片规划的跨人构图对照</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172f43;--muted:#536d7d;--edge:#cfdee3;--teal:#007969;--blue:#416d99;--warn:#ad4629;--quiet:#f3f7f9;--paper:white}
+body{background:var(--quiet);color:var(--ink);font:15px/1.55 "Microsoft YaHei",system-ui,sans-serif;font-variant-numeric:tabular-nums;margin:0}
+main{max-width:1380px;margin:auto;padding:24px clamp(16px,3.3vw,42px)}
+p,h1,h2{margin:0}h1{font-weight:650;font-size:clamp(22px,2vw,30px);letter-spacing:.015em}h2{font-size:17px}
+header,.row{display:flex;gap:10px 16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.kicker{font-weight:650;letter-spacing:.09em;font-size:12px;color:var(--teal);margin-bottom:3px}
+nav{display:flex;gap:16px;font-size:14px;flex-wrap:wrap}
+a{color:#006c60;text-underline-offset:.3em}
+.note{font-size:13px;color:var(--muted)}#context{margin-top:6px;max-width:1060px}
+select,button{font:inherit;cursor:pointer;color:inherit}select{width:100%;background:white;font-size:15px;border:1px solid #b7cbd4;border-radius:7px;padding:8px;min-width:0;color:var(--ink)}
+button{border:1px solid var(--edge);border-radius:6px;background:var(--quiet);padding:6px 11px;font-size:13px}
+select:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #69acbc;outline-offset:2px}
+button[aria-pressed=true]{background:#dfefed;border-color:var(--teal)}
+.filters{display:grid;grid-template-columns:1.01fr 1fr 1fr .85fr;gap:15px;margin:19px 0 16px}
+label{min-width:0;font-size:13px;color:var(--muted);display:grid;gap:4px}
+.panel{background:white;border-radius:12px;border:1px solid var(--edge);overflow:hidden;min-width:0}
+.layout{display:grid;grid-template-columns:minmax(0,2.14fr) minmax(360px,1fr);gap:16px}
+.body{padding:17px 21px 16px}
+.charts{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;margin:10px 0 9px}
+.charts article{min-width:0}.title{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:3px 8px;font-size:15px;font-weight:600}
+.title b{font-size:23px;font-family:"Segoe UI",sans-serif}.title b small{font:13px "Microsoft YaHei",sans-serif}
+.old{color:var(--blue)}.new{color:var(--teal)}.bad{color:var(--warn)}
+svg{display:block;width:100%;max-height:395px;aspect-ratio:1;margin:7px auto;background:#f7fafb;border:1px solid #b8ced8;cursor:crosshair}
+svg path,svg line,svg rect{vector-effect:non-scaling-stroke}svg text{font:12px "Microsoft YaHei",sans-serif;fill:#587283}
+.plotnote{text-align:center;font-size:12.5px;color:var(--muted)}
+#detail{padding-top:11px;border-top:1px solid var(--edge);min-height:50px;font-size:13px;color:var(--muted)}
+#detail p+p{margin-top:2px}
+.tablepanel{display:flex;flex-direction:column}.tablepanel>div:first-child{padding:18px 17px 12px}.scroll{flex:1 1 0;min-height:365px;max-height:520px;overflow:auto;scrollbar-width:thin}
+.scroll{position:relative}table{width:100%;border-spacing:0;font-size:13px}th,td{padding:9px 7px;border-bottom:1px solid #e4ecef;text-align:right;white-space:nowrap}
+th{position:sticky;z-index:1;top:0;color:#526b7c;background:#edf4f7;font-weight:500}
+th:first-child,td:first-child{text-align:left;padding-left:16px;white-space:normal}th:last-child,td:last-child{padding-right:16px}
+td button{font:inherit;text-align:left;padding:0;border:none;background:none}tbody tr{cursor:pointer}tbody tr:hover{background:#f3f8f9}
+tr.active{background:#e2f3ef!important;font-weight:650}tr.active td:first-child{box-shadow:inset 3px 0 var(--teal)}
+#summary{font-size:13px;background:#f6fafb;padding:11px 17px;border-top:1px solid #e2ebee}
+footer{display:grid;grid-template-columns:1fr 1fr;gap:26px;font-size:13px;margin-top:17px;color:var(--muted)}footer b{display:block;color:var(--ink);margin-bottom:3px}
+@media(max-width:1020px){.layout{grid-template-columns:1fr}.filters{grid-template-columns:1fr 1fr}.scroll{flex-basis:auto;min-height:0;max-height:400px}}
+@media(max-width:610px){.filters{gap:9px;margin:12px 0 14px}main{padding:14px 10px}.body{padding:12px}.charts{gap:8px}
+select{font-size:14px;padding:8px 4px}nav{gap:12px;font-size:13px}h2{font-size:16px}.title{align-items:center;flex-direction:column;font-size:14px}.title b{font-size:19px}
+th,td{font-size:12px;padding:9px 4px}td:first-child,th:first-child{padding-left:10px}td:last-child,th:last-child{padding-right:9px}
+svg text{font-size:17px}.plotnote{font-size:12px}footer{grid-template-columns:1fr;gap:12px}}
+</style></head>
+<body><main>
+<header><div><p class="kicker">MRI 研究模拟　/　原始头位 · 185 人　/　第四版</p>
+<h1>同名脑结构在不同人画面中的位置</h1></div>
+<nav><a href="screen_locations.png">相对位置图</a><a href="acquired_vs_agent.png">毫米对照图</a><a href="index.html">分析说明</a></nav></header>
+<p class="note" id="context">实采框由原始影像网格还原，技师的实际操作方式未知。右图来自三张模拟定位像。队列经过事后调整，结果限于矢状位模拟。</p>
+<div class="filters">
+<label>队列和切面<select id="group"><option value="IXI">IXI　40 人 · 矢状位</option><option value="NFBS">NFBS　125 人 · 矢状位</option><option value="SNSX">SNSX　20 人 · 矢状位</option></select></label>
+<label>同名位置<select id="target"></select></label>
+<label>比较尺度<select id="scale"><option value="pp">各自实际视野 · 百分点</option><option value="mm">面内物理坐标 · mm</option></select></label>
+<label>高亮同一个人<select id="person"></select></label>
+</div>
+<div class="layout">
+ <section class="panel body">
+  <div class="row"><h2 id="title"></h2><button id="zoom" aria-pressed="false">放大点群</button></div>
+  <p class="note" id="ref"></p>
+  <div class="charts">
+   <article><div class="title old"><span>原始实采</span><b id="d0"></b></div>
+     <svg role="img" aria-label="实采位置" viewBox="0 0 400 400" id="plot0"></svg><p class="plotnote" id="desc0"></p></article>
+   <article><div class="title new"><span>Agent</span><b id="d1"></b></div>
+     <svg role="img" aria-label="规划位置" viewBox="0 0 400 400" id="plot1"></svg><p class="plotnote" id="desc1"></p></article>
+  </div>
+  <div id="detail" aria-live="polite"></div>
+ </section>
+ <section class="panel tablepanel">
+   <div><h2>每个位置的跨人距离 D</h2><p class="note" id="unit"></p></div>
+   <div class="scroll"><table><thead><tr><th>解剖位置</th><th>实采</th><th>Agent</th><th>变化</th></tr></thead><tbody id="rows"></tbody></table></div>
+   <div id="summary"></div>
+ </section>
+</div>
+<footer>
+<p><b>怎样读图</b>每个点代表一人，位置取三维参考点在画面内的投影，未必位于中央层。细线是每人全脑掩膜投影的凸包，十字是画面中心。单击点或选择编号可在两侧同时查看该人的位置和轮廓。编号只用于本次对照。</p>
+<p><b>怎样判断一致性</b>D 是两两受试者同名点距离的均方根，越小表示位置越集中。平移可以同时改善多个点。还需查看覆盖、复核提示和去掉整体平移后的结果。IXI 与 NFBS 的八区由自动分割得到，SNSX 采用人工标志。NFBS 的毫米汇总按全脑质心计算。</p>
+</footer></main>
+<script id="bundle" type="application/json">__POINTS__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),data=JSON.parse($('bundle').textContent);
+const colors=['#416d99','#007969'],fmt=x=>x.toFixed(2),f1=x=>x.toFixed(1);
+let zoom=false,stats=[],dots=[[],[]];
+const group=()=>$('group').value,db=()=>data[group()],mm=()=>$('scale').value==='mm';
+const unit=()=>mm()?'mm':'百分点',chosen=()=>+$('target').value;
+function relative(x,y,who,i){
+  const w=who.sides[i].whd;
+  return mm()?[x,y]:[100*x/w[0],100*y/w[1]];
+}
+function cloud(k,i){
+  return db().people.map(r=>{const [x,y]=r.sides[i].pts[k];return relative(x,y,r,i)});
+}
+function distance(points){
+  let n=0,s=0;
+  for(let i=0;i<points.length;i++)for(let j=0;j<i;j++){
+    s+=(points[i][0]-points[j][0])**2+(points[i][1]-points[j][1])**2;n++;
+  }
+  return Math.sqrt(s/n);
+}
+function refreshTable(){
+  const d=db();
+  stats=d.names.map((name,k)=>[0,1].map(i=>distance(cloud(k,i))));
+  $('rows').replaceChildren(...stats.map(([a,b],k)=>{
+    const tr=document.createElement('tr'),button=document.createElement('button');
+    button.textContent=d.names[k];tr.insertCell().append(button);
+    for(const x of [a,b])tr.insertCell().textContent=fmt(x);
+    const change=100*(b/a-1),td=tr.insertCell();
+    td.textContent=(change>0?'+':'')+f1(change)+'%';
+    td.className=change>0?'bad':'new';
+    tr.onclick=()=>{$('target').value=k;draw()};return tr;
+  }));
+  $('unit').textContent=unit()+'，越小越集中。点击一行切换。';
+  const pooled=group()==='NFBS'?(mm()?stats.slice(0,1):stats.slice(1)):stats;
+  const both=[0,1].map(i=>Math.sqrt(pooled.reduce((s,q)=>s+q[i]**2,0)/pooled.length));
+  $('summary').textContent=(group()==='SNSX'?'32 个人工标志汇总':(group()==='NFBS'&&mm()?'全脑质心汇总':'双侧八区汇总'))+'　'+fmt(both[0])+' → '+fmt(both[1])+' '+unit()+'。Agent 层组完整覆盖 '+d.people.filter(p=>!p.cut).length+'/'+d.people.length+' 份脑掩膜，'+d.people.filter(p=>p.flag).length+' 人有复核提示。';
+}
+function draw(){
+  const d=db(),k=chosen(),ref=+$('person').value;
+  const focused=d.people[ref],width=Math.round(d.people[0].sides[0].whd[0]);
+  const size=mm()?d.people[0].sides[0].whd[0]:100;
+  const coordinates=[cloud(k,0),cloud(k,1)];
+  const flat=coordinates.flat();
+  const span=[0,1].map(j=>[Math.min(...flat.map(p=>p[j])),Math.max(...flat.map(p=>p[j]))]);
+  const c=zoom?span.map(([u,v])=>(u+v)/2):[0,0];
+  const widthShown=zoom?Math.max(mm()?12:5,...span.map(([u,v])=>(v-u)*1.28)):size;
+  const project=([x,y])=>[200+(x-c[0])*400/widthShown,200-(y-c[1])*400/widthShown];
+  $('title').textContent=d.names[k]+'　·　'+d.people.length+' 人';
+  $('ref').textContent=group()==='SNSX'?'人工 AFIDs 共识坐标。':(group()==='NFBS'&&k===0?'人工修正全脑掩膜的三维质心。':'独立全脑分割得到的脑区质心，仅用于事后评分。');
+  $('zoom').textContent=zoom?'返回完整视野':'放大点群';
+  $('zoom').setAttribute('aria-pressed',String(zoom));
+  Array.from($('rows').rows).forEach((r,j)=>r.classList.toggle('active',j===k));
+  for(const i of [0,1]){
+    const col=colors[i],root=$('plot'+i),w=(mm()||!i?width:220);
+    $('d'+i).innerHTML=fmt(stats[k][i])+' <small>'+unit()+'</small>';
+    $('desc'+i).textContent=zoom?'局部宽度 '+f1(widthShown)+' '+unit():w+' × '+w+' mm'+(i&&mm()?'　虚线为 220 mm':'');
+    const poly=(who,hi)=>{
+      const v=who.sides[i].poly.map(([x,y])=>project(relative(x,y,who,i)).map(p=>p.toFixed(2)).join(',')).join(' ');
+      return '<polygon points="'+v+'" fill="none" stroke="'+(hi?'#132f40':col)+'" stroke-width="'+(hi?1.92:.79)+'" opacity="'+(hi?1:Math.min(.34,14/d.people.length))+'"/>';
+    };
+    const layers=[];
+    if(!zoom){
+      layers.push(...d.people.map(r=>poly(r,false)));
+      if(i&&mm()){
+        const side=220/size*400,left=(400-side)/2;
+        layers.push('<rect x="'+left+'" y="'+left+'" width="'+side+'" height="'+side+'" stroke="'+col+'" stroke-width="1" stroke-dasharray="5 4" fill="none"/>');
+      }
+      if(focused)layers.push(poly(focused,true));
+      const axis=d.view==='axial'?['左','右','前','后']:['前','后','上','下'];
+      [[13,200],[387,200],[200,15],[200,386]].forEach(([x,y],j)=>layers.push('<text text-anchor="middle" dominant-baseline="middle" x="'+x+'" y="'+y+'">'+axis[j]+'</text>'));
+    }else{
+      for(let j=1;j<=3;j++)layers.push('<path d="M'+100*j+' 0v400 M0 '+100*j+'h400" stroke="#d5e1e6" stroke-width=".8"/>');
+    }
+    const [cx,cy]=project([0,0]);
+    layers.push('<path d="M'+(cx-10)+' '+cy+'h20 M'+cx+' '+(cy-10)+'v20" stroke="#142e3f" stroke-width="1.3"/>');
+    dots[i]=coordinates[i].map(project);
+    const markers=dots[i].map(([x,y],j)=>'<circle cx="'+x+'" cy="'+y+'" r="'+(zoom?4.9:d.people.length>50?3.7:4.4)+'" fill="'+col+'" fill-opacity="'+(focused ? .49 : .81)+'" stroke="#fff" stroke-width=".6"><title>编号 '+d.people[j].id+'</title></circle>');
+    layers.push(...markers);
+    if(focused){
+      const [x,y]=dots[i][ref];
+      layers.push('<circle cx="'+x+'" cy="'+y+'" r="7" stroke="#192f40" stroke-width="2" fill="#ffc857"/>');
+    }
+    root.innerHTML=layers.join('');
+    root.setAttribute('aria-label',(i?'Agent':'原始实采')+' '+d.names[k]+' D '+fmt(stats[k][i])+' '+unit());
+  }
+  const message=s=>{const p=document.createElement('p');p.textContent=s;return p};
+  if(focused){
+    const loc=focused.sides.map(s=>'('+s.pts[k].map(f1).join(', ')+')');
+    $('detail').replaceChildren(message('编号 '+focused.id+'　实采 '+loc[0]+'　Agent '+loc[1]+' mm'),
+       message('坐标依次为画面横向、纵向和层向偏移。'+(focused.flag?'有复核提示。':'无复核提示。')+
+        (focused.cut?'默认层组有掩膜越界，体素中心损失约 '+focused.loss+'%。':'默认层组覆盖完整脑掩膜。')));
+  }else{
+    const diff=stats[k][1]-stats[k][0];
+    $('detail').replaceChildren(message('Agent 减实采　'+(diff>0?'+':'')+fmt(diff)+' '+unit()+'。'+(zoom?'两边共用局部范围。':'两侧共用刻度。')+'点击任一侧的点可高亮同一人。'),
+        message(mm()?'等宽对照只在显示和评分时采用原始宽高，Agent 规划的中心与方向保持不变。':'每张图都按实际宽高折算成百分比，图像中心为 (50%, 50%)。'));
+  }
+}
+function setup(){
+  const d=db();
+  $('target').replaceChildren(...d.names.map((name,k)=>new Option(name,k)));
+  $('person').replaceChildren(new Option('全部受试者','-1'),...d.people.map((p,k)=>new Option('编号 '+p.id+(p.cut?' · 有越界':''),k)));
+  $('target').value=0;$('person').value=-1;zoom=false;
+  refreshTable();draw();document.querySelector('.scroll').scrollTop=0;
+}
+$('group').onchange=setup;
+$('scale').onchange=()=>{refreshTable();draw()};
+$('person').onchange=draw;
+$('target').onchange=()=>{draw();const el=$('rows').querySelector('tr.active');document.querySelector('.scroll').scrollTop=Math.max(0,el.offsetTop-90)};
+$('zoom').onclick=()=>{zoom=!zoom;draw()};
+for(const i of [0,1])$('plot'+i).onclick=e=>{
+  const svg=$('plot'+i),{x,y}=new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse());
+  let best=-1,min=18;
+  dots[i].forEach(([a,b],j)=>{const d=Math.hypot(a-x,b-y);if(d<min){best=j;min=d}});
+  $('person').value=best===+$('person').value?-1:best;draw();
+};
+setup();
+</script></body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "primary": "4c7f36423c18cba6cffd931beb8f332dee8c544b642ec34e9c873add032b986a",
+  "primary_outputs": "c95a40b09a377c71b534452e4c7b5cbf2ed32664f3141a2ff71ccefc0f9922f4",
+  "utc": "2026-12-18T10:13:44.748131+00:00",
+  "files": {
+    "abc_eval/manifests/manual_subjects.json": "c073c8ec6267f7cef8dead3afe47fde19a69f50f85321bb83c8f5d407f1dd98e",
+    "abc_eval/manifests/plan_subjects.json": "495064643b12e96a6f0492d1c8f3416b01b25f76e46d3483cc732af5d86560e0",
+    "abc_eval/manifests/field_subjects.json": "6eaf2554ff2666fc6c2480ab62dd4875a30c5ea2eebdf3b38c8296e5e4912b00",
+    "abc_eval/manual_run.py": "cde74e46cd5fa1272c4068b0096fa058f948380de4f9fca5c401d5913e9ce6e5",
+    "abc_eval/manual_score.py": "90e1e9c9dd52038e96b4492be7fd374dd17a3246f429b4fe526d7e7a5a86c591",
+    "protocol.json": "64fd9a01589654d0c14345e12609304d6592b7ee9fedad74d240b1cc455f523d",
+    "external/frozen.json": "497608fc3ef10fa39955ad3faa326b8e42d2723184c334404ea04979b1ab920e",
+    "references.py": "58ff15725e2ed75718798efc16073c50ac76433db1a5a804712b526bec6fa390",
+    "data/atlas/afids.fcsv": "03ff4f63a1cd123a67e4a270e6ffda8651409a268022b9d0085bee53d72bb94c"
+  },
+  "role": "Retrospective check after seeing the primary results. Shared public historical holdouts were analyzed in earlier courses of development. Do not call these new external participants. No change of methods, model weights, thresholds or primary estimates.",
+  "groups": "All 20 historical non-training SNSX scans and all 40 LHSCPD scans, never pooled. No overlap with training, validation, any current test subject or paired-field supplement.",
+  "input": "Native file origin, one identity and three random perturbations using the frozen reg generator and history-specific keys. Identity for motion reliability only.",
+  "reference": "Use native manual AFIDs at scoring. AC and PC define the anteroposterior direction and midpoint. Fit a midsagittal plane from 10 single landmarks and 11 bilateral pair midpoints. Use that frame to transform the same atlas AC-PC plan, not a manually prescribed FOV.",
+  "measures": "Compare methods A/B/C against the manual frame using main thresholds. Compare A/B against C on identical trials, counting C-agreement/manual-miss and its converse. C flags unchanged. Average within participant then equally across people. Use descriptive 5000 paired person bootstrap intervals.",
+  "details": "Also report raw AC/PC target distances and a separate AFID19/20 genu-splenium direction and midpoint, not the outer callosal boundary line. No exposure of ground truth to the solvers."
+}

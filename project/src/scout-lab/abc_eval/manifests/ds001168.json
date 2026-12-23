@@ -1,0 +1,310 @@
+[
+  {
+    "name": "ds001168/sub-01/ses-1/anat/sub-01_ses-1_T1map.nii.gz",
+    "bytes": 41993557,
+    "etag": "0e4a09c904f73ddd4c6aa3aa2efc7a21",
+    "id": "LEI01",
+    "contrast": "T1map"
+  },
+  {
+    "name": "ds001168/sub-01/ses-1/anat/sub-01_ses-1_T1w.nii.gz",
+    "bytes": 45150266,
+    "etag": "ebec22c2826fcf1375b4c89253e781c7",
+    "id": "LEI01",
+    "contrast": "T1"
+  },
+  {
+    "name": "ds001168/sub-02/ses-1/anat/sub-02_ses-1_T1map.nii.gz",
+    "bytes": 41892496,
+    "etag": "7598f89abd0bc33b87750068ac42646a",
+    "id": "LEI02",
+    "contrast": "T1map"
+  },
+  {
+    "name": "ds001168/sub-02/ses-1/anat/sub-02_ses-1_T1w.nii.gz",
+    "bytes": 45013298,
+    "etag": "121c812efef2bbbd1eb72c18083eb5ec",
+    "id": "LEI02",
+    "contrast": "T1"
+  },
+  {
+    "name": "ds001168/sub-03/ses-1/anat/sub-03_ses-1_T1map.nii.gz",
+    "bytes": 41078302,
+    "etag": "b27e26ea16ed287663ceaba3ccf9bb48",
+    "id": "LEI03",
+    "contrast": "T1map"
+  },
+  {
+    "name": "ds001168/sub-03/ses-1/anat/sub-03_ses-1_T1w.nii.gz",
+    "bytes": 44178987,
+    "etag": "451cae408f4d962a720698ae7767d661",
+    "id": "LEI03",
+    "contrast": "T1"
+  },
+  {
+    "name": "ds001168/sub-04/ses-1/anat/sub-04_ses-1_T1map.nii.gz",
+    "bytes": 38580922,
+    "etag": "665b746ead8a0a2661fe75069e233a75",
+    "id": "LEI04",
+    "contrast": "T1map"
+  },
+  {
+    "name": "ds001168/sub-04/ses-1/anat/sub-04_ses-1_T1w.nii.gz",
+    "bytes": 41445048,
+    "etag": "64aa84b10150229e84fb7dcc3fc21e95",
+    "id": "LEI04",
+    "contrast": "T1"
+  },
+  {
+    "name": "ds001168/sub-05/ses-1/anat/sub-05_ses-1_T1map.nii.gz",
+    "bytes": 39188215,
+    "etag": "b7c11fad2a0a8f7ac03d4b7f1f0128aa",
+    "id": "LEI05",
+    "contrast": "T1map"
+  },
+  {
+    "name": "ds001168/sub-05/ses-1/anat/sub-05_ses-1_T1w.nii.gz",
+    "bytes": 42097397,
+    "etag": "6bb26dd18ad26725c0d7255aa6c48f5f",
+    "id": "LEI05",
+    "contrast": "T1"
+  },
+  {
+    "name": "ds001168/sub-06/ses-1/anat/sub-06_ses-1_T1map.nii.gz",
+    "bytes": 41097524,
+    "etag": "bf4d73afce67f537d0f53457f9eabf2c",
+    "id": "LEI06",
+    "contrast": "T1map"
+  },
+  {
+    "name": "ds001168/sub-06/ses-1/anat/sub-06_ses-1_T1w.nii.gz",
+    "bytes": 44138636,
+    "etag": "4138e71ce4093f6fe7c88c1d82b2f3a1",
+    "id": "LEI06",
+    "contrast": "T1"
+  },
+  {
+    "name": "ds001168/sub-07/ses-1/anat/sub-07_ses-1_T1map.nii.gz",
+    "bytes": 41602885,
+    "etag": "ec768fa9ab403795a276c00c00646bb1",
+    "id": "LEI07",
+    "contrast": "T1map"
+  },
+  {
+    "name": "ds001168/sub-07/ses-1/anat/sub-07_ses-1_T1w.nii.gz",
+    "bytes": 44635313,
+    "etag": "22a8f731d5b6affb46347bc0a6ef0768",
+    "id": "LEI07",
+    "contrast": "T1"
+  },
+  {
+    "name": "ds001168/sub-08/ses-1/anat/sub-08_ses-1_T1map.nii.gz",
+    "bytes": 41825213,
+    "etag": "8d47bd73f097260a721c3ec1d6accbf7",
+    "id": "LEI08",
+    "contrast": "T1map"
+  },
+  {
+    "name": "ds001168/sub-08/ses-1/anat/sub-08_ses-1_T1w.nii.gz",
+    "bytes": 45015718,
+    "etag": "68877004645b9d0181514f2b93ab8f81",
+    "id": "LEI08",
+    "contrast": "T1"
+  },
+  {
+    "name": "ds001168/sub-09/ses-1/anat/sub-09_ses-1_T1map.nii.gz",
+    "bytes": 41215738,
+    "etag": "e9eeb995180150dadc0fa8e0b3c1504f",
+    "id": "LEI09",
+    "contrast": "T1map"
+  },
+  {
+    "name": "ds001168/sub-09/ses-1/anat/sub-09_ses-1_T1w.nii.gz",
+    "bytes": 44311227,
+    "etag": "bb55a7e88faf3871b41f2e3a1e3e76bd",
+    "id": "LEI09",
+    "contrast": "T1"
+  },
+  {
+    "name": "ds001168/sub-10/ses-1/anat/sub-10_ses-1_T1map.nii.gz",
+    "bytes": 41234206,
+    "etag": "73f049e8e2a6aefd7babc049b5898377",
+    "id": "LEI10",
+    "contrast": "T1map"
+  },
+  {
+    "name": "ds001168/sub-10/ses-1/anat/sub-10_ses-1_T1w.nii.gz",
+    "bytes": 44272748,
+    "etag": "0bfc9d235082fbcf879a98ad50fbaeff",
+    "id": "LEI10",
+    "contrast": "T1"
+  },
+  {
+    "name": "ds001168/sub-11/ses-1/anat/sub-11_ses-1_T1map.nii.gz",
+    "bytes": 42422746,
+    "etag": "de60e2d80e69fa6204bd6ae3092d233c",
+    "id": "LEI11",
+    "contrast": "T1map"
+  },
+  {
+    "name": "ds001168/sub-11/ses-1/anat/sub-11_ses-1_T1w.nii.gz",
+    "bytes": 45615122,
+    "etag": "ee139e89a8b9555060194acc7921cd95",
+    "id": "LEI11",
+    "contrast": "T1"
+  },
+  {
+    "name": "ds001168/sub-12/ses-1/anat/sub-12_ses-1_T1map.nii.gz",
+    "bytes": 41208068,
+    "etag": "ff92a99f4ff39d53b69fd97db0e7c775",
+    "id": "LEI12",
+    "contrast": "T1map"
+  },
+  {
+    "name": "ds001168/sub-12/ses-1/anat/sub-12_ses-1_T1w.nii.gz",
+    "bytes": 44297620,
+    "etag": "bb569eddc42b946b902e3252eeb84491",
+    "id": "LEI12",
+    "contrast": "T1"
+  },
+  {
+    "name": "ds001168/sub-13/ses-1/anat/sub-13_ses-1_T1map.nii.gz",
+    "bytes": 39861158,
+    "etag": "f0cccd826057da58d53155c7835dec64",
+    "id": "LEI13",
+    "contrast": "T1map"
+  },
+  {
+    "name": "ds001168/sub-13/ses-1/anat/sub-13_ses-1_T1w.nii.gz",
+    "bytes": 42791085,
+    "etag": "2c162d2332875ac9fe703e983c911af9",
+    "id": "LEI13",
+    "contrast": "T1"
+  },
+  {
+    "name": "ds001168/sub-14/ses-1/anat/sub-14_ses-1_T1map.nii.gz",
+    "bytes": 41952928,
+    "etag": "7d095ea6a323231b13a3b63f4c5178ae",
+    "id": "LEI14",
+    "contrast": "T1map"
+  },
+  {
+    "name": "ds001168/sub-14/ses-1/anat/sub-14_ses-1_T1w.nii.gz",
+    "bytes": 44982975,
+    "etag": "e4b6bd61a0c8698f7a6fca65ff1fef4f",
+    "id": "LEI14",
+    "contrast": "T1"
+  },
+  {
+    "name": "ds001168/sub-15/ses-1/anat/sub-15_ses-1_T1map.nii.gz",
+    "bytes": 41700892,
+    "etag": "b10b31fb285a05f7b4c47a987c9071c1",
+    "id": "LEI15",
+    "contrast": "T1map"
+  },
+  {
+    "name": "ds001168/sub-15/ses-1/anat/sub-15_ses-1_T1w.nii.gz",
+    "bytes": 44740359,
+    "etag": "1711ba3d3ce28fa0ea6594aeb02ea38f",
+    "id": "LEI15",
+    "contrast": "T1"
+  },
+  {
+    "name": "ds001168/sub-16/ses-1/anat/sub-16_ses-1_T1map.nii.gz",
+    "bytes": 40459186,
+    "etag": "fd268d85657e5db266a7cb564fa88428",
+    "id": "LEI16",
+    "contrast": "T1map"
+  },
+  {
+    "name": "ds001168/sub-16/ses-1/anat/sub-16_ses-1_T1w.nii.gz",
+    "bytes": 43498698,
+    "etag": "ca2d6174d6afe049593cdb84068f4222",
+    "id": "LEI16",
+    "contrast": "T1"
+  },
+  {
+    "name": "ds001168/sub-17/ses-1/anat/sub-17_ses-1_T1map.nii.gz",
+    "bytes": 40977669,
+    "etag": "a2e00c408956d954be1134a882d939df",
+    "id": "LEI17",
+    "contrast": "T1map"
+  },
+  {
+    "name": "ds001168/sub-17/ses-1/anat/sub-17_ses-1_T1w.nii.gz",
+    "bytes": 43971249,
+    "etag": "44b7615ae0a6355a0316e5cf1b6ae8ad",
+    "id": "LEI17",
+    "contrast": "T1"
+  },
+  {
+    "name": "ds001168/sub-18/ses-1/anat/sub-18_ses-1_T1map.nii.gz",
+    "bytes": 43286251,
+    "etag": "c8e1e33d1f98c5c5ee72c5db8098829e",
+    "id": "LEI18",
+    "contrast": "T1map"
+  },
+  {
+    "name": "ds001168/sub-18/ses-1/anat/sub-18_ses-1_T1w.nii.gz",
+    "bytes": 46526927,
+    "etag": "550f2da46768cf6675c1307d8240ee74",
+    "id": "LEI18",
+    "contrast": "T1"
+  },
+  {
+    "name": "ds001168/sub-19/ses-1/anat/sub-19_ses-1_T1map.nii.gz",
+    "bytes": 42028652,
+    "etag": "50558d798b509708aa983946bfcb104e",
+    "id": "LEI19",
+    "contrast": "T1map"
+  },
+  {
+    "name": "ds001168/sub-19/ses-1/anat/sub-19_ses-1_T1w.nii.gz",
+    "bytes": 45214133,
+    "etag": "02dc333ee34eaf08cfb0064119604370",
+    "id": "LEI19",
+    "contrast": "T1"
+  },
+  {
+    "name": "ds001168/sub-20/ses-1/anat/sub-20_ses-1_T1map.nii.gz",
+    "bytes": 40352429,
+    "etag": "e59452ba24ac133a08a95d9ec23542d9",
+    "id": "LEI20",
+    "contrast": "T1map"
+  },
+  {
+    "name": "ds001168/sub-20/ses-1/anat/sub-20_ses-1_T1w.nii.gz",
+    "bytes": 43296161,
+    "etag": "95127df75338c39c23d9cdf4b2c2ba5e",
+    "id": "LEI20",
+    "contrast": "T1"
+  },
+  {
+    "name": "ds001168/sub-21/ses-1/anat/sub-21_ses-1_T1map.nii.gz",
+    "bytes": 39196184,
+    "etag": "1bb07e997c16d75c7c0d3c85dc42bacc",
+    "id": "LEI21",
+    "contrast": "T1map"
+  },
+  {
+    "name": "ds001168/sub-21/ses-1/anat/sub-21_ses-1_T1w.nii.gz",
+    "bytes": 42047034,
+    "etag": "47f203f4837df2beb602fcceedb10489",
+    "id": "LEI21",
+    "contrast": "T1"
+  },
+  {
+    "name": "ds001168/sub-22/ses-1/anat/sub-22_ses-1_T1map.nii.gz",
+    "bytes": 40750587,
+    "etag": "45a021c7f79fc11d5a51a9a33ff644b6",
+    "id": "LEI22",
+    "contrast": "T1map"
+  },
+  {
+    "name": "ds001168/sub-22/ses-1/anat/sub-22_ses-1_T1w.nii.gz",
+    "bytes": 43831771,
+    "etag": "d2e40df06c79024a261fae5f86b41d69",
+    "id": "LEI22",
+    "contrast": "T1"
+  }
+]

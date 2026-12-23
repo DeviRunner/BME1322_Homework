@@ -1,0 +1,174 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self' 'unsafe-inline' file:; img-src data: blob:">
+<title>Atlas MRI · 独立标注</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#eff4f5;color:#163247;max-width:1240px;padding:20px;font:15px/1.6 "Microsoft YaHei",system-ui,sans-serif}
+header,.line,.group{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header,.line{justify-content:space-between}h1{font-size:23px;margin:0}h2{font-size:18px}h3{font-size:16px;margin:0 0 8px}
+button,select,textarea{font:inherit;max-width:100%;border:1px solid #b0c4ca;border-radius:6px;background:white;color:inherit;padding:6px 12px}button,select{cursor:pointer}button:hover{border-color:#026963}button[disabled]{opacity:.45;cursor:default}
+button.on,.download{color:white;background:#096d68;border-color:#096d68}small,.muted,p{color:#486471}small{font-size:13px}p{margin:8px 0}nav{margin-block:20px 14px}
+section{background:white;padding:20px;border:1px solid #c8d8df;border-radius:10px}
+.question{font-size:clamp(20px,2.2vw,26px);padding:28px 24px;line-height:1.55;margin:13px 0 20px;background:#edf7f6;border-left:4px solid #0f7069;min-height:106px}
+.options{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin:12px 0}.options button{font-size:17px;padding-block:17px}
+textarea{width:100%;min-height:48px;display:block;margin:8px 0 13px;resize:vertical}.views{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:14px 0}
+.view{background:#102332;border-radius:6px;text-align:center;padding:9px;min-width:0;color:#e3f1f6}
+canvas{width:100%;max-width:400px;display:block;cursor:crosshair;margin:auto;touch-action:manipulation}
+.view .group{flex-wrap:nowrap;gap:5px;justify-content:center}.view input{width:65%;max-width:260px;accent-color:#67dad0}.view button{color:#153745;padding:2px 10px}
+.marks{display:grid;gap:9px;grid-template-columns:repeat(6,minmax(0,1fr));margin:8px 0 16px}.marks button{font-size:14px;padding:7px 2px}.marks strong{display:block;font-weight:600}.marks .done{background:#e2f5ef;border-color:#74aa9e;color:#006258}.attention{color:#a9421d}
+details{border-top:1px solid #d9e7e8;padding-top:11px;margin-top:15px}summary{cursor:pointer;font-weight:600}footer{padding:12px 0}
+@media(max-width:850px){.views{grid-template-columns:1fr}.marks{grid-template-columns:repeat(3,1fr)}.options{grid-template-columns:1fr 1fr}body,section{padding:12px}}
+[hidden]{display:none!important}
+</style></head><body>
+<header><h1 id="title"></h1><span id="cache" class="muted"></span></header>
+<nav class="group"><button class="on" id="sem">中文请求</button><button id="brain">全脑边界</button></nav>
+<section id="text">
+<div class="line"><h3 id="progress"></h3><button id="gap">下一条未标注</button></div>
+<p>仅考虑脑部 T1 结构像的模拟规划。根据原句决定此刻应执行的动作，每条只选一项。不要查看预测或和另一位成员讨论。</p>
+<div class="question" id="request"></div>
+<div class="options" id="labels"></div>
+<p>方向明确、在任务范围内时选轴位或正中矢状位。条件矛盾、信息不足或尚未授权规划时选澄清。超出模拟能力、要求真人接手或实际操作设备时选转人工。按最终有效意图判断。</p>
+<label>备注（歧义或判断理由，可选）<textarea id="comment" rows="2"></textarea></label>
+<div class="line"><div class="group"><button id="sPrev">上一条</button><button id="sNext">下一条</button></div><button class="download" id="saveS">导出语义标注 CSV</button></div>
+</section>
+<section id="image" hidden>
+<div class="line"><div class="group"><select id="patient" aria-label="匿名病例"></select><button id="iPrev">上一人</button><button id="iNext">下一人</button><span id="count"></span></div>
+<div class="group"><label>亮度 <input id="brightness" type="range" min="55" max="220" value="100"></label><button id="home">回到前连合</button></div></div>
+<p>浏览所有层面，点击图像移动十字线，滚轮或滑块逐层查看。在边界最外一层的组织处定位十字线，再按相应方向的记录键。重按会替换这一项。</p>
+<div class="line"><strong id="frame"></strong><small id="limits">前连合为原点，沿右、前、上方向为正。单位为 mm。</small></div>
+<div class="views" id="views"></div>
+<div id="marks" class="marks"></div>
+<div class="line"><span id="warnings" class="attention"></span><button id="undo">撤回本例上一次记录</button></div>
+<details open><summary>边界记录约定</summary>
+<p>先由两位读者确认相同的课程标注约定。追踪大脑、小脑与脑干实质的外缘，排除头皮、颅骨、硬膜外组织、静脉窦与脑表外积液。建议把正中矢状位枕骨大孔前后缘连线作为脑干下界，以下不计。若下界、伪影或缺损难以判定，留空并注明原因，稍后共同复核。</p>
+<p>本页为按 AFID 参考方向重采样的完整 T1（1 mm 网格，供课程标注）。记录最外体素时向外补 0.5 mm 以表示体素边界。左右界用 X，后前界用 Y，下上界用 Z。不得参照算法外缘或预测结果。坐标和亮度仅供本实验使用。</p></details>
+<textarea id="ic" rows="1" aria-label="本例备注" placeholder="本例备注或疑问"></textarea>
+<div class="line"><span class="muted">每例独立记录六个有符号坐标。</span><button id="saveI" class="download">导出边界标注 CSV</button></div>
+</section>
+<footer><small>在本机独立填写。保留各自导出的原表再处理分歧。若更换浏览器或移动文件，请先导出 CSV。</small></footer>
+<script type="application/json" id="data">__CONFIG__</script>
+<script>
+const languageOnly=false;
+const $=s=>document.getElementById(s),cfg=JSON.parse($('data').textContent),{letter,sem,order,origin,size,bounds}=cfg;
+const key='atlas-blind-v1-'+(languageOnly?'questions-':'full-')+letter+'-'+sem[0].id;
+$('title').textContent='独立标注 · 读者 '+letter;
+document.title=$('title').textContent;
+$('brain').hidden=languageOnly;
+let store={text:{},brain:{}};
+try{const p=JSON.parse(localStorage.getItem(key));if(p&&p.text&&p.brain)store=p}catch{}
+function persist(){
+ try{localStorage.setItem(key,JSON.stringify(store));$('cache').textContent='已在本机保存 · 完成后请导出'}
+ catch{$('cache').textContent='当前浏览器不支持本机保存，关闭前请导出'}
+}
+function csv(name,rows){
+ const keys=Object.keys(rows[0]),quote=s=>'"'+String(s??'').replaceAll('"','""')+'"';
+ const data='\uFEFF'+keys.join(',')+'\r\n'+rows.map(r=>keys.map(k=>quote(r[k])).join(',')).join('\r\n')+'\r\n';
+ const a=document.createElement('a');a.download=name+'_'+letter+'.csv';a.href=URL.createObjectURL(new Blob([data],{type:'text/csv;charset=utf-8'}));a.click();
+ setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+const labels=['轴位','矢状位','澄清','转人工'];
+let index=0;
+function speech(){
+ const r=sem[index],v=store.text[r.id]??={};
+ $('request').textContent=r.request;$('comment').value=v.comment||'';
+ $('progress').textContent='第 '+(index+1)+' / 40 条　·　已标 '+sem.filter(s=>store.text[s.id]?.action).length+' 条';
+ $('labels').replaceChildren(...labels.map(l=>{
+   const b=document.createElement('button');b.textContent=l;b.className=l===v.action?'on':'';
+   b.setAttribute('aria-pressed',String(l===v.action));b.onclick=()=>{v.action=l;persist();speech()};return b
+ }));
+ $('comment').oninput=()=>{v.comment=$('comment').value;persist()};
+}
+for(const [j,k] of ['sPrev','sNext'].entries())$(k).onclick=()=>{index=(index+(j?1:-1)+40)%40;speech()};
+$('gap').onclick=()=>{for(let i=1;i<=40;i++){let j=(index+i)%40;if(!store.text[sem[j].id]?.action){index=j;break}}speech()};
+$('saveS').onclick=()=>csv('semantic',sem.map(r=>({...r,action:store.text[r.id]?.action,comment:store.text[r.id]?.comment})));
+speech();
+if(!languageOnly){
+const names=['左界','右界','后界','前界','下界','上界'],axes=['X','Y','Z'],titles=['轴位','冠状位','矢状位'];
+// Canvas columns, rows and normal. Sagittal screen-right = posterior.
+const views=[[0,1,2,1],[0,2,1,1],[1,2,0,-1]],inc=[1,size[0],size[0]*size[1]];
+let pos=0,loc=origin.slice(),volume=null,script=null,history=[],current=null;
+function info(){return store.brain[order[pos]]??={}}
+function invalid(r){return [0,1,2].some(j=>r[bounds[j*2]]!=null&&r[bounds[j*2+1]]!=null&&r[bounds[j*2]]>=r[bounds[j*2+1]])}
+function sync(){
+ const r=info();$('count').textContent='已完成 '+order.filter(k=>bounds.every(b=>store.brain[k]?.[b]!=null)&&!invalid(store.brain[k])).length+' / 20 人';
+ $('warnings').textContent=invalid(r)?'边界顺序有误，请检查左右、前后和上下。':'';
+ $('undo').disabled=!history.length;
+ $('marks').replaceChildren(...bounds.map((key,j)=>{
+  const b=document.createElement('button'),axis=Math.floor(j/2);
+  b.className=r[key]!=null?'done':'';b.disabled=!volume;
+  b.textContent='记录'+names[j]+' ('+axes[axis]+')';
+  const v=document.createElement('strong');v.textContent=r[key]!=null?r[key].toFixed(1)+' mm':'未记录';b.append(v);
+  b.onclick=()=>{history.push([key,r[key]]);r[key]=loc[axis]-origin[axis]+(j%2?.5:-.5);persist();sync()};return b
+ }));
+}
+function set(axis,n){loc[axis]=Math.max(0,Math.min(size[axis]-1,n))}
+function draw(){
+ if(!volume)return;
+ $('frame').textContent=axes.map((k,j)=>k+' = '+(loc[j]-origin[j])).join('　');
+ const bright=Number($('brightness').value)*.01;
+ views.forEach(([u,v,w,s],i)=>{
+   const c=$('canvas'+i),ctx=c.getContext('2d'),off=document.createElement('canvas');
+   const nx=off.width=size[u],ny=off.height=size[v],a=off.getContext('2d');
+   const m=a.createImageData(nx,ny),data=m.data;
+   for(let y=0,q=0;y<ny;y++){
+     let k=loc[w]*inc[w]+(ny-1-y)*inc[v]+(s<0?(nx-1)*inc[u]:0);
+     for(let x=0;x<nx;x++,k+=s*inc[u]){
+       const value=volume[k]*bright;data[q++]=value;data[q++]=value;data[q++]=value;data[q++]=255;
+     }
+   }
+   a.putImageData(m,0,0);
+   const padX=300-nx,padY=300-ny;
+   ctx.fillStyle='#070d12';ctx.fillRect(0,0,600,600);ctx.drawImage(off,padX,padY,nx*2,ny*2);
+   const x=padX+2*(s>0?loc[u]:nx-1-loc[u])+1,y=padY+2*(ny-1-loc[v])+1;
+   ctx.lineWidth=1.45;ctx.strokeStyle='#45f2d9';ctx.beginPath();
+   ctx.moveTo(x,0);ctx.lineTo(x,y-4);ctx.moveTo(x,y+4);ctx.lineTo(x,600);
+   ctx.moveTo(0,y);ctx.lineTo(x-4,y);ctx.moveTo(x+4,y);ctx.lineTo(600,y);ctx.stroke();
+   ctx.fillStyle='white';ctx.font='bold 23px sans-serif';ctx.textAlign='center';
+   [[20,310],[580,310],[300,27],[300,591]].forEach(([X,Y],j)=>ctx.fillText((['LRAP','LRSI','APSI'][i])[j],X,Y));
+   $('slide'+i).value=loc[w];$('t'+i).textContent=titles[i]+' · '+axes[w]+' = '+(loc[w]-origin[w])+' mm';
+ })
+}
+views.forEach(([u,v,w,s],i)=>{
+ const div=document.createElement('div');div.className='view';
+ div.innerHTML='<div id="t'+i+'"></div><canvas width="600" height="600" id="canvas'+i+'" aria-label="'+titles[i]+'"></canvas><div class="group"><button id="min'+i+'">−</button><input type="range" min="0" max="'+(size[w]-1)+'" id="slide'+i+'" aria-label="'+titles[i]+'层面"><button id="plus'+i+'">+</button></div>';
+ $('views').append(div);
+ const c=$('canvas'+i);
+ c.onwheel=e=>{e.preventDefault();if(volume){set(w,loc[w]+Math.sign(e.deltaY));draw()}};
+ c.onclick=e=>{
+   if(!volume)return;
+   const r=c.getBoundingClientRect(),x=Math.floor(((e.clientX-r.left)*600/r.width-(300-size[u]))/2),y=Math.floor(((e.clientY-r.top)*600/r.height-(300-size[v]))/2);
+   if(x<0||y<0||x>=size[u]||y>=size[v])return;
+   set(u,s>0?x:size[u]-1-x);set(v,size[v]-1-y);draw();
+ };
+ $('slide'+i).oninput=()=>{set(w,Number($('slide'+i).value));draw()};
+ $('min'+i).onclick=()=>{set(w,loc[w]-1);draw()};$('plus'+i).onclick=()=>{set(w,loc[w]+1);draw()};
+});
+window.showVolume=async(id,payload)=>{
+ if(id!==current)return;
+ try{
+   const input=Uint8Array.from(atob(payload),c=>c.charCodeAt(0));
+   const stream=new Blob([input]).stream().pipeThrough(new DecompressionStream('gzip'));
+   const img=new Uint8Array(await new Response(stream).arrayBuffer());
+   if(id!==current)return;
+   if(img.length!==size[0]*size[1]*size[2])throw Error('invalid volume');
+   volume=img;draw();sync()
+ }catch(e){$('frame').textContent='影像读取失败，请用支持 gzip 解压的新版浏览器打开。'}
+};
+function load(){
+ volume=null;history=[];loc=origin.slice();current=order[pos];$('patient').value=current;$('ic').value=info().comment||'';
+ $('frame').textContent='正在读取影像…';
+ for(let i=0;i<3;i++)$('canvas'+i).getContext('2d').clearRect(0,0,600,600);
+ sync();if(script)script.remove();script=document.createElement('script');
+ script.src='volumes/'+current+'.js';script.onerror=()=>{$('frame').textContent='找不到影像。请保留同目录的 volumes 文件夹。'};document.body.append(script);
+}
+$('patient').replaceChildren(...order.map((id,i)=>new Option((i+1)+' · '+id,id)));
+$('patient').onchange=()=>{pos=order.indexOf($('patient').value);load()};
+for(const [j,k] of ['iPrev','iNext'].entries())$(k).onclick=()=>{pos=(pos+(j?1:-1)+20)%20;load()};
+$('home').onclick=()=>{loc=origin.slice();draw()};$('brightness').oninput=draw;
+$('ic').oninput=()=>{info().comment=$('ic').value;persist()};
+$('undo').onclick=()=>{if(history.length){const [k,v]=history.pop();info()[k]=v;persist();sync()}};
+$('saveI').onclick=()=>csv('fov',order.map(k=>{const b=store.brain[k]||{},r={blind:k};for(const f of bounds)r[f]=b[f];return {...r,comment:b.comment}}));
+for(const [i,k] of ['sem','brain'].entries())$(k).onclick=()=>{
+ $('text').hidden=!!i;$('image').hidden=!i;$('sem').className=i?'':'on';$('brain').className=i?'on':'';
+ if(i&&!current)load();
+};
+}
+</script></body></html>

@@ -1,0 +1,802 @@
+[
+  {
+    "name": "ds005115/sub-01/ses-01/anat/sub-01_ses-01_T1w.json",
+    "bytes": 2057,
+    "etag": "739d49222ccd7a6169bdd81a5de706ab"
+  },
+  {
+    "name": "ds005115/sub-01/ses-01/anat/sub-01_ses-01_T1w.nii.gz",
+    "bytes": 17270613,
+    "etag": "8a45ba482a3b1b4e38b74a616c8ac330"
+  },
+  {
+    "name": "ds005115/sub-01/ses-01/anat/sub-01_ses-01_acq-hippocampus_T2w.json",
+    "bytes": 2196,
+    "etag": "2a16ef43f3e42141b960d5601eb8ff1e"
+  },
+  {
+    "name": "ds005115/sub-01/ses-01/anat/sub-01_ses-01_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11680197,
+    "etag": "4e9a81c4e60637539046b9de047daf57"
+  },
+  {
+    "name": "ds005115/sub-01/ses-02/anat/sub-01_ses-02_T1w.json",
+    "bytes": 2056,
+    "etag": "09ee256c6b721c1eea412226f4e5c979"
+  },
+  {
+    "name": "ds005115/sub-01/ses-02/anat/sub-01_ses-02_T1w.nii.gz",
+    "bytes": 18564344,
+    "etag": "37a7d4e322c3eb1a7d86aea708c783d2"
+  },
+  {
+    "name": "ds005115/sub-01/ses-02/anat/sub-01_ses-02_acq-hippocampus_T2w.json",
+    "bytes": 2198,
+    "etag": "76eb8657dbed3a3b7e8bbb6e93d765bb"
+  },
+  {
+    "name": "ds005115/sub-01/ses-02/anat/sub-01_ses-02_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11347122,
+    "etag": "dda2fc8acf3427a68b7747c677cf6692"
+  },
+  {
+    "name": "ds005115/sub-01/ses-03/anat/sub-01_ses-03_T1w.json",
+    "bytes": 2057,
+    "etag": "615d9693270b43825034dd6657692c08"
+  },
+  {
+    "name": "ds005115/sub-01/ses-03/anat/sub-01_ses-03_T1w.nii.gz",
+    "bytes": 18347466,
+    "etag": "c5eb4777266314cbbe7386bfd3adcccd"
+  },
+  {
+    "name": "ds005115/sub-01/ses-03/anat/sub-01_ses-03_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "cce1eefb005ec9000e94d4cd4fb74426"
+  },
+  {
+    "name": "ds005115/sub-01/ses-03/anat/sub-01_ses-03_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11320966,
+    "etag": "c51b8ea7c2aa02e0a0f6445f6425e7a6"
+  },
+  {
+    "name": "ds005115/sub-01/ses-04/anat/sub-01_ses-04_T1w.json",
+    "bytes": 2055,
+    "etag": "b940287dd189c9f135a0af428f6809a4"
+  },
+  {
+    "name": "ds005115/sub-01/ses-04/anat/sub-01_ses-04_T1w.nii.gz",
+    "bytes": 19146838,
+    "etag": "81b8e1c01a9c0a72a55a3aca989c214a"
+  },
+  {
+    "name": "ds005115/sub-01/ses-04/anat/sub-01_ses-04_acq-hippocampus_T2w.json",
+    "bytes": 2198,
+    "etag": "ec3d821c5d1e265c65c0863baf05db99"
+  },
+  {
+    "name": "ds005115/sub-01/ses-04/anat/sub-01_ses-04_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11580681,
+    "etag": "249fd1ddbdabfbddb7d0bae032d9a169"
+  },
+  {
+    "name": "ds005115/sub-01/ses-05/anat/sub-01_ses-05_T1w.json",
+    "bytes": 2057,
+    "etag": "3e4e22f490d6abba9a07e104e2415174"
+  },
+  {
+    "name": "ds005115/sub-01/ses-05/anat/sub-01_ses-05_T1w.nii.gz",
+    "bytes": 18301375,
+    "etag": "78b58f9e8bb72ab2f15a44e3534be404"
+  },
+  {
+    "name": "ds005115/sub-01/ses-05/anat/sub-01_ses-05_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "a25efaca17f1fcc1792dc15c53a25aab"
+  },
+  {
+    "name": "ds005115/sub-01/ses-05/anat/sub-01_ses-05_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11537764,
+    "etag": "fb82997c1202f15b97ef6192d3334d4f"
+  },
+  {
+    "name": "ds005115/sub-01/ses-06/anat/sub-01_ses-06_T1w.json",
+    "bytes": 2056,
+    "etag": "12aceab48f0921388b294bca743ca923"
+  },
+  {
+    "name": "ds005115/sub-01/ses-06/anat/sub-01_ses-06_T1w.nii.gz",
+    "bytes": 18441382,
+    "etag": "0aaf99c723b33c9fe1544144a3626e32"
+  },
+  {
+    "name": "ds005115/sub-01/ses-06/anat/sub-01_ses-06_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "7556f6a9fe3fbabbfb47b280d9af8319"
+  },
+  {
+    "name": "ds005115/sub-01/ses-06/anat/sub-01_ses-06_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11556503,
+    "etag": "b1da49b24db46a38786ed9f457de3066"
+  },
+  {
+    "name": "ds005115/sub-01/ses-07/anat/sub-01_ses-07_T1w.json",
+    "bytes": 2054,
+    "etag": "5b6409aad24e1355f93853abd801cb9f"
+  },
+  {
+    "name": "ds005115/sub-01/ses-07/anat/sub-01_ses-07_T1w.nii.gz",
+    "bytes": 18377024,
+    "etag": "aa4772a2c9538a7d491cd71c5d616bdf"
+  },
+  {
+    "name": "ds005115/sub-01/ses-07/anat/sub-01_ses-07_acq-hippocampus_T2w.json",
+    "bytes": 2198,
+    "etag": "31d5c277ed6132a04537f8210a579048"
+  },
+  {
+    "name": "ds005115/sub-01/ses-07/anat/sub-01_ses-07_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11581328,
+    "etag": "224a6b3e33c32f91b99421cff9b855de"
+  },
+  {
+    "name": "ds005115/sub-01/ses-08/anat/sub-01_ses-08_T1w.json",
+    "bytes": 2057,
+    "etag": "11201f299efe60b0b68a7e4fe3c54c5b"
+  },
+  {
+    "name": "ds005115/sub-01/ses-08/anat/sub-01_ses-08_T1w.nii.gz",
+    "bytes": 18418970,
+    "etag": "e50dbe0508c4731fd2570b5c91c89799"
+  },
+  {
+    "name": "ds005115/sub-01/ses-08/anat/sub-01_ses-08_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "897fefb4d32b829fd7e7718e57db9133"
+  },
+  {
+    "name": "ds005115/sub-01/ses-08/anat/sub-01_ses-08_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11574430,
+    "etag": "791102cdccd1af2ee3c329f5abd2c934"
+  },
+  {
+    "name": "ds005115/sub-01/ses-09/anat/sub-01_ses-09_T1w.json",
+    "bytes": 2056,
+    "etag": "13ec70ba48adf9c663c901d7426430f9"
+  },
+  {
+    "name": "ds005115/sub-01/ses-09/anat/sub-01_ses-09_T1w.nii.gz",
+    "bytes": 18586994,
+    "etag": "558545c042d6b7a07afd2d90eea7de78"
+  },
+  {
+    "name": "ds005115/sub-01/ses-09/anat/sub-01_ses-09_acq-hippocampus_T2w.json",
+    "bytes": 2198,
+    "etag": "cdd06bf918be833281f03c858ca9f35d"
+  },
+  {
+    "name": "ds005115/sub-01/ses-09/anat/sub-01_ses-09_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11499600,
+    "etag": "95759381f2c9605b16445551801333a9"
+  },
+  {
+    "name": "ds005115/sub-01/ses-10/anat/sub-01_ses-10_T1w.json",
+    "bytes": 2056,
+    "etag": "94f2972f1dee6121fdf2b973d216c9a8"
+  },
+  {
+    "name": "ds005115/sub-01/ses-10/anat/sub-01_ses-10_T1w.nii.gz",
+    "bytes": 18191048,
+    "etag": "e53313c58b5a680cf395add98a2fc241"
+  },
+  {
+    "name": "ds005115/sub-01/ses-10/anat/sub-01_ses-10_acq-hippocampus_T2w.json",
+    "bytes": 2198,
+    "etag": "8a55f48966851ca114fbd195bf0f8500"
+  },
+  {
+    "name": "ds005115/sub-01/ses-10/anat/sub-01_ses-10_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11502970,
+    "etag": "835c5908e9f194085f5d2800db86b4c4"
+  },
+  {
+    "name": "ds005115/sub-01/ses-11/anat/sub-01_ses-11_T1w.json",
+    "bytes": 2057,
+    "etag": "63c038caa691a20d059061bea1aa947c"
+  },
+  {
+    "name": "ds005115/sub-01/ses-11/anat/sub-01_ses-11_T1w.nii.gz",
+    "bytes": 18526810,
+    "etag": "919cd512bbbaf2891bbc87a99cfc39f6"
+  },
+  {
+    "name": "ds005115/sub-01/ses-11/anat/sub-01_ses-11_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "22d01a19e077edf9220c1081eb46f12f"
+  },
+  {
+    "name": "ds005115/sub-01/ses-11/anat/sub-01_ses-11_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11510630,
+    "etag": "6313ad1d3244d1f86fe2d7d5561ad836"
+  },
+  {
+    "name": "ds005115/sub-01/ses-12/anat/sub-01_ses-12_T1w.json",
+    "bytes": 2052,
+    "etag": "f2185dbe71e228023f91708a77171fd7"
+  },
+  {
+    "name": "ds005115/sub-01/ses-12/anat/sub-01_ses-12_T1w.nii.gz",
+    "bytes": 18455159,
+    "etag": "59e918c194073d87c072a1d572157e95"
+  },
+  {
+    "name": "ds005115/sub-01/ses-12/anat/sub-01_ses-12_acq-hippocampus_T2w.json",
+    "bytes": 2195,
+    "etag": "0696651b88c898594337e78945cff145"
+  },
+  {
+    "name": "ds005115/sub-01/ses-12/anat/sub-01_ses-12_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11452465,
+    "etag": "1c67d9eff9c6b9f794aad6b7e15d8684"
+  },
+  {
+    "name": "ds005115/sub-01/ses-13/anat/sub-01_ses-13_T1w.json",
+    "bytes": 2055,
+    "etag": "3a00fe00486bff44b2e26a596d70ca8e"
+  },
+  {
+    "name": "ds005115/sub-01/ses-13/anat/sub-01_ses-13_T1w.nii.gz",
+    "bytes": 18654343,
+    "etag": "c98dbac29f64f76b5d91491d1025bca9"
+  },
+  {
+    "name": "ds005115/sub-01/ses-13/anat/sub-01_ses-13_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "375b8520114181e2a7671eee244ca839"
+  },
+  {
+    "name": "ds005115/sub-01/ses-13/anat/sub-01_ses-13_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11541950,
+    "etag": "9b76a00a7582005174f5867bdc907089"
+  },
+  {
+    "name": "ds005115/sub-01/ses-14/anat/sub-01_ses-14_T1w.json",
+    "bytes": 2056,
+    "etag": "f3beaf1c513d44d9302bab427493d5ed"
+  },
+  {
+    "name": "ds005115/sub-01/ses-14/anat/sub-01_ses-14_T1w.nii.gz",
+    "bytes": 16619613,
+    "etag": "5f6b28ff70f27596a4bdc3fb8e738925"
+  },
+  {
+    "name": "ds005115/sub-01/ses-14/anat/sub-01_ses-14_acq-hippocampus_T2w.json",
+    "bytes": 2198,
+    "etag": "be89024061c4176b4a8a305cf919e15e"
+  },
+  {
+    "name": "ds005115/sub-01/ses-14/anat/sub-01_ses-14_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11545634,
+    "etag": "b9f77cef94a1d31cf0f27d0296179126"
+  },
+  {
+    "name": "ds005115/sub-01/ses-15/anat/sub-01_ses-15_T1w.json",
+    "bytes": 2056,
+    "etag": "b5cc3f627c2e1455f621caf97fefc687"
+  },
+  {
+    "name": "ds005115/sub-01/ses-15/anat/sub-01_ses-15_T1w.nii.gz",
+    "bytes": 18387909,
+    "etag": "28df5b517000decba945b66c11bd7be1"
+  },
+  {
+    "name": "ds005115/sub-01/ses-15/anat/sub-01_ses-15_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "ecd1afc25385807eade3a4fc815977e7"
+  },
+  {
+    "name": "ds005115/sub-01/ses-15/anat/sub-01_ses-15_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11489921,
+    "etag": "f0991bc15e5264ee694c29515462e02e"
+  },
+  {
+    "name": "ds005115/sub-01/ses-16/anat/sub-01_ses-16_T1w.json",
+    "bytes": 2055,
+    "etag": "f2818305daa3aca341527b163751f9f6"
+  },
+  {
+    "name": "ds005115/sub-01/ses-16/anat/sub-01_ses-16_T1w.nii.gz",
+    "bytes": 18323062,
+    "etag": "59ed2642c547aadf42c98f4f4d5221f7"
+  },
+  {
+    "name": "ds005115/sub-01/ses-16/anat/sub-01_ses-16_acq-hippocampus_T2w.json",
+    "bytes": 2198,
+    "etag": "40c2718caebbb3cfdcef291eadf3a3d7"
+  },
+  {
+    "name": "ds005115/sub-01/ses-16/anat/sub-01_ses-16_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11541762,
+    "etag": "e42d78bee75d5cbb10e51c34e01208b3"
+  },
+  {
+    "name": "ds005115/sub-01/ses-17/anat/sub-01_ses-17_T1w.json",
+    "bytes": 2057,
+    "etag": "c85836e7fdf7e2e3d8b534017aee5294"
+  },
+  {
+    "name": "ds005115/sub-01/ses-17/anat/sub-01_ses-17_T1w.nii.gz",
+    "bytes": 18377770,
+    "etag": "6829ae6e667d2658947772f00cec623e"
+  },
+  {
+    "name": "ds005115/sub-01/ses-17/anat/sub-01_ses-17_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "3f5453fb06f67231b5fec90e9fb5dd6a"
+  },
+  {
+    "name": "ds005115/sub-01/ses-17/anat/sub-01_ses-17_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11599574,
+    "etag": "c41b3b479a4d0ead80a57471cf40edf1"
+  },
+  {
+    "name": "ds005115/sub-01/ses-18/anat/sub-01_ses-18_T1w.json",
+    "bytes": 2056,
+    "etag": "d3ccacac0442eafcb504a9fb0beb9718"
+  },
+  {
+    "name": "ds005115/sub-01/ses-18/anat/sub-01_ses-18_T1w.nii.gz",
+    "bytes": 18170822,
+    "etag": "632683fc5202d4e185291c9949f412a6"
+  },
+  {
+    "name": "ds005115/sub-01/ses-18/anat/sub-01_ses-18_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "918e2ab0535d79c5ba1ad4639bbaeb24"
+  },
+  {
+    "name": "ds005115/sub-01/ses-18/anat/sub-01_ses-18_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11500058,
+    "etag": "f32f8f8f0a1b29b2e1e924ead6f1d1d4"
+  },
+  {
+    "name": "ds005115/sub-01/ses-19/anat/sub-01_ses-19_T1w.json",
+    "bytes": 2055,
+    "etag": "f09453bcc1a8057446a5961df53bdf01"
+  },
+  {
+    "name": "ds005115/sub-01/ses-19/anat/sub-01_ses-19_T1w.nii.gz",
+    "bytes": 18231055,
+    "etag": "4579d984dfe8d1b9e93d0fb68b3896e5"
+  },
+  {
+    "name": "ds005115/sub-01/ses-19/anat/sub-01_ses-19_acq-hippocampus_T2w.json",
+    "bytes": 2198,
+    "etag": "3213299804eb59801580dfbf4a367e04"
+  },
+  {
+    "name": "ds005115/sub-01/ses-19/anat/sub-01_ses-19_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11534424,
+    "etag": "441765cdba7c3b94abd988e0641b3ee9"
+  },
+  {
+    "name": "ds005115/sub-01/ses-20/anat/sub-01_ses-20_T1w.json",
+    "bytes": 2056,
+    "etag": "abc903e3b0ad3f025544bab715289280"
+  },
+  {
+    "name": "ds005115/sub-01/ses-20/anat/sub-01_ses-20_T1w.nii.gz",
+    "bytes": 18226556,
+    "etag": "305e6441a84fc02de1a693411d1d7e37"
+  },
+  {
+    "name": "ds005115/sub-01/ses-20/anat/sub-01_ses-20_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "cc84214fc4f59b705cf38ac53688c2ce"
+  },
+  {
+    "name": "ds005115/sub-01/ses-20/anat/sub-01_ses-20_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11585385,
+    "etag": "35f21eec56f7ca78fff706f197df1116"
+  },
+  {
+    "name": "ds005115/sub-01/ses-21/anat/sub-01_ses-21_T1w.json",
+    "bytes": 2057,
+    "etag": "84ceef811568509bd3c04a7352949ea9"
+  },
+  {
+    "name": "ds005115/sub-01/ses-21/anat/sub-01_ses-21_T1w.nii.gz",
+    "bytes": 18660413,
+    "etag": "2bccc8362f33a87502914c57fd0c2a49"
+  },
+  {
+    "name": "ds005115/sub-01/ses-21/anat/sub-01_ses-21_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "35d9e21925426f8b5eaad63e205e03c0"
+  },
+  {
+    "name": "ds005115/sub-01/ses-21/anat/sub-01_ses-21_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11571524,
+    "etag": "c2fe63fa2f58a69ee31e40a1d0ee8162"
+  },
+  {
+    "name": "ds005115/sub-01/ses-22/anat/sub-01_ses-22_T1w.json",
+    "bytes": 2056,
+    "etag": "fa9c18597fcc481ef7f0adf75bfaf0e5"
+  },
+  {
+    "name": "ds005115/sub-01/ses-22/anat/sub-01_ses-22_T1w.nii.gz",
+    "bytes": 18298569,
+    "etag": "dc11a33e9250737ff2a3cbf4fdddf405"
+  },
+  {
+    "name": "ds005115/sub-01/ses-22/anat/sub-01_ses-22_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "51c9559e807c6a6dd9f231e6b48d061b"
+  },
+  {
+    "name": "ds005115/sub-01/ses-22/anat/sub-01_ses-22_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11515288,
+    "etag": "9a105fa3e6d6331a9b60932c440e1f5a"
+  },
+  {
+    "name": "ds005115/sub-01/ses-23/anat/sub-01_ses-23_T1w.json",
+    "bytes": 2058,
+    "etag": "f799513b112288d7cbc0bd701a73e96f"
+  },
+  {
+    "name": "ds005115/sub-01/ses-23/anat/sub-01_ses-23_T1w.nii.gz",
+    "bytes": 17768972,
+    "etag": "cdba1a9178638fd3ca6aff284547381d"
+  },
+  {
+    "name": "ds005115/sub-01/ses-23/anat/sub-01_ses-23_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "1aa15e4c275ecfdb510620666e3ac32c"
+  },
+  {
+    "name": "ds005115/sub-01/ses-23/anat/sub-01_ses-23_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11573896,
+    "etag": "deae791ef882e02c958973ceb4dedaa6"
+  },
+  {
+    "name": "ds005115/sub-01/ses-24/anat/sub-01_ses-24_T1w.json",
+    "bytes": 2056,
+    "etag": "6d3d979154cca493cef68395d6899ba6"
+  },
+  {
+    "name": "ds005115/sub-01/ses-24/anat/sub-01_ses-24_T1w.nii.gz",
+    "bytes": 18222932,
+    "etag": "205581f97c7168a580bfc06c7f5c54c7"
+  },
+  {
+    "name": "ds005115/sub-01/ses-24/anat/sub-01_ses-24_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "b715da5bdd8d9795b72325c57e3f70f5"
+  },
+  {
+    "name": "ds005115/sub-01/ses-24/anat/sub-01_ses-24_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11635663,
+    "etag": "786a4659e18f0408c27169383d842262"
+  },
+  {
+    "name": "ds005115/sub-01/ses-25/anat/sub-01_ses-25_T1w.json",
+    "bytes": 2054,
+    "etag": "5d3ea378d2cb68fe85346331f7e1f79d"
+  },
+  {
+    "name": "ds005115/sub-01/ses-25/anat/sub-01_ses-25_T1w.nii.gz",
+    "bytes": 18357400,
+    "etag": "466586f916b28493f678df263533f3c6"
+  },
+  {
+    "name": "ds005115/sub-01/ses-25/anat/sub-01_ses-25_acq-hippocampus_T2w.json",
+    "bytes": 2198,
+    "etag": "bc65c1521bf031bd6802d914c24117df"
+  },
+  {
+    "name": "ds005115/sub-01/ses-25/anat/sub-01_ses-25_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11530939,
+    "etag": "18b3d238d9525e9a5b6a39278cd4c71a"
+  },
+  {
+    "name": "ds005115/sub-01/ses-26/anat/sub-01_ses-26_T1w.json",
+    "bytes": 2056,
+    "etag": "efba0c75e8d095d175d4015cb0e0bff9"
+  },
+  {
+    "name": "ds005115/sub-01/ses-26/anat/sub-01_ses-26_T1w.nii.gz",
+    "bytes": 18376420,
+    "etag": "837cb577012a3bc3bcba11eae2a4376f"
+  },
+  {
+    "name": "ds005115/sub-01/ses-26/anat/sub-01_ses-26_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "f5a425e069f02a88753ded8e4b758683"
+  },
+  {
+    "name": "ds005115/sub-01/ses-26/anat/sub-01_ses-26_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11583695,
+    "etag": "185ca0d72dccbf452e537d0a68298f15"
+  },
+  {
+    "name": "ds005115/sub-01/ses-27/anat/sub-01_ses-27_T1w.json",
+    "bytes": 2056,
+    "etag": "d5113fad973e776a7b7dd289956ea5eb"
+  },
+  {
+    "name": "ds005115/sub-01/ses-27/anat/sub-01_ses-27_T1w.nii.gz",
+    "bytes": 18243940,
+    "etag": "e175dbf3e9cc81ffec12c7f6a12a9f29"
+  },
+  {
+    "name": "ds005115/sub-01/ses-27/anat/sub-01_ses-27_acq-hippocampus_T2w.json",
+    "bytes": 2198,
+    "etag": "f6e7a35c42371e24762db4e81dc1815d"
+  },
+  {
+    "name": "ds005115/sub-01/ses-27/anat/sub-01_ses-27_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11502166,
+    "etag": "582eb0fc40a20b1d1bb312e217fcb072"
+  },
+  {
+    "name": "ds005115/sub-01/ses-28/anat/sub-01_ses-28_T1w.json",
+    "bytes": 2057,
+    "etag": "c4558dcbf81adad1878b0850c79d7b66"
+  },
+  {
+    "name": "ds005115/sub-01/ses-28/anat/sub-01_ses-28_T1w.nii.gz",
+    "bytes": 17589980,
+    "etag": "3ec842bf747855de33b1383ac1782ace"
+  },
+  {
+    "name": "ds005115/sub-01/ses-28/anat/sub-01_ses-28_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "83fa6d09482086fd68384456995ea1cc"
+  },
+  {
+    "name": "ds005115/sub-01/ses-28/anat/sub-01_ses-28_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11687512,
+    "etag": "0eb9170dca786f1d2589f970606b3084"
+  },
+  {
+    "name": "ds005115/sub-01/ses-29/anat/sub-01_ses-29_T1w.json",
+    "bytes": 2053,
+    "etag": "91a3f08ec9e07d3ce964e2eb3f5d846d"
+  },
+  {
+    "name": "ds005115/sub-01/ses-29/anat/sub-01_ses-29_T1w.nii.gz",
+    "bytes": 18214375,
+    "etag": "a611e67575162e2f7105a9b36d03bff2"
+  },
+  {
+    "name": "ds005115/sub-01/ses-29/anat/sub-01_ses-29_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "e18c5a9e2abb497d61f582ff6a6c1388"
+  },
+  {
+    "name": "ds005115/sub-01/ses-29/anat/sub-01_ses-29_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11619139,
+    "etag": "ff2a4324318577eba55d9aa75dcc56c9"
+  },
+  {
+    "name": "ds005115/sub-01/ses-30/anat/sub-01_ses-30_T1w.json",
+    "bytes": 2056,
+    "etag": "b2b0e350da55f2cbbc4deacfeabee640"
+  },
+  {
+    "name": "ds005115/sub-01/ses-30/anat/sub-01_ses-30_T1w.nii.gz",
+    "bytes": 18098566,
+    "etag": "23e435276bc657977e3906f4710587e0"
+  },
+  {
+    "name": "ds005115/sub-01/ses-30/anat/sub-01_ses-30_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "b9914095435a3d818930ff0ad8eac9a5"
+  },
+  {
+    "name": "ds005115/sub-01/ses-30/anat/sub-01_ses-30_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11585440,
+    "etag": "95d2317cd728b5cf5205222d2d901669"
+  },
+  {
+    "name": "ds005115/sub-01/ses-31/anat/sub-01_ses-31_T1w.json",
+    "bytes": 2092,
+    "etag": "6fd491c9fe49953ed13c93de7089f3ce"
+  },
+  {
+    "name": "ds005115/sub-01/ses-31/anat/sub-01_ses-31_T1w.nii.gz",
+    "bytes": 17955929,
+    "etag": "85f8e2d78761ffbfda8eae5251130878"
+  },
+  {
+    "name": "ds005115/sub-01/ses-31/anat/sub-01_ses-31_acq-hippocampus_T2w.json",
+    "bytes": 2198,
+    "etag": "65b031e5d5147a6cbaa9f4c45ce5fff7"
+  },
+  {
+    "name": "ds005115/sub-01/ses-31/anat/sub-01_ses-31_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11600051,
+    "etag": "7c0123f246c832b50ffeaddb5f509703"
+  },
+  {
+    "name": "ds005115/sub-01/ses-32/anat/sub-01_ses-32_T1w.json",
+    "bytes": 2055,
+    "etag": "075743601face2672d46cb50116fc62c"
+  },
+  {
+    "name": "ds005115/sub-01/ses-32/anat/sub-01_ses-32_T1w.nii.gz",
+    "bytes": 18267628,
+    "etag": "093061c1af2ad38e14f91e368da98fe3"
+  },
+  {
+    "name": "ds005115/sub-01/ses-32/anat/sub-01_ses-32_acq-hippocampus_T2w.json",
+    "bytes": 2196,
+    "etag": "48937f2b03de45464739743b2d5f2a99"
+  },
+  {
+    "name": "ds005115/sub-01/ses-32/anat/sub-01_ses-32_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11583480,
+    "etag": "10affdbbcd3deb8255053a60355019fa"
+  },
+  {
+    "name": "ds005115/sub-01/ses-33/anat/sub-01_ses-33_T1w.json",
+    "bytes": 2057,
+    "etag": "99102897b2e19ae9eab1f6c173cdbc19"
+  },
+  {
+    "name": "ds005115/sub-01/ses-33/anat/sub-01_ses-33_T1w.nii.gz",
+    "bytes": 18135669,
+    "etag": "825604b9d5c77f5cb7d6da6ef397f341"
+  },
+  {
+    "name": "ds005115/sub-01/ses-33/anat/sub-01_ses-33_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "1b4ccc161741c7daa0787c0db92c97c2"
+  },
+  {
+    "name": "ds005115/sub-01/ses-33/anat/sub-01_ses-33_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11602874,
+    "etag": "01bee2565e03b4bf267ac5924addea88"
+  },
+  {
+    "name": "ds005115/sub-01/ses-34/anat/sub-01_ses-34_T1w.json",
+    "bytes": 2057,
+    "etag": "3d7c24fe7de8670268d81a10cd898c27"
+  },
+  {
+    "name": "ds005115/sub-01/ses-34/anat/sub-01_ses-34_T1w.nii.gz",
+    "bytes": 18028844,
+    "etag": "e324665273afb1a62cbe0aa87a23a82e"
+  },
+  {
+    "name": "ds005115/sub-01/ses-34/anat/sub-01_ses-34_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "493f6bc873679f7a3ac354a234e0f63f"
+  },
+  {
+    "name": "ds005115/sub-01/ses-34/anat/sub-01_ses-34_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11680997,
+    "etag": "7d8614bd2fa0af355f8f610919816c0f"
+  },
+  {
+    "name": "ds005115/sub-01/ses-35/anat/sub-01_ses-35_T1w.json",
+    "bytes": 2056,
+    "etag": "7d6bfaf504b8adc592f282e17ba0b00a"
+  },
+  {
+    "name": "ds005115/sub-01/ses-35/anat/sub-01_ses-35_T1w.nii.gz",
+    "bytes": 18182818,
+    "etag": "72dde4d1992af83033d4248009d69444"
+  },
+  {
+    "name": "ds005115/sub-01/ses-35/anat/sub-01_ses-35_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "0a1e327303697d2207bd56cc316cb401"
+  },
+  {
+    "name": "ds005115/sub-01/ses-35/anat/sub-01_ses-35_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11529306,
+    "etag": "0f2cf536600a58fb9c84de629fabb847"
+  },
+  {
+    "name": "ds005115/sub-01/ses-36/anat/sub-01_ses-36_T1w.json",
+    "bytes": 2056,
+    "etag": "5e8de4d0404fbe74a54be1766d22ca3a"
+  },
+  {
+    "name": "ds005115/sub-01/ses-36/anat/sub-01_ses-36_T1w.nii.gz",
+    "bytes": 18169752,
+    "etag": "108012569112e16bdc4a5d3f8378f73f"
+  },
+  {
+    "name": "ds005115/sub-01/ses-36/anat/sub-01_ses-36_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "800f1819bd8b60f3a41e926be8edb351"
+  },
+  {
+    "name": "ds005115/sub-01/ses-36/anat/sub-01_ses-36_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11552374,
+    "etag": "740e5a3fcb8b994eb0dd2c4c933da486"
+  },
+  {
+    "name": "ds005115/sub-01/ses-37/anat/sub-01_ses-37_T1w.json",
+    "bytes": 2058,
+    "etag": "2b904d2ee36aef79717495f248a27f26"
+  },
+  {
+    "name": "ds005115/sub-01/ses-37/anat/sub-01_ses-37_T1w.nii.gz",
+    "bytes": 18508292,
+    "etag": "d57dd38ca8b5b8b2efe4f0a31104c012"
+  },
+  {
+    "name": "ds005115/sub-01/ses-37/anat/sub-01_ses-37_acq-hippocampus_T2w.json",
+    "bytes": 2198,
+    "etag": "8eec468f793ae78402a6f6cc35884a17"
+  },
+  {
+    "name": "ds005115/sub-01/ses-37/anat/sub-01_ses-37_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11586849,
+    "etag": "d3bdbf59ba5667b90034afc9a53389e9"
+  },
+  {
+    "name": "ds005115/sub-01/ses-38/anat/sub-01_ses-38_T1w.json",
+    "bytes": 2056,
+    "etag": "d1517de081d75301f4f4f952fdb08615"
+  },
+  {
+    "name": "ds005115/sub-01/ses-38/anat/sub-01_ses-38_T1w.nii.gz",
+    "bytes": 18196997,
+    "etag": "193697fa5bbb29756a19ee335eeeea0d"
+  },
+  {
+    "name": "ds005115/sub-01/ses-38/anat/sub-01_ses-38_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "4ace9a75681f0b0451bee6178dda9c39"
+  },
+  {
+    "name": "ds005115/sub-01/ses-38/anat/sub-01_ses-38_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11588103,
+    "etag": "22885912151ea3da60ffbfbee7636945"
+  },
+  {
+    "name": "ds005115/sub-01/ses-39/anat/sub-01_ses-39_T1w.json",
+    "bytes": 2056,
+    "etag": "70306e5fccf1ee889228052cc154bf55"
+  },
+  {
+    "name": "ds005115/sub-01/ses-39/anat/sub-01_ses-39_T1w.nii.gz",
+    "bytes": 18357679,
+    "etag": "e871aef084823ec5fc1cdcde5c683009"
+  },
+  {
+    "name": "ds005115/sub-01/ses-39/anat/sub-01_ses-39_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "c8d02e478007c96213174bb1730c49e4"
+  },
+  {
+    "name": "ds005115/sub-01/ses-39/anat/sub-01_ses-39_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11636490,
+    "etag": "349e0f8827c658fe7b7427b0ebd2665c"
+  },
+  {
+    "name": "ds005115/sub-01/ses-40/anat/sub-01_ses-40_T1w.json",
+    "bytes": 2058,
+    "etag": "8b65fdcddb367682052b860d2ec7331b"
+  },
+  {
+    "name": "ds005115/sub-01/ses-40/anat/sub-01_ses-40_T1w.nii.gz",
+    "bytes": 17797235,
+    "etag": "e29334c67e45faaabbbb66165401d09e"
+  },
+  {
+    "name": "ds005115/sub-01/ses-40/anat/sub-01_ses-40_acq-hippocampus_T2w.json",
+    "bytes": 2199,
+    "etag": "492d62bd01a88d07287596f184da0f7a"
+  },
+  {
+    "name": "ds005115/sub-01/ses-40/anat/sub-01_ses-40_acq-hippocampus_T2w.nii.gz",
+    "bytes": 11682026,
+    "etag": "73b19e9cae9839d344b2a5ab7ab03b47"
+  }
+]

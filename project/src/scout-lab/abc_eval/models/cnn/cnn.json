@@ -1,0 +1,26 @@
+{
+  "config": {
+    "seed": 1332,
+    "epochs": 36,
+    "batch": 24,
+    "device": "auto",
+    "name": "cnn"
+  },
+  "device": "cuda",
+  "torch": "2.2.1",
+  "trainer": "5ceb1d736ed4622214252d4d86d3e86b53eddda6ea1a2dfc9d21ff0b8193cc1c",
+  "source": "e733cdbc9e4ddb8c8f9ebebb86ce8f4eff06b4cacb78e30edeaa6f9130e26505",
+  "weights": "ffa1a18a1b870dcfe7af17e5fd5fd81be5a29e90319a369a0baf0774f92f6e3e",
+  "portable": "f11b54ea0bd8d2d05d7dc0696b3905599b42c9d3171a47bd267537cfbd7b3f7d",
+  "valid": {
+    "center": 3.2992799282073975,
+    "rotvec": 3.526458501815796,
+    "acc": 0.9957264957264957,
+    "loss": 6.834285552175637,
+    "epoch": 32,
+    "seconds": 394.22,
+    "train_loss": 0.012362043062845865
+  },
+  "history": "0e280d551c5d403f6a1c5bc0934d4a11c2d8c63820360351a725416358d2d8ce",
+  "rule": "minimum subject mean of anchor error (mm) + rotvec difference (deg) + 2*wrong contrast on validation"
+}

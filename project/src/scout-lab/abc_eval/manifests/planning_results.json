@@ -1,0 +1,14 @@
+{
+  "protocol": "c3de65a09723d206b218cdd5f2cfbdbfcb6b6d91960ba7826f92999afb6edb41",
+  "outputs": "61e060a7ae5c0f154e0e03792e1ba99911068c4cfbb0b1546a5b4e25b8a18463",
+  "files": {
+    "abc_eval/results/planning/trials.csv": "4ec8b0ec5af74dd33a5b0eea416bc6529ed88380e654fa993f6d02805ed40fa5",
+    "abc_eval/results/planning/metrics.csv": "3f4d8486392d01870473b5fe2374dbf33ea30b1e87a2ed2354bbc6d54cf40220",
+    "abc_eval/results/planning/cohort.csv": "61ccdbcb03741c9f1ebbeb5e2f7b6e7b5b4fafdc8c67f8cdb167c546904f0de3",
+    "abc_eval/results/planning/paper.csv": "d3b0714ec96bf6760bba3b3dac0cb68184307d2865c610b30678b75f7f1c3e0b",
+    "abc_eval/results/planning/acquired.csv": "306bbf5b85f0b5ac878b26853f002452f25e8b1573633746513cb47b249ad725",
+    "abc_eval/results/planning/target.csv": "19ddfc7397312c5a6c192e944bba7d64c93af7b01ab6e24ac83daf56c86410a3",
+    "abc_eval/results/planning/references.json": "f0fc8bea8ff0039d96c920c8edf28816e94c212293c606be71e35165e7bf174b",
+    "abc_eval/results/planning/summary.json": "f6fcd81d3f243046cc6ffe747741d454430fa000f33522ba2abb694f32947285"
+  }
+}

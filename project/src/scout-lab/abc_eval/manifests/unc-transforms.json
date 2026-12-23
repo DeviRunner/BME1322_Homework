@@ -1,0 +1,72 @@
+[
+  {
+    "id": "sub-01",
+    "filename": "dataset/Aligned/invol2refvol_sub-01_3Tt1w_7Tt1w.txt",
+    "sha": "d15194d8e0ee47f42dec57ab39a77e521f8a56ba4ed2230d5a922901510fb503",
+    "crc": 1969597828,
+    "crc7same": true
+  },
+  {
+    "id": "sub-02",
+    "filename": "dataset/Aligned/invol2refvol_sub-02_3Tt1w_7Tt1w.txt",
+    "sha": "ce183676f6647ecdbc4fef4fdea7e3d6d4f90509899775de9758dae785261f75",
+    "crc": 1138457585,
+    "crc7same": true
+  },
+  {
+    "id": "sub-03",
+    "filename": "dataset/Aligned/invol2refvol_sub-03_3Tt1w_7Tt1w.txt",
+    "sha": "68170c7ac6b0b2fdd518351d52924c5dc69c474dfe88c7a3dc3d682da0d90c87",
+    "crc": 2136487313,
+    "crc7same": true
+  },
+  {
+    "id": "sub-04",
+    "filename": "dataset/Aligned/invol2refvol_sub-04_3Tt1w_7Tt1w.txt",
+    "sha": "e7bec352baf44e83f9b6eaa223e5cf69578ca4ac83279ed59acf156ff27a9eb8",
+    "crc": 2587616755,
+    "crc7same": true
+  },
+  {
+    "id": "sub-05",
+    "filename": "dataset/Aligned/invol2refvol_sub-05_3Tt1w_7Tt1w.txt",
+    "sha": "65e260c3dbfd10f60c125b11fc0e678808ca0f09cfc9996f60155581970048a1",
+    "crc": 2818970288,
+    "crc7same": true
+  },
+  {
+    "id": "sub-06",
+    "filename": "dataset/Aligned/invol2refvol_sub-06_3Tt1w_7Tt1w.txt",
+    "sha": "9c5b4bbdb07fba534037d1417b9a4af9d936c538542073b6ec54215a87d6a134",
+    "crc": 3524214855,
+    "crc7same": true
+  },
+  {
+    "id": "sub-07",
+    "filename": "dataset/Aligned/invol2refvol_sub-07_3Tt1w_7Tt1w.txt",
+    "sha": "239bf655a5e1e69313b350bd306c6dd3e87d8f9b4f93bc00991c489fb2a24b98",
+    "crc": 2112302415,
+    "crc7same": true
+  },
+  {
+    "id": "sub-08",
+    "filename": "dataset/Aligned/invol2refvol_sub-08_3Tt1w_7Tt1w.txt",
+    "sha": "8fa9de1cff3af287b2384faf90b0b959b266927f4eec7ec696b72ca0a3e04185",
+    "crc": 2630425979,
+    "crc7same": true
+  },
+  {
+    "id": "sub-09",
+    "filename": "dataset/Aligned/invol2refvol_sub-09_3Tt1w_7Tt1w.txt",
+    "sha": "0ab07b5c6f7217e99590ed0b140cf63b072afd4c62798b3e0ac7dfdf3a4cc71f",
+    "crc": 1387553480,
+    "crc7same": true
+  },
+  {
+    "id": "sub-10",
+    "filename": "dataset/Aligned/invol2refvol_sub-10_3Tt1w_7Tt1w.txt",
+    "sha": "4819ecc685d18c5733c8bcbf2d687960fbf33f13cdf4a77bad60f08597b71d31",
+    "crc": 3072961519,
+    "crc7same": true
+  }
+]

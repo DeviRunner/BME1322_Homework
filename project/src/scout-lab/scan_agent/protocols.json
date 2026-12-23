@@ -1,0 +1,466 @@
+{
+  "version": "1.0",
+  "scope": "教学模拟 · 结构像定位",
+  "sources": {
+    "ui": {
+      "title": "联影 · 颅脑规范化扫描",
+      "version": "V1.0",
+      "url": "https://eshare.shanghaitech.edu.cn/sbme/yxyx/%21upload/file/20220325140903_90536.pdf"
+    },
+    "uiv": {
+      "title": "联影 · 非增强颅内静脉",
+      "version": "V1.0",
+      "url": "https://eshare.shanghaitech.edu.cn/sbme/yxyx/%21upload/file/20220325142835_40902.pdf"
+    },
+    "si": {
+      "title": "西门子 · 颅脑常规扫描",
+      "version": "2019-02-28 · HOOD05162002986115",
+      "url": "https://academy.siemens-healthineers.com/_/zh-cn/brain-scanning-standard-protocol-zh/"
+    },
+    "siv": {
+      "title": "西门子 · 颅脑相位对比法静脉成像",
+      "version": "2019-08-15 · HOOD05162003026897",
+      "url": "https://academy.siemens-healthineers.com/_/zh-cn/pc-mrv-zh/"
+    },
+    "cma": {
+      "title": "中华医学会 · MRI 检查技术专家共识",
+      "version": "2016 · 中华放射学杂志 50(10)",
+      "url": "https://cmab.yiigle.com/uploads/guide_html/MRI%E6%A3%80%E6%9F%A5%E6%8A%80%E6%9C%AF%E4%B8%93%E5%AE%B6%E5%85%B1%E8%AF%86.html"
+    },
+    "fossa": {
+      "title": "脑干与小脑蚓部的 MRI 形态学研究",
+      "version": "Br J Radiol · 2021 · 10.1259/bjr.20201353",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8010561/"
+    },
+    "cc": {
+      "title": "胼胝体正中轮廓研究",
+      "version": "PMID 7960613",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7960613/"
+    },
+    "csf": {
+      "title": "Ringstad 与 Eide · 脑脊液示踪与矢状窦旁硬膜",
+      "version": "Nat Commun · 2020",
+      "url": "https://www.nature.com/articles/s41467-019-14195-x"
+    }
+  },
+  "protocols": [
+    {
+      "id": "routine_acpc",
+      "title": "常规轴位 · AC–PC",
+      "plane": "axial",
+      "basis": "acpc",
+      "targets": [
+        "*"
+      ],
+      "when": "全脑概览或常规轴面比较。以国内共识为参考时使用。",
+      "guide": "矢状面上沿前、后连合连线确定倾斜，在另一定位面复核左右对称。",
+      "coverage": "全脑时复核颅顶与枕骨大孔方向；局部按所选目标。",
+      "limit": "图谱 AC、PC 为固定参考点，个体位置由刚性配准估计。",
+      "tags": "常规 全脑 横断 轴位 共识 中华医学会 前后联合 AC-PC ACPC routine Chinese consensus axial whole brain transverse commissure",
+      "refs": [
+        {
+          "source": "cma",
+          "location": "颅脑（一）3、5"
+        }
+      ]
+    },
+    {
+      "id": "siemens_axial",
+      "title": "常规轴位 · 胼胝体前后缘",
+      "plane": "axial",
+      "basis": "callosal",
+      "targets": [
+        "*"
+      ],
+      "when": "按西门子常规颅脑指南或明确要求沿胼胝体前后缘获取轴位。",
+      "guide": "以胼胝体前后缘连线设定倾角，冠状参考面核对左右对称。",
+      "coverage": "常规全脑留意颅顶到小脑下方的覆盖。",
+      "limit": "胼胝体端点和 AC–PC 是两种参考，不能互换名称。",
+      "tags": "西门子 Siemens Healthineers 轴位 常规 胼胝体前后缘 膝部 压部 横断 callosal line routine axial transverse",
+      "refs": [
+        {
+          "source": "si",
+          "location": "图 1"
+        }
+      ]
+    },
+    {
+      "id": "routine_cor",
+      "title": "常规冠状位 · 脑干走行",
+      "plane": "coronal",
+      "basis": "stem",
+      "targets": [
+        "*"
+      ],
+      "when": "常规正面观察或明确采用脑干作为参考。",
+      "guide": "矢状图上沿脑干倾斜，轴位图上核对切线与纵裂近垂直。",
+      "coverage": "按需求覆盖全脑或当前结构，检查左右和前后范围。",
+      "limit": "常规基线和目标短轴是不同的观察角度。",
+      "tags": "额状 冠状 正面 常规 脑干走行 联影 西门子 coronal frontal conventional routine brainstem United Imaging Siemens",
+      "refs": [
+        {
+          "source": "ui",
+          "location": "第 10 页",
+          "page": 10
+        },
+        {
+          "source": "si",
+          "location": "图 2"
+        },
+        {
+          "source": "cma",
+          "location": "颅脑（一）3"
+        }
+      ]
+    },
+    {
+      "id": "routine_sag",
+      "title": "常规矢状位 · 大脑纵裂",
+      "plane": "sagittal",
+      "basis": "midline",
+      "targets": [
+        "*"
+      ],
+      "when": "需要从侧面看前后关系或明确指定矢状位。",
+      "guide": "利用轴位像的纵裂确定方向，在冠状参考面检查上下与左右范围。",
+      "coverage": "全脑或选定区域，单侧任务保留侧别。",
+      "limit": "偏侧结构的层组可偏离中线，基线方向保持平行。",
+      "tags": "矢状位 正中面 侧面 纵裂 联影 sagittal midline falx side United Imaging Siemens",
+      "refs": [
+        {
+          "source": "si",
+          "location": "图 3"
+        },
+        {
+          "source": "ui",
+          "location": "第 9 页定位图",
+          "page": 9
+        },
+        {
+          "source": "cma",
+          "location": "颅脑（一）3"
+        }
+      ]
+    },
+    {
+      "id": "hip_short",
+      "title": "海马短轴 · 斜冠状位",
+      "plane": "coronal",
+      "basis": "perpendicular",
+      "targets": [
+        "hippocampus"
+      ],
+      "when": "观察海马内部纹理、亚区、短轴轮廓或比较两侧局部形态。",
+      "guide": "在矢状投影中估计图谱海马长轴，规划与长轴近垂直的冠状层组。",
+      "coverage": "保留指定侧别，沿海马头、体、尾逐段覆盖。",
+      "limit": "项目用掩膜主轴近似解剖方向。亚区没有独立标注，原图分辨率限制可见细节。",
+      "tags": "海马 亚区 海马内部 斜冠状 短轴 断面 情景记忆 hippocampus hippocampal subfields short axis internal cross section coronal subiculum",
+      "refs": [
+        {
+          "source": "cma",
+          "location": "颅脑（三）3"
+        },
+        {
+          "source": "si",
+          "location": "图 2 相关说明"
+        }
+      ]
+    },
+    {
+      "id": "hip_long",
+      "title": "海马纵向 · 斜轴位",
+      "plane": "axial",
+      "basis": "parallel",
+      "targets": [
+        "hippocampus"
+      ],
+      "when": "观察海马的头尾延伸、长轴轮廓或在同层展示前后走行。",
+      "guide": "在矢状投影中沿海马前后长轴设置斜轴位，横向检查两侧。",
+      "coverage": "尽量覆盖头至尾，保持用户指定侧别。",
+      "limit": "弯曲结构可能无法完整落在单个平面。双侧共用一个近似方向。",
+      "tags": "海马 纵向 斜轴面 斜轴位 斜横断 长轴 走行 延伸 头尾 头体尾 前后 hippocampus hippocampal longitudinal lengthwise long axis course head tail oblique axial",
+      "refs": [
+        {
+          "source": "cma",
+          "location": "颅脑（三）3"
+        }
+      ]
+    },
+    {
+      "id": "posterior_profile",
+      "title": "脑干与蚓部 · 正中轮廓",
+      "plane": "sagittal",
+      "basis": "midline",
+      "targets": [
+        "brainstem",
+        "pons",
+        "vermis",
+        "pmj"
+      ],
+      "when": "从侧面观察脑干、脑桥或小脑蚓部的中线形态。",
+      "guide": "以纵裂确定矢状方向，对照正中结构的前后轮廓。",
+      "coverage": "覆盖相应结构和近中线层面。",
+      "limit": "参考形态学论文的观察方向。脑桥和中脑脑桥交界仅有间接定位。",
+      "tags": "脑桥 脑干 蚓部 正中 侧面 轮廓 前缘 纵径 中线 brainstem vermis midsagittal pons profile median contour",
+      "refs": [
+        {
+          "source": "fossa",
+          "location": "Methods · Fig. 1"
+        },
+        {
+          "source": "si",
+          "location": "图 3"
+        }
+      ]
+    },
+    {
+      "id": "posterior_width",
+      "title": "脑干与脑桥 · 横径参考",
+      "plane": "axial",
+      "basis": "acpc",
+      "targets": [
+        "brainstem",
+        "pons"
+      ],
+      "when": "观察脑干或脑桥左右横向跨度，以及轴面横径的解剖位置。",
+      "guide": "论文采用轴面观察横径。本项目用常规 AC–PC 方向近似轴面。",
+      "coverage": "本地目标层组覆盖相应结构。",
+      "limit": "研究原图为 T2。模拟仅提供 T1 方位参考，不能代替其测量程序。",
+      "tags": "脑干 脑桥 横径 横向 横断 宽度 宽窄 brainstem pons transverse diameter axial width",
+      "refs": [
+        {
+          "source": "fossa",
+          "location": "Methods · Fig. 2"
+        },
+        {
+          "source": "cma",
+          "location": "颅脑（一）3"
+        }
+      ]
+    },
+    {
+      "id": "callosum_profile",
+      "title": "胼胝体 · 正中轮廓",
+      "plane": "sagittal",
+      "basis": "midline",
+      "targets": [
+        "callosum"
+      ],
+      "when": "侧面观察胼胝体弧形，包括前后部的连续轮廓。",
+      "guide": "沿纵裂设置正中矢状参考层。",
+      "coverage": "使用全脑中线层组保留背景。",
+      "limit": "图谱没有胼胝体独立分割，不能输出面积或厚度。",
+      "tags": "胼胝体 侧面 弧形 正中 曲线 corpus callosum profile arch midsagittal",
+      "refs": [
+        {
+          "source": "cc",
+          "location": "摘要 · 方法"
+        },
+        {
+          "source": "si",
+          "location": "图 3"
+        }
+      ]
+    },
+    {
+      "id": "sinus_context",
+      "title": "上矢状窦旁 · 解剖参考",
+      "plane": "sagittal",
+      "basis": "midline",
+      "targets": [
+        "sss"
+      ],
+      "when": "探讨脑脊液与上矢状窦附近组织的位置关系，仅需结构背景。",
+      "guide": "本模拟器以正中矢状面近似窦旁解剖，文献仅支持该邻近区域的选择。",
+      "coverage": "全脑中线层组，留意颅顶部。",
+      "limit": "没有窦腔分割。不能显示引流方向、示踪变化或流速。",
+      "tags": "脑脊液 引流 静脉窦 上矢状窦 矢状窦旁 硬膜 CSF drainage sinus parasagittal dura structural context",
+      "refs": [
+        {
+          "source": "csf",
+          "location": "图 1–2"
+        },
+        {
+          "source": "si",
+          "location": "图 3"
+        }
+      ]
+    },
+    {
+      "id": "scout_check",
+      "title": "原点三平面 · 交叉核对",
+      "plane": "none",
+      "basis": "none",
+      "targets": [
+        "*"
+      ],
+      "when": "由三张定位像开始的结构像规划。",
+      "guide": "从相互正交的定位面分别核对头位、左右倾斜和覆盖边界。",
+      "coverage": "本机在扫描坐标原点采集三张正交模拟定位像。",
+      "limit": "原点、层厚和噪声均为实验设置，未模拟真实 GRE 信号链。",
+      "tags": "gre_scout 定位像 定位片 localizer three plane scout 三平面",
+      "refs": [
+        {
+          "source": "ui",
+          "location": "第 4–5 页",
+          "page": 4
+        },
+        {
+          "source": "si",
+          "location": "图 1–3"
+        }
+      ]
+    },
+    {
+      "id": "uih_axial",
+      "title": "联影常规轴位 · 两平面核对",
+      "plane": "axial",
+      "basis": "none",
+      "targets": [
+        "*"
+      ],
+      "when": "参考联影常规颅脑轴位，或对照多个序列的空间位置。",
+      "guide": "在矢状参考面检查前后倾斜，冠状参考面核对双侧颞叶底部。后续层组可沿用参考层组的几何。",
+      "coverage": "检查所需脑区和上下界。",
+      "limit": "指南端点表述存在歧义。模型不替其定义端点，本条只作核对，不覆盖 AC–PC 或胼胝体选择。",
+      "tags": "联影 轴位 横断 颞叶底部 复制 层面 United Imaging UIH axial copy center",
+      "refs": [
+        {
+          "source": "ui",
+          "location": "第 5–7 页",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "hip_sag",
+      "title": "海马 · 分侧矢状参考",
+      "plane": "sagittal",
+      "basis": "none",
+      "targets": [
+        "hippocampus"
+      ],
+      "when": "左右海马按各自走行分别做矢状规划。",
+      "guide": "共识描述了分别定位两侧的矢状观察。",
+      "coverage": "需要为每侧分别规划。",
+      "limit": "本模拟器一次只生成一个层组。常规矢状位不能替代逐侧调整。",
+      "tags": "海马 斜矢状 分侧 independent sides hippocampus sagittal",
+      "refs": [
+        {
+          "source": "cma",
+          "location": "颅脑（三）3"
+        }
+      ]
+    },
+    {
+      "id": "pc_mrv",
+      "title": "相位对比静脉成像 · 3D PC MRV",
+      "plane": "sagittal",
+      "basis": "none",
+      "targets": [
+        "*"
+      ],
+      "when": "要求相位对比法颅内静脉造影或指定 3D PC MRV。",
+      "guide": "两家资料均以矢状容积为示例，借助其他参考面检查中线和左右覆盖。",
+      "coverage": "关注两侧静脉窦，而非只取正中一层。",
+      "limit": "需要专用血管成像，结构重切不生成静脉图或速度信息。",
+      "tags": "相位对比 磁共振静脉造影 静脉窦 3d pc mrv PC-MRV phase contrast venography",
+      "refs": [
+        {
+          "source": "uiv",
+          "location": "第 5 页",
+          "page": 5
+        },
+        {
+          "source": "siv",
+          "location": "第 1 页 · 步骤 2–3"
+        }
+      ]
+    },
+    {
+      "id": "tof_mrv",
+      "title": "时间飞跃静脉成像 · 2D TOF MRV",
+      "plane": "coronal",
+      "basis": "none",
+      "targets": [
+        "*"
+      ],
+      "when": "明确要求二维 TOF 颅内静脉成像。",
+      "guide": "联影示例使用冠状位。国内共识还列出斜矢状选择，需结合具体协议。",
+      "coverage": "按目标静脉范围确认覆盖。",
+      "limit": "不生成血流信号或 MRV。不能把普通冠状位切片视为血管影像。",
+      "tags": "时间飞跃 飞行时间 静脉窦 静脉血管 2d tof mrv TOF-MRV time of flight venography",
+      "refs": [
+        {
+          "source": "uiv",
+          "location": "第 6 页",
+          "page": 6
+        },
+        {
+          "source": "cma",
+          "location": "颅脑（六）3"
+        }
+      ]
+    },
+    {
+      "id": "arterial_tof",
+      "title": "颅内动脉 · TOF MRA",
+      "plane": "axial",
+      "basis": "none",
+      "targets": [
+        "*"
+      ],
+      "when": "希望显示颅内动脉或 Willis 环。",
+      "guide": "共识以轴向容积覆盖目标动脉区域。",
+      "coverage": "根据实际血管范围设置覆盖。",
+      "limit": "缺少血管分割与 TOF 信号，无法在结构模拟中生成血管图。",
+      "tags": "颅内动脉 动脉造影 Willis 环 3d tof mra angiography arteries",
+      "refs": [
+        {
+          "source": "cma",
+          "location": "颅脑（五）3"
+        }
+      ]
+    },
+    {
+      "id": "sella",
+      "title": "鞍区与垂体 · 专用定位",
+      "plane": "coronal",
+      "basis": "none",
+      "targets": [
+        "*"
+      ],
+      "when": "垂体、垂体柄及鞍区的专用检查。",
+      "guide": "矢状定位像用于确定与鞍底相关的冠状方向，同时需要矢状观察。",
+      "coverage": "以鞍区及关注范围为中心。",
+      "limit": "当前图谱没有可核验的鞍底基线，也不模拟动态增强。不能把下丘脑用作垂体。",
+      "tags": "鞍区 垂体 垂体柄 鞍底 动态增强 sellar pituitary sella",
+      "refs": [
+        {
+          "source": "cma",
+          "location": "颅脑（二）3"
+        }
+      ]
+    },
+    {
+      "id": "cpa",
+      "title": "脑桥小脑角 · 专用覆盖",
+      "plane": "axial",
+      "basis": "none",
+      "targets": [
+        "*"
+      ],
+      "when": "观察脑桥小脑角或颅神经与血管关系。",
+      "guide": "共识列出常规轴向基线与补充冠、矢状方向，另需专用序列。",
+      "coverage": "重点核对后颅窝目标和邻近神经。",
+      "limit": "无独立桥小脑角及神经分割，不能用脑桥观察窗替代。",
+      "tags": "桥小脑角 面听神经 三叉神经 cerebellopontine angle cranial nerve",
+      "refs": [
+        {
+          "source": "cma",
+          "location": "颅脑（四）3"
+        }
+      ]
+    }
+  ]
+}

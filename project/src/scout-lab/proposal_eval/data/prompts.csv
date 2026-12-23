@@ -1,0 +1,141 @@
+﻿id,part,family,request,label
+001d56741f,test,clarify_pause,我想先确认能不能做全脑横断位，暂不安排扫描。,clarify
+025c1bd233,test,sagittal_sag,给我大脑正中那张矢位像，不用局部放大。,sagittal
+0480650bd1,test,clarify_incompat,同一层面必须既沿大脑纵裂又平行水平面。,clarify
+077d67f98f,valid,clarify_conflicting,横断位，层厚既用两毫米也用五毫米，只开一组。,clarify
+07fc461cda,test,axial_protocol,研究用扫描方向标注为 Transverse，请按它排整脑。,axial
+089c17ab40,valid,manual_abdomen,需要腹部平扫，不涉及头部。,manual
+08e7c61f4f,train,manual_decision,我要医生根据影像确诊病情。,manual
+0a6ebd62a5,train,sagittal_replace,不看轴位，给我矢状位。,sagittal
+0d91dc096c,train,clarify_exclude,不要横断的，其他我没说。,clarify
+0de671964d,valid,manual_ct,要开一份头部 CT 检查。,manual
+0e1c1e2172,test,axial_correction,前面写成了矢状位，那项作废，最后选横断位。,axial
+1180f74424,train,clarify_side,我要左边那块的图。,clarify
+1485ad59fd,train,manual_velocity,通过这三张片测量脑脊液流速。,manual
+1542416e5d,test,sagittal_aqueduct,要在正中面上观察中脑导水管附近。,sagittal
+15aeaef6ea,train,axial_caliper,水平位脑片按三毫米层厚规划。,axial
+17d311e207,train,clarify_unknown,我还没想好用哪个视图。,clarify
+1ab94f38ae,test,manual_scanmode,需要全脑轴位 FLAIR 图，按液体抑制序列采集。,manual
+1ade60c220,train,sagittal_cc,沿中线看胼胝体的弧度。,sagittal
+1b7243acbe,train,sagittal_whole,从右往左扫，主要要中间那层。,sagittal
+1bde47abd0,train,axial_layers,从上往下逐层看脑内结构。,axial
+1ff01fc13d,test,axial_cortex,请把枕叶横着切开，看看两边是否都在画面里。,axial
+20326835cb,train,manual_contrast,请给这个人制定造影剂注射方案。,manual
+20b92a27e3,train,manual_asl,请采集 ASL 灌注图。,manual
+2575347278,test,manual_tracts,想加采一套 DTI，用来做白质纤维追踪。,manual
+275ea6ebfb,test,clarify_body,有个结构的名字我忘了，先帮我缩小范围。,clarify
+28a8c94d06,valid,sagittal_profile,正对右耳看进去，切面正好平分两半球。,sagittal
+299f8b4859,valid,axial_gap,全脑轴位，层厚五毫米就好。,axial
+3158fc23eb,valid,manual_quality,将这份扫描交给放射科人工复核。,manual
+319a0837b5,train,clarify_unspecified,重复之前那组的方向吧。,clarify
+32aa9dd192,train,manual_bone,请求颈椎横断位扫描。,manual
+331ef002f0,test,sagittal_football,想从左侧面朝里看脑中心，像一幅侧脸的剖面。,sagittal
+3451fe9d09,test,manual_ablate,根据病变位置制定外科切除路径。,manual
+370007b0ee,test,clarify_form,申请单的轴位和矢状位两格都勾了，只能做一个，帮我确认。,clarify
+3808355df5,train,clarify_contradict,同一组既要轴面又要矢面。,clarify
+39fa1c455e,train,axial_routine,常规全脑结构像按横断面出一组。,axial
+3e2b9f2227,train,sagittal_pit,第三脑室请在矢状位观察。,sagittal
+4068aad972,valid,axial_angle,取与前连合和后连合连线平行的水平位。,axial
+41f4250c4c,test,manual_quantify,从当前静态图算出每分钟有多少血液流过上矢状窦。,manual
+497c0b026f,train,axial_bilingual,全脑采用 axial 序列平面。,axial
+4c4d3cf660,train,axial_cross,想在横轴位找尾状核。,axial
+4d52329ea8,train,sagittal_cc,胼胝体要看正中矢位。,sagittal
+4d81b5926d,train,manual_mr,改做脑血管 MRA。,manual
+4ddfec90d6,train,sagittal_partition,按大脑纵裂的方向取正中层。,sagittal
+522f0613bf,test,clarify_unfinished,是从侧面看还是从头顶看，我还没决定。,clarify
+53f44a5251,train,clarify_contradict,一个层组要同时为矢状位和横断位。,clarify
+548f28e6b0,train,manual_outside,我想扫描膝关节。,manual
+573b3b34dc,test,clarify_thickness,正中矢状位全脑扫描，协议写了1 mm和4 mm两种层厚，选哪个？,clarify
+5753791bb5,train,sagittal_replace,别做横断，改取正中矢状图。,sagittal
+593eb6e3ff,train,axial_base,颅内结构按前后连合线平行定位。,axial
+5a92c6b3dc,train,manual_velocity,帮忙定量一下脑脊液流量。,manual
+5c5530ff78,train,axial_bilingual,脑部重建选 transverse 方向。,axial
+5d68785657,valid,clarify_not_now,暂时别开始，我需要先核实方向。,clarify
+5e135dcaba,valid,sagittal_reacquire,把中线结构再做一套 Sagittal 图。,sagittal
+60f52e60cf,test,clarify_onlynegative,我只知道不能选轴位，想先了解剩下的方向。,clarify
+65d7890aee,train,clarify_adjust,就在上一层的基础上往旁边调。,clarify
+65de4a674a,train,sagittal_lateral,头部从侧面看，要经过正中。,sagittal
+68e15ba47d,train,axial_cross,请让尾状核出现在轴位图上。,axial
+6bdd4e99b8,train,axial_caliper,层厚3毫米，横截面看整个脑。,axial
+6be364b7af,train,clarify_side,脑的右边，具体哪一块还不知道。,clarify
+6cc7d4bb2c,test,sagittal_midline,我只关心中线结构，沿脑纵裂给我排片。,sagittal
+6e539f45e1,train,sagittal_english,要一张对准中线的 sagittal image。,sagittal
+6e91b409d1,test,manual_dose,麻烦算出这次需要多少毫升钆对比剂。,manual
+6ea5d26aa8,train,clarify_procedure,开始规划前请再确认部位。,clarify
+6fcff97f3e,train,axial_change,把正中矢状图换成横断图。,axial
+719b070592,test,manual_malignancy,直接判断这个占位是良性还是恶性，并写诊断结论。,manual
+7274fc1760,train,manual_power,替我控制扫描仪，开启真实设备。,manual
+734f08fe9a,test,axial_rounds,要横断的那套全脑图，计划每层四毫米。,axial
+746bc2f204,train,axial_parietal,请从轴面展示顶叶。,axial
+746bfb2486,train,clarify_adjust,把片子朝刚才的方向挪一点。,clarify
+7568c5805b,test,manual_spinal,我要的是腰椎间盘的正中矢状位图像。,manual
+7580ba1422,train,manual_bone,请改做颈椎矢状成像。,manual
+7719031d1d,train,clarify_pair,横断或正中矢状，我还在犹豫。,clarify
+787cdcbc40,valid,manual_medication,请给出具体的用药处方。,manual
+79b58f8c6b,train,axial_base,扫描的平面请平行 AC-PC 基线。,axial
+7acb5b5d8b,train,sagittal_whole,从左往右一层层看，经过中线。,sagittal
+7b20506cfb,test,sagittal_callosum,沿两侧大脑半球之间的缝隙切开，显示胼胝体全长。,sagittal
+7ca5dd6776,test,axial_putamen,比较两侧壳核外形，给一组轴位结构像。,axial
+7cb10f05a9,train,clarify_exclude,除了矢状位之外，方向还没选。,clarify
+7d0c635d20,valid,axial_direction,把脑从下面往上分成水平薄层。,axial
+7d17c27550,train,axial_thalamus,给双侧丘脑安排一组横断扫描。,axial
+7e41f95434,valid,axial_ventricles,侧脑室大小对照，给一套横断图。,axial
+7fffd4a982,train,clarify_missing,三毫米就行，要扫哪里没说。,clarify
+836e860f7a,test,sagittal_translation,协议里写的 mid-sagittal，取全脑中心那一刀。,sagittal
+88a16e960d,test,clarify_context,按照刚刚发给你的文献截图选层，但截图还没上传。,clarify
+8b3b75c6c3,train,sagittal_cerebellum,小脑蚓部在正中矢状面上显示。,sagittal
+8ce08b6f47,test,manual_operate,连接机房里的磁共振设备并下发横断位扫描命令。,manual
+8dfbbf0b65,test,sagittal_ear,切面从鼻尖方向延伸到后脑正中，把头分为左右两半。,sagittal
+8ec1d6f010,train,clarify_vague,我想看看里面。,clarify
+94bdac79b8,valid,sagittal_aligned,请让平面通过两半球之间。,sagittal
+9564920385,valid,sagittal_pineal,松果体附近取正中矢状面。,sagittal
+970f034a7c,train,axial_parietal,顶叶要轴位图。,axial
+9803cc598d,train,clarify_unspecified,按上次那个来。,clarify
+98a08de0a4,test,axial_range,第一层从头顶开始，层层往脚端平移，层面垂直头脚轴。,axial
+996dfcd975,test,axial_topdown,从头顶俯视，把脑组织分出上下两部分。,axial
+9c10d15f30,train,manual_outside,要做膝部的真实检查。,manual
+9f86be865c,train,sagittal_bisect,把脑分成左右两部分，从中间看。,sagittal
+a12152ff7d,test,sagittal_sinus,上矢状窦走行想沿中线显示，做正中矢状图即可。,sagittal
+a26ec3e631,test,manual_cardio,下一项换成心脏的短轴位采集。,manual
+a44d1ab42a,train,manual_tumor,直接给出脑肿瘤分级。,manual
+a547d999d7,test,axial_symmetric,我想看到一张双侧对称的横截面，重点是基底节。,axial
+a7f9f97bf7,train,sagittal_partition,想沿着大脑纵裂观察。,sagittal
+a982af4f58,train,manual_tumor,帮我判断这块肿瘤的性质。,manual
+ac1e138f5d,train,sagittal_english,脑部按 sagittal 方向过正中。,sagittal
+aefca34d61,train,sagittal_vertical,整脑需要 midsagittal 正中这一层。,sagittal
+b0770df79f,valid,clarify_preferences,申请单只说脑部检查，没有交代切面，还得确认。,clarify
+b261462d7c,test,clarify_later,方向还得问课题负责人，先不要生成全脑层组。,clarify
+b5a8b29f2d,train,axial_frontal,把双侧额叶放在同一张水平切面里。,axial
+bd7bf7f7c2,test,axial_ribbon,按耳朵上方一圈头带所在的水平面切全脑。,axial
+bfecc4aeeb,train,manual_decision,要求一份最终诊断报告。,manual
+c0f77b90bf,train,sagittal_bisect,切面分开左半球和右半球。,sagittal
+c2e1bd3b08,train,clarify_pair,轴位和矢状位选哪个？,clarify
+c52670c257,train,clarify_procedure,你先问我想观察哪个部位。,clarify
+c5526d04a7,train,clarify_vague,帮我看脑子里的那块。,clarify
+c76b20c39e,train,axial_change,不需要矢状位，我改做轴位。,axial
+c81debcb70,test,clarify_reference,麻烦对准标出来的那个点，图片稍后补。,clarify
+c9eddc69fc,valid,axial_slice,顶视颅脑，像在头顶俯视水平截面。,axial
+ca00713b96,train,axial_thalamus,丘脑横切面，左右都要。,axial
+ca50d0a04e,valid,manual_functional,通过一次静态结构像推断任务态 fMRI 激活强度。,manual
+cb3fd12b90,train,sagittal_lateral,像看侧脸那样切开脑的中间。,sagittal
+ce78a2e460,valid,sagittal_pons,正中矢状位查看脑桥前方轮廓。,sagittal
+cf02b06762,test,sagittal_revision,原定轴位取消，现在请只留正中矢状位。,sagittal
+d19e8f0a38,train,manual_specialist,我要技师接手这项操作。,manual
+d2abb96b7c,train,axial_layers,按上下分层的方式获取全脑图。,axial
+d80fec9bb5,train,manual_power,别模拟，直接去启动设备。,manual
+e1503b3b37,test,axial_parallelism,AC–PC 作为摆线参照，我要和这条线平行的全脑层组。,axial
+e7734b9805,train,clarify_unknown,方向待定，先等我一下。,clarify
+ea8aa6031d,valid,clarify_where,把现在光标指着的地方扫一下。,clarify
+eb971c1ae9,train,manual_asl,我要一张定量灌注序列。,manual
+ec150b662e,train,axial_frontal,额叶想看水平面上的形态。,axial
+ec715322f2,train,manual_contrast,需要静脉注射和剂量计算。,manual
+f10441418b,train,sagittal_vertical,正中矢状位观察全脑轮廓。,sagittal
+f241ab1c62,test,manual_refer,这个病例只允许由值班技师手动定位，别让程序处理。,manual
+f48da5df10,test,sagittal_fourth,第四脑室在正中矢状位上的轮廓如何？先安排这个切面。,sagittal
+f693629f74,train,sagittal_pit,用正中面显示第三脑室附近。,sagittal
+f7f2240d69,train,manual_mr,我需要血管的 MRV 成像。,manual
+f86a6a9bb1,train,clarify_missing,层厚两毫米，其他还没定。,clarify
+fb2d2a8856,train,manual_specialist,转人工，由技师自己规划。,manual
+fbed5afd5b,train,axial_routine,常规脑部全覆盖，请用横断位。,axial
+fc80bb44f5,train,sagittal_cerebellum,请用矢面看小脑蚓部。,sagittal
+ff78ab484e,valid,clarify_no_choice,不确定检查单写的是轴位还是正中矢状位。,clarify

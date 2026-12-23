@@ -1,0 +1,2 @@
+-r ../targeting/requirements.txt
+xlrd==2.0.2

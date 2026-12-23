@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>三片定位 | C 与 C2 多中心对照</title>
+<style>__STYLE__</style>
+</head>
+<body>
+<header>
+ <div class="wrap toolbar">
+  <div class="brand"><svg width="32" height="32" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="16" cy="16" r="11"/><path d="M16 0v32M0 16h32M4 24 28 8"/><circle cx="16" cy="16" r="3" fill="#fcfcfa"/></svg>Atlas MRI <span>配准实验</span></div>
+  <nav aria-label="章节"><a href="#overview">结果</a><a href="#cases">逐例看片</a><a href="#stability">重复性</a><a href="#targets">目标覆盖</a><a href="#training">训练</a></nav>
+ </div>
+</header>
+<main class="wrap">
+ <section id="overview">
+  <div class="kicker">BME1332 &nbsp; / &nbsp; 研究仿真 &nbsp; / &nbsp; C2.1</div>
+  <h1>多中心训练后，三片定位更准了吗？</h1>
+  <p class="lead" id="takeaway"></p>
+  <div class="row topnote">
+   <div class="legend"><span class="old">C · 单来源</span><span class="new">C2 · 五来源</span><span class="ref">参考方案</span></div>
+   <a class="cta" href="#cases">查看定位像与实际切片 ↓</a>
+  </div>
+  <div id="overviewCards" class="cards"></div>
+  <div class="panel pad gap">
+   <div class="row"><h2>与人工标志点的一致性</h2><button class="download" id="regCsv">导出配准明细 ↓</button></div>
+   <p>以 32 个 AFID 标志点中的前后联合和拟合中矢面构建参考坐标系。一次通过需要层面法向夹角 ≤ 5°，且沿参考法向的中心偏移 ≤ 3 mm。两项阈值仅用于课程实验。</p>
+   <div id="humanTable"></div>
+   <p class="caption" id="humanNote"></p>
+   <div class="alert" id="quality"></div>
+   <div class="divider"></div>
+   <div class="row"><h3>多中心数据贡献了多少？</h3><button class="download" id="controlCsv">导出 R12 明细 ↓</button></div>
+   <p id="contribution"></p>
+   <div id="control"></div>
+   <details><summary>查看 A、C、只更换模板的 C2-T 和完整 C2</summary><div id="ablation"></div><p class="caption">A 只使用 MNI。C 使用原始的单来源模板。C2-T 仅替换模板，沿用原相似度。C2-R 进一步加入局部对比和空间可靠性权重。只有 C 与选定的 C2 做主要配对检验。</p></details>
+  </div>
+ </section>
+ <section id="cases">
+  <div class="kicker">01 &nbsp; / &nbsp; 同人、同头位、同输入</div>
+  <h2>逐例核对定位与切片</h2>
+  <p>上排是模型收到的三个正交切面。下排按各自的规划，从个体三维 T1 中模拟取层，三列用相同灰度窗。选择其他层位，观察切片线和图像如何一起变化。</p>
+  <div class="panel pad gap" id="real">
+   <div class="row"><h3>补充案例 · 实采三片能用吗？</h3><button id="showReal" class="cta">查看实采定位像 ↓</button></div>
+   <p>公开的 Siemens Prisma 3T 单人案例，首轮为三张实际采集的二维梯度回波定位像。层厚 7 mm，TR 7.5 ms，TE 3.69 ms。读取影像几何后以三平面交点为局部原点，重采样到 1.5 mm 像素，未使用 T1 寻找中心。局部原点在 DICOM 的 RAS 坐标中为 (0, 20, 0) mm。</p>
+   <div id="realTable"></div>
+   <p class="caption">先锁定三片预测，再读取同次 MPRAGE 全脑 T1 构建三维自动参考。两个序列的坐标系一致，但采集间仍可能有头动。只有首轮三片是实采，结果图均为模拟取层。此例没有人工标注，未计入前面的任何队列，不能据此推断实机成功率。</p>
+  </div>
+  <div class="panel viewer gap">
+   <div class="selects">
+    <label>数据来源<select id="site" aria-label="数据来源"></select></label>
+    <label>对照结果<select id="change" aria-label="对照结果">
+     <option value="all">全部受试者</option><option value="gain">只有 C2 通过</option><option value="loss">只有 C 通过</option>
+     <option value="both">两者均通过</option><option value="neither">两者均未通过</option><option value="failed">技术失败</option>
+    </select></label>
+    <label>受试者<select id="subject" aria-label="受试者"></select></label>
+    <div class="switch"><button id="prev" aria-label="上一例">←</button><span id="pos"></span><button id="next" aria-label="下一例">→</button></div>
+   </div>
+   <div id="empty" hidden>这个组合没有病例。请选择其他来源或对照结果。</div>
+   <div id="caseBody">
+    <div class="viewhead row">
+     <div class="legend"><label class="old"><input type="checkbox" checked data-show="C"> C</label><label class="new"><input type="checkbox" checked data-show="C2"> C2</label><label class="ref"><input type="checkbox" checked data-show="Ref"> 参考</label></div>
+     <div class="layers" role="group" aria-label="扫描层"><button data-layer="0">第 9 层</button><button data-layer="1" aria-pressed="true">17 · 中心层</button><button data-layer="2">第 25 层</button></div>
+    </div>
+    <div class="film">
+     <div class="images">
+      <figure><figcaption>输入 01 · 横断</figcaption><div class="slice" id="p0"></div></figure>
+      <figure><figcaption>输入 02 · 冠状</figcaption><div class="slice" id="p1"></div></figure>
+      <figure><figcaption>输入 03 · 矢状</figcaption><div class="slice" id="p2"></div></figure>
+     </div>
+     <div id="viewLabel"></div>
+     <div class="images">
+      <figure><figcaption class="old">C · 单来源</figcaption><div class="slice" id="shotC"></div></figure>
+      <figure><figcaption class="new">C2 · 五来源</figcaption><div class="slice" id="shotC2"></div></figure>
+      <figure><figcaption class="ref" id="refName"></figcaption><div class="slice" id="shotRef"></div></figure>
+     </div>
+    </div>
+    <div class="viewfoot">
+     <div id="caseLegend" class="row" aria-live="polite"></div>
+     <div id="caseTable"></div>
+     <div id="caseWarn" class="caption"></div>
+     <p class="caption">冠状和矢状图中的线表示选中切面与原点定位像的交线，已按 220 mm 的有限视野裁剪。横断定位像与规划层面接近平行，仅展示原图。第 17 层经过层组中心，与 AC–PC 连线平行，二者可以有位置差。切换层位不会改变下方整组几何误差。</p>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section id="stability">
+  <div class="kicker">02 &nbsp; / &nbsp; 新受试者留出测试</div>
+  <h2>头位改变后，能否重复扫到同一位置？</h2>
+  <p>26 名来自 IXI 和 UCLA 的留出受试者各模拟三个头位。先撤销已知的运动，再比较三个头位两两之间的差异。每人取三次配对的中位数，最后按人汇总。FOV 尺寸固定为 220 × 220 mm，层组包含 33 层，每层 5 mm。</p>
+  <div class="panel pad" id="repeat"></div>
+  <div class="panel pad gap">
+   <h3>与全脑自动配准的一致性</h3>
+   <p>以下四个来源参与了训练，测试者本人未参与。参考为独立的整幅三维 T1 到 MNI 的互信息刚性配准。表内衡量两种算法的符合程度，不能作为人工标注准确率。</p>
+   <div id="autoTable"></div>
+   <div id="autoWarn" class="caption"></div>
+  </div>
+ </section>
+ <section id="targets">
+  <div class="kicker">03 &nbsp; / &nbsp; 迁移到目标区域</div>
+  <div class="row"><h2>层面更准，目标也更准吗？</h2><button class="download" id="roiCsv">导出目标明细 ↓</button></div>
+  <div class="panel pad">
+   <h3>Chu · 18 人双侧海马</h3>
+   <p>用相同的 7T T1 三片定位和图谱目标，不追加局部采集。把 T2 人工分割映射到 T1 后，分别计算左右质心误差并取均值。9 mm 预览覆盖率表示按图谱重选层后，连续九层覆盖的人工标签体素比例。完整层组共 58 层。</p>
+   <div id="chuTable"></div>
+   <p class="caption" id="chuNote"></p>
+   <div class="divider"></div>
+   <h3>CoBrALab · 5 人多脑区探索</h3>
+   <p>每个脑区都是同一批 5 人。逐脑区报告中位数，仅用于检查表现是否一致，不把 25 个脑区当作 25 名独立受试者。</p>
+   <div id="cobraTable"></div>
+  </div>
+ </section>
+ <section id="training">
+  <div class="kicker">04 &nbsp; / &nbsp; 数据来源与训练方法</div>
+  <h2>从单一来源的 12 人，到五个来源的 92 人</h2>
+  <div class="panel pad">
+   <p>新增 IXI 108 人、UCLA 40 人。先按受试者划分，再生成定位像。原有 12 人用人工标志点对齐。新增训练样本用完整三维互信息配准到原训练模板，经过质控后保留 80 人。每个来源内部逐体素截去两端极值并求均值，再以 20% 的相同权重合成模板。</p>
+   <div id="fitTable"></div>
+   <figure class="template"><img id="templateImg" alt="五个来源的训练均值模板与等权合成模板，正中矢状和轴位"><figcaption>五个来源的平均图像与等权模板。模型另外混入 25% 的 MNI 图像。训练过程也会从来源内和来源间的灰度差异估计空间权重。</figcaption></figure>
+   <h3>如何选择 C2-R</h3>
+   <p>验证集 26 人，另有 26 人用于独立测试。选择分数综合考虑角度、法向偏移、中心位置和不同头位间的重复性，四个新增来源等权，越低越好。在最佳分数 0.02 以内优先选择更简单的版本。C 仅作参照。</p>
+   <div id="selectionTable"></div>
+   <details><summary>质控、冻结记录和适用范围</summary><div id="methods"></div></details>
+  </div>
+  <div class="panel pad gap">
+   <h3>数据与引用</h3>
+   <div id="links"></div>
+  </div>
+ </section>
+</main>
+<footer class="wrap">单机研究仿真 · 不连接扫描仪 · 不用于临床决策</footer>
+<script type="application/json" id="bundle">__DATA__</script>
+<script>__APP__</script>
+</body>
+</html>

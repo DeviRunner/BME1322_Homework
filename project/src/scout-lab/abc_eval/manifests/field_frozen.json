@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-18T08:47:37.976812+00:00",
+  "original_protocol": "4c7f36423c18cba6cffd931beb8f332dee8c544b642ec34e9c873add032b986a",
+  "original_predictions": "c95a40b09a377c71b534452e4c7b5cbf2ed32664f3141a2ff71ccefc0f9922f4",
+  "files": {
+    "abc_eval/data/LEIDEN/members.json": "4109ed5129fc5f2d9b61f0adbd23e727008fbf8112f5640fce25b79865de1806",
+    "abc_eval/manifests/field_subjects.json": "6eaf2554ff2666fc6c2480ab62dd4875a30c5ea2eebdf3b38c8296e5e4912b00",
+    "abc_eval/manifests/intended_plan_inputs.json": "2c8a4ec09b654da11d36770530aca97a418a016475080fb8963d6817bf66e033",
+    "abc_eval/field_source.py": "abae2db289bff5673c81be3e388e016116850c20cdc82183741a8d9dc23f7c91",
+    "abc_eval/field_runner.py": "af860c1ed30721f99d60223d001b28ad433ca46e4e64ffddb32895b7ff4070b8",
+    "abc_eval/field_scores.py": "fd87883409671bc95c5c93f8b113311d69cdebba5eeacae2b875a6d38b456b90"
+  },
+  "primary_results_already_seen": true,
+  "role": "Secondary only. Frozen A B C. No selection, no change of principal endpoints, weights or registrations. No pooling with the main or planning tests.",
+  "source": "10.5281/zenodo.15862148, v3, archive MD5 6ef65d57134168c7a3df329d09390df3",
+  "sample": "All 11 volunteers with 3T and 64 mT. For low field take first session, first run. 3T includes both original highres and lowres series labels. T1w, T2w, FLAIR all included. FLAIR and 64 mT are unseen domains.",
+  "motion": "Same four poses across all field/sequence settings of one participant, using reg motion generator with a disjoint key. Identity for relative recovery only, three random moves for endpoints. Same seeded noise across scanners.",
+  "origins": "Both defined before prediction. Header means original NIfTI world (0,0,0), same as primary. Grid means translate by minus the physical center of the released grid before applying the known motion. Changes origin only, uses neither pixels nor anatomy. Does not establish magnet isocenter.",
+  "agreement": "Compare A and B against the independent C for each perturbed volume. Primary AC-PC thresholds and known movement errors unchanged. C reliability warning and reference sensitivity reported.",
+  "paired": "Summarize each protocol and sequence separately. Compute within-person differences of lf vs lr, hr vs lr, grid vs header. Equal-weight subjects. Exploratory 95% bootstrap by subject, no test of pure field-strength causality.",
+  "limitations": "These are simulated scouts from released reconstructed images. The real 64mT localizer series is not used. Protocol, manufacturer, voxel spacing, FOV, visit and available contrast can all vary."
+}

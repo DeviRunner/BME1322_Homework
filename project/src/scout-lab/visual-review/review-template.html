@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>标志点与配准偏差核对 · Atlas MRI</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1420;--alt:#122233;--line:#314357;--text:#edf5fa;--sub:#b2c5d6;--green:#5af4d5;--gold:#ffc25a;--violet:#d5a3ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.62 "Segoe UI","Microsoft YaHei","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1420px;margin:0 auto;padding:24px 3% 44px}header{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+h1{font-size:clamp(1.5rem,2.6vw,2.12rem);letter-spacing:.012em;margin:5px 0}h2{font-size:1.12rem;margin:0}
+header div,summary{color:var(--green);font-weight:600}header div{font-size:.86rem;letter-spacing:.12em}
+p{margin:.5em 0}p,li{color:var(--sub)}strong{color:var(--text)}.bar,.legend,.tools,.seg,.mast{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.bar{gap:18px;padding:16px 0 10px;border-top:1px solid var(--line);margin-top:17px}
+button,select{border:1px solid #466076;background:#142538;color:var(--text);font:inherit;font-size:.93rem;padding:8px 13px;border-radius:8px;cursor:pointer}
+button:hover,select:hover{background:#21384e}button[aria-pressed=true]{background:#9aefdd;color:#082632;border-color:#9aefdd;font-weight:700}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+label{font-size:.94rem;color:var(--sub);display:inline-flex;align-items:center;gap:.48em;white-space:nowrap}.seg{gap:5px}.tools{gap:16px;justify-content:space-between;padding:6px 0 13px}.legend{gap:14px}
+input{accent-color:var(--green);width:16px;height:16px;margin:0}label[hidden],div[hidden]{display:none!important}
+.green{color:var(--green)}.gold{color:var(--gold)}.violet{color:var(--violet)}
+.grid,.twin{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}article,details,.result{border:1px solid var(--line);background:var(--alt);border-radius:12px;overflow:hidden}
+.mast{padding:12px 14px;justify-content:space-between}.mast span{font-size:.85rem;color:var(--sub)}
+figure{margin:0;background:#050a0e}svg{width:100%;height:auto;display:block}figcaption{font-size:.94rem;line-height:1.55;padding:11px 14px;min-height:3.6em;color:var(--sub);background:var(--alt)}
+.result{margin-top:16px;padding:16px 19px;display:grid;grid-template-columns:minmax(0,1fr) 1.4fr;gap:20px;align-items:center}
+.metrics{display:flex;justify-content:space-around;gap:16px}.metrics small{display:block;color:var(--sub)}.metrics b{font-size:1.45rem;color:var(--gold);white-space:nowrap}.explain{color:var(--sub);font-size:.96rem}
+small,.fine{font-size:.87rem;color:var(--sub)}details{margin-top:14px;padding:12px 17px}summary{cursor:pointer}
+.tiny{display:grid;grid-template-columns:repeat(3,1fr);gap:6px} .tiny img{width:100%;display:block} .tiny div{position:relative}
+.tiny div:before,.tiny div:after{content:"";position:absolute;z-index:1;background:linear-gradient(90deg,var(--green) 30%,transparent 30%,transparent 70%,var(--green) 70%);left:33%;top:calc(50% - 1px);width:34%;height:2px}.tiny div:after{transform:rotate(90deg)}
+.orth h3{font-weight:600;font-size:1rem;margin:10px 0}.tiny span{text-align:center;color:var(--sub);font-size:.84rem}
+a{color:#7ee9d5;text-underline-offset:3px}.scroll{overflow-x:auto}table{font-size:.9rem;border-collapse:collapse;white-space:nowrap;width:100%}td,th{border-bottom:1px solid var(--line);text-align:right;padding:6px}td:first-child,th:first-child{text-align:left}
+tr.active{background:#1e4546}.note{color:var(--sub);margin:14px 0 4px;font-size:.9rem}footer{font-size:.85rem;color:var(--sub);padding-top:14px}
+@media(max-width:890px){.result{grid-template-columns:1fr}.tools,.bar{gap:10px}.bar{align-items:flex-start}.grid{gap:9px}.legend{gap:10px}figcaption{font-size:.87rem}.mast{gap:3px}}
+@media(max-width:700px){.grid,.twin{grid-template-columns:1fr}.metrics{gap:6px;justify-content:space-between}.metrics b{font-size:1.1rem}main{padding:15px 3% 35px}.mast{padding:8px 12px}.bar{gap:10px}.legend{gap:8px 16px}.result{padding:12px;gap:12px}figcaption{min-height:0}.bar>label{max-width:100%}select{max-width:67vw}h2{font-size:1rem}}
+</style></head>
+<body>
+<main>
+<header><h1>图谱标志和配准落点</h1><div>ATLAS MRI　 /　 SNSX　·　20 人</div></header>
+<p>左侧看图谱原点位，右侧看同一组点映射到个体后的位置。<strong>建议先隐藏橙线，观察标志所在的解剖结构。</strong></p>
+<div class="bar">
+<div class="seg" role="group" aria-label="选择基线"><button id="tabac" aria-pressed="true">AC–PC</button><button id="tabcc" aria-pressed="false">胼胝体前后缘</button></div>
+<label>受试者 <select id="case" aria-label="选择受试者"></select></label>
+<label>变换 <select id="model" aria-label="选择配准"><option value="C">C　三片 · 混合模板</option><option value="A">A　 三片 · MNI</option><option value="B">B　全脑三维 · 训练模板</option><option value="ref">对照 · 按人工 AC–PC 对齐</option></select></label>
+<button id="reset">恢复 C032</button>
+</div>
+<div class="tools">
+<div class="legend">
+<label class="green"><input id="refs" type="checkbox" checked><span id="refname">● 公开标志</span></label>
+<label class="gold"><input id="pred" type="checkbox" checked>○ 图谱规划点</label>
+<label id="fidLabel" class="violet" hidden><input id="fid" type="checkbox">◆ AFID 19 / 20</label>
+<label><input id="mid" type="checkbox">层组中心层</label>
+</div>
+<div class="seg">
+<label>观察层 <select id="cut"><option value="1">正中</option><option value="0">向左 1.25 mm</option><option value="2">向右 1.25 mm</option></select></label>
+<button id="zoom" aria-pressed="true">放大 AC–PC</button>
+</div></div>
+<div class="grid">
+<article><div class="mast"><h2>01　原始图谱</h2><span>MNI152NLin6Asym · 1 mm</span></div>
+<figure><div id="atlas"></div><figcaption id="atlasNote"></figcaption></figure></article>
+<article><div class="mast"><h2 id="who"></h2><span id="method"></span></div>
+<figure><div id="subject"></div><figcaption id="subjectNote"></figcaption></figure></article>
+</div>
+<div class="result" aria-live="polite"><div class="metrics" id="metrics"></div><div class="explain" id="explain"></div></div>
+<p id="viewNote" class="note"></p>
+<details id="ortho"><summary>查看 AC 与 PC 的三个正交切面</summary>
+<p class="fine">十字中心是数据集的人工共识点。在标志点的实际三维位置取 24 × 24 mm 局部视野，不使用配准结果定位。左侧为图谱，右侧为受试者。</p>
+<div class="twin"><div class="orth" id="orthoMni"></div><div class="orth" id="orthoSubject"></div></div>
+</details>
+<details id="cases"><summary>逐人对照两条基线</summary>
+<p id="tableNote" class="fine"></p>
+<div class="scroll"><table><thead><tr><th>受试者</th><th>AC–PC 切面夹角</th><th>法向偏移</th><th>胼胝体目测跨度</th><th>胼胝体矢状投影角差</th></tr></thead><tbody id="allRows"></tbody></table></div>
+</details>
+<details><summary>如何判断误差来自哪一步</summary>
+<ul>
+<li><strong>图谱坐标。</strong>我核对了 GUI 的 7,221,032 个 T1 体素和配准用原始 MNI 图谱。按相同显示窗转换后，两者逐体素相同。AC 与 PC 取同版图谱的公开标志，将左右坐标投影到正中面，矢状面倾角保持 6.21°。</li>
+<li><strong>胼胝体标志的定义。</strong>当前图谱采用膝部前缘与压部后缘，倾角 7.50°。AFID 19 为膝部前缘，20 为压部最下缘。若改连 19 和 20，图谱上的倾角为 2.29°，两种定义本身相差 5.20°。本页保留原有规划。</li>
+<li><strong>目测局限。</strong>我在隐藏模型落点的正中面与左右邻层上读出胼胝体前后轮廓的近似位置，优先避开前缘相邻血管。坐标按 0.5 mm 刻度记录，刻度不代表定位精度。图谱与个体的解剖形态会变化，胼胝体比较只作探索。每个端点上下各移动 1 mm 的结果用于检查敏感性。</li>
+<li><strong>已知姿态对照。</strong>按 C032 人工标志确定的姿态放置 C 自己使用的混合模板，重新模拟三片并调用原算法。切面夹角从 C032 受试者图像的 5.44° 降为 0.16°。同样的对照覆盖 20 个原队列和 40 个外部姿态，C 分别有 20 和 39 个达标。该对照没有真实个体形态和对比度差异，仅检验同模板条件下的几何传递。外部 sub-124 姿态仍失败。</li>
+<li><strong>个体差异。</strong>在 C032，用另外 28 个公开标志做离线最小二乘刚体拟合，排除 AC、PC、膝部及压部两个标志后，AC–PC 对应的切面仍有 2.78° 夹角。这是另一种全脑拟合的残差，不能当作误差下限或直接从 5.44° 中扣除。</li>
+<li><strong>评分口径。</strong>层组中心以固定图谱规划为准，和解剖基线有设计上的偏移。AC–PC 参考切面由个体 AC、PC 与正中面推导。胼胝体目测角仅比较矢状面投影。二者不能合并为同一个达标率。三片均由 T1 模拟，完整 T1 在这里供回看与评分。</li>
+</ul></details>
+<footer>数据与取点依据可查阅 <a href="https://github.com/afids/tpl-MNI152NLin6Asym">MNI152 图谱标志</a>、<a href="https://afids.github.io/afids-protocol/afids_protocol/human_protocol.html">AFIDs 人脑标志说明</a>、<a href="https://doi.org/10.18112/openneuro.ds004470.v1.0.1">SNSX</a>、<a href="https://doi.org/10.18112/openneuro.ds004471.v1.0.1">LHSCPD</a> 与 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10338502/">Taha 等，2023</a>。页面离线运行，仅用于课程研究。
+<details><summary>MNI 图谱许可</summary><p>__LICENSE__</p></details></footer>
+</main>
+<script type="application/json" id="reviewData">__AUDITDATA__</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const data=JSON.parse(el("reviewData").textContent);
+const roster=Object.keys(data).filter(s=>s!=="MNI");
+const dot="#5af4d5",line="#ffc25a",aux="#d5a3ff";
+const f=(n,k=2)=>Number(n).toFixed(k);
+const span=pair=>Math.hypot(...pair[0].map((x,j)=>x-pair[1][j]));
+const tilt=pair=>Math.atan2(pair[1][2]-pair[0][2],pair[0][1]-pair[1][1])*180/Math.PI;
+const models={A:"三片 · 通用图谱",B:"完整三维 · 训练模板",C:"三片 · 混合模板",ref:"人工对齐对照"};
+const delta=n=>Math.abs(n)<.005?"重合":(n>0?"高 ":"低 ")+f(Math.abs(n))+" mm";
+let part="ac",zoom=true;
+function draw(row,p,source){
+ const cut=Number(el("cut").value), v=zoom?[34,25,54,31.08]:[0,0,106,61];
+ const w=v[2]/650;
+ const point=(a,c,type)=>{
+    let [x,y]=[50-a[1],38-a[2]],r=type==="dot"?5.6*w:8.5*w;
+    if(type==="aux")return '<path d="M '+x+' '+(y-r)+' l '+r+' '+r+' '+(-r)+' '+r+' '+(-r)+' '+(-r)+' z" fill="'+c+'" stroke="#152334" stroke-width="'+w*1.4+'"/>';
+    let fill=type==="ring"?"none":c;
+    return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'" stroke="#101722" stroke-width="'+(type==="ring"?5:1.4)*w+'"/>'+
+    (type==="ring"?'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="none" stroke="'+c+'" stroke-width="'+3*w+'"/>':"");
+ };
+ const stroke=(pair,c,dash)=>{
+    let [a,b]=pair;
+    let shape='x1="'+(50-a[1])+'" y1="'+(38-a[2])+'" x2="'+(50-b[1])+'" y2="'+(38-b[2])+'"';
+    let attr=dash?' stroke-dasharray="'+(dash*w)+' '+(6*w)+'"':"";
+    return '<line '+shape+' stroke="#142331" stroke-width="'+4.7*w+'"'+attr+'/>'+'<line '+shape+' stroke="'+c+'" stroke-width="'+2.8*w+'"'+attr+'/>';
+ };
+ const mid=(center,n)=>{
+    if(Math.abs(n[2])<1e-5)return "";
+    const endpoints=[-57,51].map(y=>[0,y,center[2]+(n[0]*center[0]+n[1]*(center[1]-y))/n[2]]);
+    return stroke(endpoints,"#ffffff",3);
+ };
+ const label=(x,y,t)=>'<text x="'+x+'" y="'+y+'" fill="#fff" font-size="'+15*w+'" font-weight="600" stroke="#101722" stroke-width="'+3*w+'" paint-order="stroke">'+t+'</text>';
+ const end=row[part],transferred=p[part];
+ let svg='<svg role="img" aria-label="'+(source?"图谱":"个体")+'矢状面" viewBox="'+v.join(" ")+'"><image href="'+row.sag[cut]+'" x="-0.0625" y="-0.0625" width="106.125" height="61.125" preserveAspectRatio="none"/>';
+ if(el("mid").checked)svg+=mid(...p[part+"_center"]);
+ if(el("refs").checked)svg+=stroke(end,dot,0);
+ if(el("pred").checked)svg+=stroke(transferred,line,11)+transferred.map(a=>point(a,line,"ring")).join("");
+ if(el("refs").checked)svg+=end.map(a=>point(a,dot,"dot")).join("");
+ if(el("fid").checked&&part==="cc")svg+=row.fid.map(a=>point(a,aux,"aux")).join("");
+ const x=v[0],y=v[1],r=v[0]+v[2],b=v[1]+v[3],scale=zoom?5:10;
+ svg+=label(x+14*w,y+25*w,"前")+label(r-30*w,y+25*w,"后");
+ svg+=stroke([[0,50-x-14*w,38-b+18*w],[0,50-x-14*w-scale,38-b+18*w]],"#fff",0)+label(x+scale+23*w,b-13*w,scale+" mm");
+ return svg+"</svg>";
+}
+function metric(name,value){return "<div><small>"+name+"</small><b>"+value+"</b></div>"}
+function orthPanels(row){
+ return ["AC","PC"].map((s,i)=>'<h3>'+s+'</h3><div class="tiny">'+row.orth.slice(i*3,i*3+3).map((src,k)=>'<div><img alt="'+s+[" 矢状"," 冠状"," 横断"][k]+'" src="'+src+'"></div>').join("")+'<span>矢状面</span><span>冠状面</span><span>横断面</span></div>').join("");
+}
+function update(){
+ const s=el("case").value,k=el("model").value;
+ const a=data.MNI,b=data[s],p=b.models[k],base=a.models.atlas;
+ const guided=k==="ref",ac=part==="ac";
+ const name=guided?"人工对齐":k+" 配准";
+ el("tabac").setAttribute("aria-pressed",String(ac));el("tabcc").setAttribute("aria-pressed",String(!ac));
+ el("zoom").setAttribute("aria-pressed",String(zoom));el("zoom").hidden=!ac;
+ el("refname").textContent=ac?"● 公开 AC、PC":"● 胼胝体目测前后缘";
+ el("fidLabel").hidden=ac;
+ el("who").textContent="02　"+s.slice(4)+"  /  "+(guided?"对照":k);
+ el("method").textContent=models[k];
+ el("atlas").innerHTML=draw(a,base,true);
+ el("subject").innerHTML=draw(b,p,false);
+ let note="";
+ if(ac){
+    el("atlasNote").textContent="规划基线 6.21°。图谱标志投影到正中面后，左右坐标变为 0，前后和上下坐标不变。";
+    el("subjectNote").textContent="沿人工参考切面的法向，AC "+delta(p.ac_deltas[0])+"，PC "+delta(p.ac_deltas[1])+"。";
+    el("metrics").innerHTML=metric("三维切面夹角",f(p.ac_angle)+"°")+metric("层组法向偏移",f(p.ac_offset)+" mm")+metric("个体 AC–PC 间距",f(span(b.ac),1)+" mm");
+    note=guided?"人工对齐直接使用 AC、PC 和正中面。这里的角度和中心偏移按定义归零。两个端点的距离仍受个体长度影响。":"上图是三维点的矢状投影。评分使用三维切面法向量。图谱标志间距为 28.2 mm，六自由度配准不能改变这段距离。";
+ }else{
+    el("atlasNote").textContent="前后缘规划线 7.50°，两端相距 76.7 mm。若连接 AFID 19、20 得 2.29°，因为第 20 点位于压部最下缘。";
+    el("subjectNote").textContent="同一观察坐标下，目测约 "+f(tilt(b.cc),1)+"°，"+name+"后为 "+f(tilt(p.cc),1)+"°。个体跨度约 "+f(span(b.cc),1)+" mm。";
+    const l=p.cc_interval[0],h=p.cc_interval[1];
+    el("metrics").innerHTML=metric("投影角差","≈"+f(Math.abs(p.cc_tilt),1)+"°")+metric("端点间距之差",f(Math.abs(span(base.cc)-span(b.cc)),1)+" mm")+metric("单端最小误差下界",f(Math.abs(span(base.cc)-span(b.cc))/2,1)+" mm");
+    note="端点间距不一致时，至少有一端的三维误差达到间距差的一半。让两个目测端点各自上下移动 1 mm，投影角差约为 "+f(Math.max(0,l,-h),1)+"° 至 "+f(Math.max(Math.abs(l),Math.abs(h)),1)+"°。这是敏感性检查，未经技师标注验证。";
+    if(guided)note="即便完全按照人工 AC–PC 对齐，胼胝体仍有个体差异。"+note;
+ }
+ el("explain").textContent=note;
+ el("viewNote").textContent=(el("cut").value==="1"?"正中矢状面。":"邻层只用于辨认轮廓和血管，标志仍按相同坐标投影。")+" 两幅图采用相同毫米比例，右图依据人工解剖标志确定观察方向。"+(el("mid").checked?" 白虚线为规划中心层与正中面的交线。":" 基线只确定方向，层组中心可以另有偏移。")+(el("fid").checked&&!ac?" 紫色菱形表示第 19、20 号点。":"");
+ if(el("ortho").open){
+    el("orthoMni").innerHTML=orthPanels(a);el("orthoSubject").innerHTML=orthPanels(b);
+ }
+ if(el("cases").open){
+    el("tableNote").textContent=name+"。前两项对应人工参考，末两项采用目测端点。点击编号切换受试者。";
+    el("allRows").innerHTML=roster.map(t=>{
+        const m=data[t].models[k];
+        return '<tr class="'+(t===s?"active":"")+'"><td><button data-case="'+t+'">'+t.slice(4)+'</button></td><td>'+f(m.ac_angle)+'°</td><td>'+f(m.ac_offset)+' mm</td><td>'+f(span(data[t].cc),1)+' mm</td><td>≈'+f(Math.abs(m.cc_tilt),1)+'°</td></tr>';
+    }).join("");
+ }
+}
+function choose(t){part=t;zoom=t==="ac";update()}
+function reset(){
+    el("case").value="sub-C032";el("model").value="C";el("cut").value="1";
+    for(let id of ["refs","pred","fid","mid"])el(id).checked=id==="refs"||id==="pred";
+    choose("ac");
+}
+el("case").innerHTML=roster.map(s=>'<option value="'+s+'">'+s.slice(4)+'</option>').join("");
+for(let id of ["case","model","cut","refs","pred","fid","mid"])el(id).addEventListener("change",update);
+el("tabac").addEventListener("click",()=>choose("ac"));el("tabcc").addEventListener("click",()=>choose("cc"));
+el("reset").addEventListener("click",reset);el("zoom").addEventListener("click",()=>{zoom=!zoom;update()});
+for(let id of ["ortho","cases"])el(id).addEventListener("toggle",update);
+el("allRows").addEventListener("click",e=>{if(e.target.dataset.case){el("case").value=e.target.dataset.case;update();el("case").focus()}});
+reset();
+</script></body></html>

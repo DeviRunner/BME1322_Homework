@@ -1,0 +1,12 @@
+{
+  "protocol": "4c7f36423c18cba6cffd931beb8f332dee8c544b642ec34e9c873add032b986a",
+  "predictions": "c95a40b09a377c71b534452e4c7b5cbf2ed32664f3141a2ff71ccefc0f9922f4",
+  "files": {
+    "abc_eval/results/registration/trials.csv": "7d0567c223ce72ec49c7f23f0348c5aefedf1e1ed19779072a096f826d29099d",
+    "abc_eval/results/registration/packets.csv": "294390c295b53920c20521043a90b5ad8b5a0da46b02170015b7ad40201070a7",
+    "abc_eval/results/registration/estimates.csv": "1aff360fe573c2267a3c78966e23464764b2ec4f82dbe038e2fb6e4cb684e99d",
+    "abc_eval/results/registration/metrics.csv": "51a9181d88a17c5be5d96d4d9bef38ae233ded5cf47fed14b7015320f2119d74",
+    "abc_eval/results/registration/motion.json": "406dab7d0b557f699084350407e01e8949f270d6016d2610e2c05bc320b6df01",
+    "abc_eval/results/registration/summary.json": "9f4b8d9946be802573143406798030706866e9c15bedde37a70ba43af0c5b73e"
+  }
+}

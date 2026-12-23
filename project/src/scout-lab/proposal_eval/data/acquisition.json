@@ -1,0 +1,16 @@
+{
+  "role": "All input grids centered using image header dimensions. Raw T1 intensities only.",
+  "pose": "3 random poses per participant. First primary for FOV. Componentwise |t|<10 mm, rotation magnitude <10 degrees.",
+  "nominal": "Each of three planes 161 by 161, in-plane 1.5 mm, thickness 5 mm. Not real GRE.",
+  "files": {
+    "proposal_eval/acquire.py": "f604cee229af0f5a22c2109bd94ae88ac1f689af76d63252a4f2782c36c312b5",
+    "proposal_eval/data/nfbs.json": "39155d3562381200c94f039d10162bfc05d0c1fb1165da3a261377503a1c6e5f",
+    "proposal_eval/data/split.json": "7ad683e75c200a08726ae8e00a7c4021e480baa0a53ada4bcc74f0fb35a3bb33",
+    "simulate.py": "73809490e064ab7fdbb69edb2de4dc6fc9d42b62385193ca1699411c93f971ba",
+    "abc_eval/engine.py": "e5a50a786926be75633f2dd39ecdb8568ce1eeec517b4dea9e49a7a2e5600c08",
+    "abc_eval/portable.py": "e4136a3cf51c8f24396d5a739158635f72329c51dfe3b879ba9dc9ad8210e3eb",
+    "abc_eval/models/cnn/portable.npz": "f11b54ea0bd8d2d05d7dc0696b3905599b42c9d3171a47bd267537cfbd7b3f7d",
+    "abc_eval/models/fit.json": "e733cdbc9e4ddb8c8f9ebebb86ce8f4eff06b4cacb78e30edeaa6f9130e26505",
+    "abc_eval/models/pyramid/index.json": "6d170aabde872ab30c49d4774e34f34e9cea52e577c415ffc9db7b50e207cc89"
+  }
+}

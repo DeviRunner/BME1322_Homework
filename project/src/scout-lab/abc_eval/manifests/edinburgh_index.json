@@ -1,0 +1,2222 @@
+[
+  {
+    "name": "README.txt",
+    "size": 2303,
+    "offset": 1024
+  },
+  {
+    "name": "sub-005/anat/sub-005_T1w.json",
+    "size": 746,
+    "offset": 5120
+  },
+  {
+    "name": "sub-005/anat/sub-005_T2w.nii.gz",
+    "size": 6432938,
+    "offset": 6656
+  },
+  {
+    "name": "sub-005/anat/sub-005_T1w.nii.gz",
+    "size": 12500643,
+    "offset": 6440448
+  },
+  {
+    "name": "sub-005/anat/sub-005_T2w.json",
+    "size": 730,
+    "offset": 18941952
+  },
+  {
+    "name": "sub-010/anat/sub-010_T2w.json",
+    "size": 761,
+    "offset": 18944512
+  },
+  {
+    "name": "sub-010/anat/sub-010_T2w.nii.gz",
+    "size": 6455729,
+    "offset": 18946048
+  },
+  {
+    "name": "sub-010/anat/sub-010_T1w.json",
+    "size": 777,
+    "offset": 25402368
+  },
+  {
+    "name": "sub-010/anat/sub-010_T1w.nii.gz",
+    "size": 12426313,
+    "offset": 25403904
+  },
+  {
+    "name": "sub-009/anat/sub-009_T1w.nii.gz",
+    "size": 12390083,
+    "offset": 37832192
+  },
+  {
+    "name": "sub-009/anat/sub-009_T2w.json",
+    "size": 730,
+    "offset": 50223104
+  },
+  {
+    "name": "sub-009/anat/sub-009_T2w.nii.gz",
+    "size": 6398457,
+    "offset": 50224640
+  },
+  {
+    "name": "sub-009/anat/sub-009_T1w.json",
+    "size": 745,
+    "offset": 56623616
+  },
+  {
+    "name": "derivatives/README.txt",
+    "size": 1997,
+    "offset": 56625664
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_RightSupraMarginalGyrus-GreyMatterBorder_segments.nii",
+    "size": 47186272,
+    "offset": 56630272
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 41943392,
+    "offset": 103818240
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 145762304
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_segments.nii",
+    "size": 204472672,
+    "offset": 151007232
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 1216,
+    "offset": 355481600
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_RightCingulateGyrus-WhiteMatterBorder_segments.mat",
+    "size": 3648,
+    "offset": 355484672
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_class-WM_probtissue.nii",
+    "size": 10223968,
+    "offset": 355489280
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_RightCingulateGyrus-GreyMatterBorder_segments.mat",
+    "size": 3648,
+    "offset": 365714944
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_RightCingulateGyrus-WhiteMatterBorder_segments.nii",
+    "size": 141558112,
+    "offset": 365720576
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 507280384
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_RightSupraMarginalGyrus-GreyMatterBorder_segments.mat",
+    "size": 1344,
+    "offset": 512525312
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_LeftCingulateGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 512527360
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_RightCingulateGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 517771264
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_LeftCingulateGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 523015168
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_LeftCingulateGyrus-WhiteMatterBorder_segments.mat",
+    "size": 7104,
+    "offset": 528260096
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 47186272,
+    "offset": 528268800
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 5184,
+    "offset": 575456768
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 3264,
+    "offset": 575463936
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 575469056
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_class-GM_probtissue.nii",
+    "size": 10223968,
+    "offset": 580712960
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_RightCingulateGyrus-GreyMatterBorder_segments.nii",
+    "size": 141558112,
+    "offset": 590938624
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 204472672,
+    "offset": 732498432
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_LeftCingulateGyrus-GreyMatterBorder_segments.nii",
+    "size": 283115872,
+    "offset": 936972800
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_RightSupraMarginalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 1220090368
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 1225335296
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 1344,
+    "offset": 1230580224
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 1230583296
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_segments.mat",
+    "size": 5184,
+    "offset": 1235828224
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1wCoregT2wDifference.nii",
+    "size": 20971872,
+    "offset": 1235834368
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_segments.nii",
+    "size": 125829472,
+    "offset": 1256807936
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_segments.mat",
+    "size": 3264,
+    "offset": 1382639104
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 1382644224
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 1387889152
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_LeftCingulateGyrus-GreyMatterBorder_segments.mat",
+    "size": 7104,
+    "offset": 1393134080
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_RightCingulateGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 1393141760
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_segments.mat",
+    "size": 1216,
+    "offset": 1398386688
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 125829472,
+    "offset": 1398389760
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_LeftCingulateGyrus-WhiteMatterBorder_segments.nii",
+    "size": 283115872,
+    "offset": 1524220928
+  },
+  {
+    "name": "derivatives/sub-005/anat/sub-005_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_segments.nii",
+    "size": 41943392,
+    "offset": 1807338496
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 36700512,
+    "offset": 1849284608
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 1885986816
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_RightCingulateGyrus-WhiteMatterBorder_segments.nii",
+    "size": 121110528,
+    "offset": 1891231744
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 4160,
+    "offset": 2012343808
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_segments.nii",
+    "size": 162529632,
+    "offset": 2012349952
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 2174881280
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 2180126208
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 1088,
+    "offset": 2185371136
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_RightCingulateGyrus-GreyMatterBorder_roi.nii",
+    "size": 0,
+    "offset": 2185373184
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 2185374720
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_LeftCingulateGyrus-GreyMatterBorder_segments.nii",
+    "size": 141558112,
+    "offset": 2190619648
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 1088,
+    "offset": 2332179456
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 193986912,
+    "offset": 2332182528
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_segments.mat",
+    "size": 4160,
+    "offset": 2526171136
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_segments.nii",
+    "size": 193986912,
+    "offset": 2526177280
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1wCoregT2wDifference.nii",
+    "size": 20971872,
+    "offset": 2720164864
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_LeftCingulateGyrus-WhiteMatterBorder_roi.nii",
+    "size": 0,
+    "offset": 2741137408
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 2741138944
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_RightCingulateGyrus-WhiteMatterBorder_roi.nii",
+    "size": 0,
+    "offset": 2746382848
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_segments.mat",
+    "size": 4928,
+    "offset": 2746384384
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_LeftCingulateGyrus-GreyMatterBorder_segments.mat",
+    "size": 3648,
+    "offset": 2746391040
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_LeftCingulateGyrus-WhiteMatterBorder_segments.mat",
+    "size": 3648,
+    "offset": 2746396672
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 4928,
+    "offset": 2746402304
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 2746407936
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 2751652864
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_LeftCingulateGyrus-WhiteMatterBorder_segments.nii",
+    "size": 141558112,
+    "offset": 2756897792
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_segments.nii",
+    "size": 36700512,
+    "offset": 2898457600
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_RightSupraMarginalGyrus-GreyMatterBorder_segments.mat",
+    "size": 1088,
+    "offset": 2935159808
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 36700512,
+    "offset": 2935162880
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_segments.mat",
+    "size": 1088,
+    "offset": 2971865088
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_RightSupraMarginalGyrus-GreyMatterBorder_segments.nii",
+    "size": 36700512,
+    "offset": 2971868160
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_class-GM_probtissue.nii",
+    "size": 10223968,
+    "offset": 3008569344
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_LeftCingulateGyrus-GreyMatterBorder_roi.nii",
+    "size": 0,
+    "offset": 3018793984
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_RightSupraMarginalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 3018795520
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 162529632,
+    "offset": 3024040448
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_RightCingulateGyrus-WhiteMatterBorder_segments.mat",
+    "size": 3648,
+    "offset": 3186571776
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_RightCingulateGyrus-GreyMatterBorder_segments.mat",
+    "size": 3648,
+    "offset": 3186577408
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_class-WM_probtissue.nii",
+    "size": 10223968,
+    "offset": 3186582016
+  },
+  {
+    "name": "derivatives/sub-010/anat/sub-010_T1w_RightCingulateGyrus-GreyMatterBorder_segments.nii",
+    "size": 141558112,
+    "offset": 3196807680
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1wCoregT2wDifference.nii",
+    "size": 20971872,
+    "offset": 3338367488
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_segments.mat",
+    "size": 576,
+    "offset": 3359341056
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_segments.nii",
+    "size": 193986912,
+    "offset": 3359343616
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 3553332224
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 576,
+    "offset": 3558577152
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 298844512,
+    "offset": 3558579712
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_segments.nii",
+    "size": 15728992,
+    "offset": 3857425920
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_LeftCingulateGyrus-GreyMatterBorder_segments.nii",
+    "size": 141558112,
+    "offset": 3873156608
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 4928,
+    "offset": 4014716416
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_LeftCingulateGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 4014722048
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 4019966976
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 4025210880
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_RightSupraMarginalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 4030455808
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_RightCingulateGyrus-GreyMatterBorder_segments.mat",
+    "size": 4672,
+    "offset": 4035700736
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 193986912,
+    "offset": 4035707392
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_class-GM_probtissue.nii",
+    "size": 10223968,
+    "offset": 4229694976
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_RightCingulateGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 4239919616
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_segments.mat",
+    "size": 4928,
+    "offset": 4245164544
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_RightCingulateGyrus-WhiteMatterBorder_segments.nii",
+    "size": 183501152,
+    "offset": 4245171200
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_segments.mat",
+    "size": 7488,
+    "offset": 4428674048
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_RightCingulateGyrus-WhiteMatterBorder_segments.mat",
+    "size": 4672,
+    "offset": 4428683264
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_RightCingulateGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 4428688896
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_RightSupraMarginalGyrus-GreyMatterBorder_segments.mat",
+    "size": 1088,
+    "offset": 4433933824
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 4433936896
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 4439181824
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_RightCingulateGyrus-GreyMatterBorder_segments.nii",
+    "size": 183501152,
+    "offset": 4444426752
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_RightSupraMarginalGyrus-GreyMatterBorder_segments.nii",
+    "size": 36700512,
+    "offset": 4627929600
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_LeftCingulateGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 4664630784
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 4669875712
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 1088,
+    "offset": 4675120640
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 7488,
+    "offset": 4675123712
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 15728992,
+    "offset": 4675132928
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_LeftCingulateGyrus-GreyMatterBorder_segments.mat",
+    "size": 3648,
+    "offset": 4690863616
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_LeftCingulateGyrus-WhiteMatterBorder_segments.mat",
+    "size": 3648,
+    "offset": 4690869248
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_LeftCingulateGyrus-WhiteMatterBorder_segments.nii",
+    "size": 141558112,
+    "offset": 4690874880
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 4832434688
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_segments.nii",
+    "size": 298844512,
+    "offset": 4837679616
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 36700512,
+    "offset": 5136525824
+  },
+  {
+    "name": "derivatives/sub-009/anat/sub-009_T1w_class-WM_probtissue.nii",
+    "size": 10223968,
+    "offset": 5173227008
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_segments.nii",
+    "size": 157286752,
+    "offset": 5183453696
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 41943392,
+    "offset": 5340742144
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 5382687232
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_RightCingulateGyrus-WhiteMatterBorder_segments.mat",
+    "size": 4032,
+    "offset": 5387932160
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 5184,
+    "offset": 5387937792
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_LeftCingulateGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 5387943936
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_segments.nii",
+    "size": 204472672,
+    "offset": 5393188864
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 5597663232
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_RightCingulateGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 5602907136
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_segments.nii",
+    "size": 41943392,
+    "offset": 5608152064
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 1216,
+    "offset": 5650097152
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 1216,
+    "offset": 5650100224
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 5650103296
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_RightSupraMarginalGyrus-GreyMatterBorder_segments.mat",
+    "size": 1216,
+    "offset": 5655348224
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_segments.mat",
+    "size": 1216,
+    "offset": 5655351296
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 4032,
+    "offset": 5655354368
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_RightCingulateGyrus-GreyMatterBorder_segments.nii",
+    "size": 157286752,
+    "offset": 5655360000
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_segments.mat",
+    "size": 4032,
+    "offset": 5812648448
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_class-GM_probtissue.nii",
+    "size": 10223968,
+    "offset": 5812653056
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_LeftCingulateGyrus-WhiteMatterBorder_segments.mat",
+    "size": 5184,
+    "offset": 5822878720
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_RightCingulateGyrus-WhiteMatterBorder_segments.nii",
+    "size": 157286752,
+    "offset": 5822885888
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 204472672,
+    "offset": 5980174336
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_segments.mat",
+    "size": 5184,
+    "offset": 6184648704
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_RightSupraMarginalGyrus-GreyMatterBorder_segments.nii",
+    "size": 41943392,
+    "offset": 6184655872
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 6226600960
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_LeftCingulateGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 6231844864
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 157286752,
+    "offset": 6237089792
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_LeftCingulateGyrus-GreyMatterBorder_segments.nii",
+    "size": 204472672,
+    "offset": 6394378240
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_LeftCingulateGyrus-GreyMatterBorder_segments.mat",
+    "size": 5184,
+    "offset": 6598852608
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_RightCingulateGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 6598858752
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 6604103680
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 6609347584
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_RightCingulateGyrus-GreyMatterBorder_segments.mat",
+    "size": 4032,
+    "offset": 6614592512
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1wCoregT2wDifference.nii",
+    "size": 20971872,
+    "offset": 6614597120
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 41943392,
+    "offset": 6635570688
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_LeftCingulateGyrus-WhiteMatterBorder_segments.nii",
+    "size": 204472672,
+    "offset": 6677515776
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_class-WM_probtissue.nii",
+    "size": 10223968,
+    "offset": 6881989120
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_RightSupraMarginalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 6892214784
+  },
+  {
+    "name": "derivatives/sub-006/anat/sub-006_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 6897459712
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 7616,
+    "offset": 6902705664
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_class-WM_probtissue.nii",
+    "size": 10223968,
+    "offset": 6902713856
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_segments.nii",
+    "size": 304087392,
+    "offset": 6912939520
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_segments.nii",
+    "size": 47186272,
+    "offset": 7217028608
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_segments.mat",
+    "size": 6080,
+    "offset": 7264216576
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_LeftCingulateGyrus-GreyMatterBorder_segments.nii",
+    "size": 125829472,
+    "offset": 7264224256
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_LeftCingulateGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 7390054400
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_LeftCingulateGyrus-GreyMatterBorder_segments.mat",
+    "size": 3264,
+    "offset": 7395299328
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1wCoregT2wDifference.nii",
+    "size": 20971872,
+    "offset": 7395303424
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_RightCingulateGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 7416275968
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 241172832,
+    "offset": 7421520896
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_RightSupraMarginalGyrus-GreyMatterBorder_segments.nii",
+    "size": 20971872,
+    "offset": 7662695424
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 6080,
+    "offset": 7683668992
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_RightCingulateGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 7683675648
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_LeftCingulateGyrus-WhiteMatterBorder_segments.mat",
+    "size": 3264,
+    "offset": 7688920576
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 7688925696
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 7694170624
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_RightCingulateGyrus-WhiteMatterBorder_segments.nii",
+    "size": 131072352,
+    "offset": 7699415552
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_RightCingulateGyrus-GreyMatterBorder_segments.nii",
+    "size": 131072352,
+    "offset": 7830489600
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 20971872,
+    "offset": 7961563648
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 7982537216
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_RightSupraMarginalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 7987782144
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 304087392,
+    "offset": 7993027072
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 1344,
+    "offset": 8297116160
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 704,
+    "offset": 8297119232
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 8297121792
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 8302366720
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_RightCingulateGyrus-WhiteMatterBorder_segments.mat",
+    "size": 3392,
+    "offset": 8307611648
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_LeftCingulateGyrus-WhiteMatterBorder_segments.nii",
+    "size": 125829472,
+    "offset": 8307616768
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_class-GM_probtissue.nii",
+    "size": 10223968,
+    "offset": 8433446912
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_segments.nii",
+    "size": 241172832,
+    "offset": 8443672576
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_segments.mat",
+    "size": 1344,
+    "offset": 8684847104
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_RightSupraMarginalGyrus-GreyMatterBorder_segments.mat",
+    "size": 704,
+    "offset": 8684850176
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 8684851712
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_segments.mat",
+    "size": 7616,
+    "offset": 8690096640
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_RightCingulateGyrus-GreyMatterBorder_segments.mat",
+    "size": 3392,
+    "offset": 8690105856
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_LeftCingulateGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 8690109952
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 8695354880
+  },
+  {
+    "name": "derivatives/sub-007/anat/sub-007_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 47186272,
+    "offset": 8700599808
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 6848,
+    "offset": 8747788800
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 8747796480
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_RightCingulateGyrus-GreyMatterBorder_segments.nii",
+    "size": 214958432,
+    "offset": 8753041408
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_LeftCingulateGyrus-WhiteMatterBorder_segments.nii",
+    "size": 162529632,
+    "offset": 8968001536
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 9130532864
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_RightCingulateGyrus-GreyMatterBorder_segments.mat",
+    "size": 5440,
+    "offset": 9135777792
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_class-GM_probtissue.nii",
+    "size": 10223968,
+    "offset": 9135783936
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 9146009600
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_segments.nii",
+    "size": 272630112,
+    "offset": 9151254528
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_RightCingulateGyrus-WhiteMatterBorder_segments.nii",
+    "size": 214958432,
+    "offset": 9423886336
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_LeftCingulateGyrus-GreyMatterBorder_segments.mat",
+    "size": 4160,
+    "offset": 9638846464
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 7616,
+    "offset": 9638852608
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_RightSupraMarginalGyrus-GreyMatterBorder_segments.mat",
+    "size": 2240,
+    "offset": 9638861824
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 9638865920
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 9644110848
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_segments.mat",
+    "size": 6848,
+    "offset": 9649355776
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_LeftCingulateGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 9649363456
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_segments.nii",
+    "size": 304087392,
+    "offset": 9654608384
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_segments.mat",
+    "size": 7616,
+    "offset": 9958697472
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 9958706688
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 83886432,
+    "offset": 9963951616
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_RightSupraMarginalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 10047839744
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_LeftCingulateGyrus-WhiteMatterBorder_segments.mat",
+    "size": 4160,
+    "offset": 10053084672
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 10053090816
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 1600,
+    "offset": 10058335744
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_RightCingulateGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 10058338304
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_LeftCingulateGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 10063582208
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_segments.nii",
+    "size": 57672032,
+    "offset": 10068827136
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_RightSupraMarginalGyrus-GreyMatterBorder_segments.nii",
+    "size": 83886432,
+    "offset": 10126500864
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_LeftCingulateGyrus-GreyMatterBorder_segments.nii",
+    "size": 162529632,
+    "offset": 10210388992
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 57672032,
+    "offset": 10372920320
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 2240,
+    "offset": 10430594048
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_class-WM_probtissue.nii",
+    "size": 10223968,
+    "offset": 10430597120
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 304087392,
+    "offset": 10440822784
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 272630112,
+    "offset": 10744911872
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_RightCingulateGyrus-WhiteMatterBorder_segments.mat",
+    "size": 5440,
+    "offset": 11017543680
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_segments.mat",
+    "size": 1600,
+    "offset": 11017550848
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1w_RightCingulateGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 11017553408
+  },
+  {
+    "name": "derivatives/sub-002/anat/sub-002_T1wCoregT2wDifference.nii",
+    "size": 20971872,
+    "offset": 11022797312
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftCingulateGyrus-GreyMatterBorder_segments.nii",
+    "size": 157286752,
+    "offset": 11043771904
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_segments.nii",
+    "size": 272630112,
+    "offset": 11201060352
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 1344,
+    "offset": 11473692160
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_segments.nii",
+    "size": 57672032,
+    "offset": 11473695232
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 272630112,
+    "offset": 11531368960
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftCingulateGyrus-WhiteMatterBorder_segments.mat",
+    "size": 4032,
+    "offset": 11804000768
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftCingulateGyrus2-GreyMatterBorder_segments.nii",
+    "size": 348,
+    "offset": 11804006400
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 7232,
+    "offset": 11804008448
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftSupFrontalGyrus-GMBorder_segments.nii",
+    "size": 348,
+    "offset": 11804016640
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_RightCingulateGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 11804017664
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftSupFrontalGyrus-GreyMatterBorder_segments.mat",
+    "size": 0,
+    "offset": 11809262592
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 288358752,
+    "offset": 11809264128
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftCingulateGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 12097623552
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_RightSupraMarginalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 12102868480
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_segments.mat",
+    "size": 6848,
+    "offset": 12108113408
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftSupFrontalGyrus-GMBorder_segments.mat",
+    "size": 0,
+    "offset": 12108121088
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 12108122624
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 12113367552
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftSupFrontalGyrus-GreyMatterBorder_segments.nii",
+    "size": 348,
+    "offset": 12118612480
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 57672032,
+    "offset": 12118614528
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftCingulateGyrus-GreyMatterBorder_segments.mat",
+    "size": 4032,
+    "offset": 12176288256
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 1600,
+    "offset": 12176293888
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftCingulateGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 12176296448
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_segments.mat",
+    "size": 1600,
+    "offset": 12181541376
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_RightCingulateGyrus-GreyMatterBorder_segments.mat",
+    "size": 3136,
+    "offset": 12181544960
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_RightSupraMarginalGyrus-GreyMatterBorder_segments.nii",
+    "size": 47186272,
+    "offset": 12181550080
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 12228738048
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_class-GM_probtissue.nii",
+    "size": 10223968,
+    "offset": 12233981952
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_RightCingulateGyrus-WhiteMatterBorder_segments.nii",
+    "size": 120586592,
+    "offset": 12244207616
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 12364795904
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftCingulateGyrus2-GreyMatterBorder_segments.mat",
+    "size": 0,
+    "offset": 12370040832
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftCingulateGyrus-WhiteMatterBorder_segments.nii",
+    "size": 157286752,
+    "offset": 12370042368
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_segments.nii",
+    "size": 288358752,
+    "offset": 12527330816
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_RightCingulateGyrus-GreyMatterBorder_segments.nii",
+    "size": 120586592,
+    "offset": 12815691264
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 47186272,
+    "offset": 12936279552
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 12983467520
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftGreyMatterBorder_segments.nii",
+    "size": 348,
+    "offset": 12988711424
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 12988712448
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_class-WM_probtissue.nii",
+    "size": 10223968,
+    "offset": 12993956352
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_RightCingulateGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 13004180992
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 13009425920
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1wCoregT2wDifference.nii",
+    "size": 20971872,
+    "offset": 13014669824
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_RightSupraMarginalGyrus-GreyMatterBorder_segments.mat",
+    "size": 1344,
+    "offset": 13035643392
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftGreyMatterBorder_segments.mat",
+    "size": 0,
+    "offset": 13035645440
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_RightCingulateGyrus-WhiteMatterBorder_segments.mat",
+    "size": 3136,
+    "offset": 13035646976
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 6848,
+    "offset": 13035652096
+  },
+  {
+    "name": "derivatives/sub-001/anat/sub-001_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_segments.mat",
+    "size": 7232,
+    "offset": 13035660800
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 2112,
+    "offset": 13035671040
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 13035675136
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_segments.nii",
+    "size": 267387232,
+    "offset": 13040920064
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 5312,
+    "offset": 13308308992
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 13308315136
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_RightSupraMarginalGyrus-GreyMatterBorder_segments.mat",
+    "size": 960,
+    "offset": 13313560064
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_segments.mat",
+    "size": 5312,
+    "offset": 13313562624
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_LeftCingulateGyrus-WhiteMatterBorder_segments.mat",
+    "size": 2752,
+    "offset": 13313569792
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_class-GM_probtissue.nii",
+    "size": 10223968,
+    "offset": 13313573376
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_RightCingulateGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 13323798016
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_LeftCingulateGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 13329041920
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 6720,
+    "offset": 13334286848
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1wCoregT2wDifference.nii",
+    "size": 20971872,
+    "offset": 13334294528
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 960,
+    "offset": 13355268096
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_class-WM_probtissue.nii",
+    "size": 10223968,
+    "offset": 13355269632
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_LeftCingulateGyrus-WhiteMatterBorder_segments.nii",
+    "size": 104857952,
+    "offset": 13365495296
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 13470354944
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_RightCingulateGyrus-GreyMatterBorder_segments.mat",
+    "size": 4032,
+    "offset": 13475599872
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_segments.mat",
+    "size": 6720,
+    "offset": 13475605504
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_RightCingulateGyrus-WhiteMatterBorder_segments.nii",
+    "size": 157286752,
+    "offset": 13475614208
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_RightCingulateGyrus-WhiteMatterBorder_segments.mat",
+    "size": 4032,
+    "offset": 13632902656
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 78643552,
+    "offset": 13632908288
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 267387232,
+    "offset": 13711553536
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_segments.mat",
+    "size": 2112,
+    "offset": 13978942464
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_segments.nii",
+    "size": 209715552,
+    "offset": 13978946560
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 14188663808
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_segments.nii",
+    "size": 78643552,
+    "offset": 14193908736
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 14272553984
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_RightCingulateGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 14277797888
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 31457632,
+    "offset": 14283042816
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_LeftCingulateGyrus-GreyMatterBorder_segments.nii",
+    "size": 104857952,
+    "offset": 14314502144
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 14419361792
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 14424606720
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 209715552,
+    "offset": 14429851648
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_LeftCingulateGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 14639567872
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_RightSupraMarginalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 14644812800
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_RightSupraMarginalGyrus-GreyMatterBorder_segments.nii",
+    "size": 31457632,
+    "offset": 14650057728
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_LeftCingulateGyrus-GreyMatterBorder_segments.mat",
+    "size": 2752,
+    "offset": 14681517056
+  },
+  {
+    "name": "derivatives/sub-004/anat/sub-004_T1w_RightCingulateGyrus-GreyMatterBorder_segments.nii",
+    "size": 157286752,
+    "offset": 14681521664
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_LeftCingulateGyrus-GreyMatterBorder_segments.mat",
+    "size": 4544,
+    "offset": 14838811136
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_RightSupraMarginalGyrus-GreyMatterBorder_segments.mat",
+    "size": 1600,
+    "offset": 14838817280
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 167772512,
+    "offset": 14838820864
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_RightCingulateGyrus-WhiteMatterBorder_segments.nii",
+    "size": 173015392,
+    "offset": 15006595072
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_RightSupraMarginalGyrus-GreyMatterBorder_segments.nii",
+    "size": 57672032,
+    "offset": 15179612160
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_LeftCingulateGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 15237284864
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_segments.mat",
+    "size": 1472,
+    "offset": 15242529792
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 15242532864
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_segments.nii",
+    "size": 78643552,
+    "offset": 15247777792
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_RightCingulateGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 15326422016
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_segments.mat",
+    "size": 2112,
+    "offset": 15331666944
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_RightCingulateGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 15331670016
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 57672032,
+    "offset": 15336914944
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 1600,
+    "offset": 15394588672
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 52429152,
+    "offset": 15394592256
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 4288,
+    "offset": 15447023104
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_segments.nii",
+    "size": 167772512,
+    "offset": 15447029248
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_RightCingulateGyrus-WhiteMatterBorder_segments.mat",
+    "size": 4416,
+    "offset": 15614803456
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_segments.mat",
+    "size": 4288,
+    "offset": 15614809600
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_class-GM_probtissue.nii",
+    "size": 10223968,
+    "offset": 15614814720
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 15625040384
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_LeftCingulateGyrus-WhiteMatterBorder_segments.nii",
+    "size": 178258272,
+    "offset": 15630285312
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 15808545280
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_RightSupraMarginalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 15813790208
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 2112,
+    "offset": 15819035136
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 1472,
+    "offset": 15819039232
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 15819042304
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_segments.nii",
+    "size": 52429152,
+    "offset": 15824287232
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 15876718080
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 15881963008
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 15887206912
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 78643552,
+    "offset": 15892451840
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_LeftCingulateGyrus-WhiteMatterBorder_segments.mat",
+    "size": 4544,
+    "offset": 15971097088
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_LeftCingulateGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 15971102208
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_RightCingulateGyrus-GreyMatterBorder_segments.mat",
+    "size": 4416,
+    "offset": 15976347136
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1wCoregT2wDifference.nii",
+    "size": 20971872,
+    "offset": 15976352256
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_RightCingulateGyrus-GreyMatterBorder_segments.nii",
+    "size": 173015392,
+    "offset": 15997325824
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_LeftCingulateGyrus-GreyMatterBorder_segments.nii",
+    "size": 178258272,
+    "offset": 16170342912
+  },
+  {
+    "name": "derivatives/sub-008/anat/sub-008_T1w_class-WM_probtissue.nii",
+    "size": 10223968,
+    "offset": 16348601856
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_class-WM_probtissue.nii",
+    "size": 10223968,
+    "offset": 16358827520
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_segments.mat",
+    "size": 1600,
+    "offset": 16369053184
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 6976,
+    "offset": 16369056768
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 57672032,
+    "offset": 16369065472
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_LeftCingulateGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 16426738176
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 16431983104
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_RightCingulateGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 16437227008
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_class-GM_probtissue.nii",
+    "size": 10223968,
+    "offset": 16442470912
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_LeftCingulateGyrus-WhiteMatterBorder_segments.nii",
+    "size": 83886432,
+    "offset": 16452696576
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_RightCingulateGyrus-WhiteMatterBorder_segments.mat",
+    "size": 3136,
+    "offset": 16536584704
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_LeftCingulateGyrus-GreyMatterBorder_segments.mat",
+    "size": 2240,
+    "offset": 16536589824
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 1472,
+    "offset": 16536593920
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_RightCingulateGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 16536595968
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 7744,
+    "offset": 16541840896
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_LeftCingulateGyrus-GreyMatterBorder_segments.nii",
+    "size": 83886432,
+    "offset": 16541850624
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_LeftCingulateGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 16625737728
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 16630982656
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_RightSupraMarginalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 16636227584
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 277872992,
+    "offset": 16641472512
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 16919346176
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_segments.mat",
+    "size": 6976,
+    "offset": 16924591104
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_segments.nii",
+    "size": 309330272,
+    "offset": 16924599808
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_RightSupraMarginalGyrus-GreyMatterBorder_segments.mat",
+    "size": 1472,
+    "offset": 17233931776
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_RightSuperiorFrontalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 17233934848
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_RightCingulateGyrus-WhiteMatterBorder_segments.nii",
+    "size": 120586592,
+    "offset": 17239179776
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_RightSupraMarginalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 52429152,
+    "offset": 17359768064
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_segments.nii",
+    "size": 57672032,
+    "offset": 17412198912
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_RightSupraMarginalGyrus-GreyMatterBorder_segments.nii",
+    "size": 52429152,
+    "offset": 17469872640
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 17522303488
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_segments.nii",
+    "size": 277872992,
+    "offset": 17527548416
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_segments.nii",
+    "size": 309330272,
+    "offset": 17805423104
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_segments.mat",
+    "size": 7744,
+    "offset": 18114755072
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_LeftCingulateGyrus-WhiteMatterBorder_segments.mat",
+    "size": 2240,
+    "offset": 18114764800
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 18114768896
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_RightCingulateGyrus-GreyMatterBorder_segments.mat",
+    "size": 3136,
+    "offset": 18120013824
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_RightCingulateGyrus-GreyMatterBorder_segments.nii",
+    "size": 120586592,
+    "offset": 18120018944
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_RightSuperiorFrontalGyrus-GreyMatterBorder_roi.nii",
+    "size": 5243232,
+    "offset": 18240607232
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_segments.mat",
+    "size": 1600,
+    "offset": 18245852160
+  },
+  {
+    "name": "derivatives/sub-003/anat/sub-003_T1wCoregT2wDifference.nii",
+    "size": 20971872,
+    "offset": 18245854720
+  },
+  {
+    "name": "sub-006/anat/sub-006_T2w.json",
+    "size": 730,
+    "offset": 18266828288
+  },
+  {
+    "name": "sub-006/anat/sub-006_T2w.nii.gz",
+    "size": 6144346,
+    "offset": 18266829824
+  },
+  {
+    "name": "sub-006/anat/sub-006_T1w.nii.gz",
+    "size": 12018125,
+    "offset": 18272974848
+  },
+  {
+    "name": "sub-006/anat/sub-006_T1w.json",
+    "size": 745,
+    "offset": 18284993536
+  },
+  {
+    "name": "sub-007/anat/sub-007_T2w.json",
+    "size": 730,
+    "offset": 18284996096
+  },
+  {
+    "name": "sub-007/anat/sub-007_T2w.nii.gz",
+    "size": 6334813,
+    "offset": 18284997632
+  },
+  {
+    "name": "sub-007/anat/sub-007_T1w.json",
+    "size": 744,
+    "offset": 18291333120
+  },
+  {
+    "name": "sub-007/anat/sub-007_T1w.nii.gz",
+    "size": 12037172,
+    "offset": 18291334656
+  },
+  {
+    "name": "participants.tsv",
+    "size": 999,
+    "offset": 18303372800
+  },
+  {
+    "name": "sub-002/anat/sub-002_T2w.nii.gz",
+    "size": 6582236,
+    "offset": 18303375360
+  },
+  {
+    "name": "sub-002/anat/sub-002_T1w.json",
+    "size": 776,
+    "offset": 18309958144
+  },
+  {
+    "name": "sub-002/anat/sub-002_T1w.nii.gz",
+    "size": 12538292,
+    "offset": 18309959680
+  },
+  {
+    "name": "sub-002/anat/sub-002_T2w.json",
+    "size": 761,
+    "offset": 18322498560
+  },
+  {
+    "name": "sub-001/anat/sub-001_T2w.json",
+    "size": 730,
+    "offset": 18322501120
+  },
+  {
+    "name": "sub-001/anat/sub-001_T1w.nii.gz",
+    "size": 12111549,
+    "offset": 18322502656
+  },
+  {
+    "name": "sub-001/anat/sub-001_T2w.nii.gz",
+    "size": 6323761,
+    "offset": 18334615040
+  },
+  {
+    "name": "sub-001/anat/sub-001_T1w.json",
+    "size": 746,
+    "offset": 18340939776
+  },
+  {
+    "name": "code/Matlab/SPM_segmentation/unzip_AC_coreg_seg_job.m",
+    "size": 6170,
+    "offset": 18340942848
+  },
+  {
+    "name": "code/Matlab/merge_files.m",
+    "size": 5959,
+    "offset": 18340950016
+  },
+  {
+    "name": "sub-004/anat/sub-004_T2w.json",
+    "size": 764,
+    "offset": 18340957696
+  },
+  {
+    "name": "sub-004/anat/sub-004_T2w.nii.gz",
+    "size": 6264610,
+    "offset": 18340959232
+  },
+  {
+    "name": "sub-004/anat/sub-004_T1w.nii.gz",
+    "size": 12639270,
+    "offset": 18347224576
+  },
+  {
+    "name": "sub-004/anat/sub-004_T1w.json",
+    "size": 779,
+    "offset": 18359864832
+  },
+  {
+    "name": "sub-008/anat/sub-008_T2w.json",
+    "size": 763,
+    "offset": 18359867392
+  },
+  {
+    "name": "sub-008/anat/sub-008_T1w.nii.gz",
+    "size": 12528417,
+    "offset": 18359868928
+  },
+  {
+    "name": "sub-008/anat/sub-008_T2w.nii.gz",
+    "size": 6307891,
+    "offset": 18372398080
+  },
+  {
+    "name": "sub-008/anat/sub-008_T1w.json",
+    "size": 780,
+    "offset": 18378706944
+  },
+  {
+    "name": "dataset_description.json",
+    "size": 204,
+    "offset": 18378708480
+  },
+  {
+    "name": "sub-003/anat/sub-003_T2w.json",
+    "size": 761,
+    "offset": 18378710528
+  },
+  {
+    "name": "sub-003/anat/sub-003_T1w.nii.gz",
+    "size": 12032034,
+    "offset": 18378712064
+  },
+  {
+    "name": "sub-003/anat/sub-003_T1w.json",
+    "size": 776,
+    "offset": 18390745088
+  },
+  {
+    "name": "sub-003/anat/sub-003_T2w.nii.gz",
+    "size": 6102852,
+    "offset": 18390746624
+  }
+]

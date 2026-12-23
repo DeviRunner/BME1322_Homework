@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#152640">
+<title>Atlas MRI · 配准与切片规划评估</title>
+<style><!--style.css--></style>
+</head>
+<body>
+<header>
+ <div class="top wrap">
+  <div class="brand">
+   <svg viewBox="0 0 40 40" width="36" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="10" fill="#14243d"/><ellipse cx="20" cy="20" rx="11" ry="14" stroke="#c2f5e4" stroke-width="1.8" fill="none"/><path d="M5 23l30-6M5 27l30-6" stroke="#52d9c1" stroke-width="2"/><path d="M20 3v8m0 18v8" stroke="white" stroke-width="1.5"/></svg>
+   <div><b>ATLAS MRI</b><span>切片规划评估</span></div>
+  </div>
+  <nav aria-label="报告章节">
+   <button data-page="home">总览</button>
+   <button data-page="reg">配准评估</button>
+   <button data-page="plan">规划评估</button>
+   <button data-page="review">逐例看图</button>
+   <button data-page="field" hidden>跨场强</button>
+   <button data-page="data">数据与复现</button>
+  </nav>
+  <span class="local"><i></i> 离线报告</span>
+ </div>
+</header>
+<main id="page" class="wrap" aria-live="polite"><div class="loading">正在读取本地实验记录…</div></main>
+<footer class="wrap"><span>BME1332　/　Atlas MRI　·　研究仿真</span><span>仅供课程实验。未连接扫描仪，不用于临床处方。</span></footer>
+<dialog id="zoom"><button id="close" aria-label="关闭放大图">×</button><div id="zoombody"></div><small>点击图像外部或按 Esc 返回</small></dialog>
+<noscript>请在本地浏览器中启用 JavaScript 以显示评估结果。</noscript>
+<script type="application/json" id="records"><!--DATA--></script>
+<script><!--manual.js--></script>
+<script><!--field.js--></script>
+<script><!--app.js--></script>
+</body></html>

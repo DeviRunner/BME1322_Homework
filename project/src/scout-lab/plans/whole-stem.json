@@ -1,0 +1,391 @@
+{
+  "format": "AtlasMRI/template-plan-v1",
+  "simulationOnly": true,
+  "space": "MNI152NLin6Asym",
+  "units": "mm",
+  "coordinates": "RAS+ (X right, Y anterior, Z superior), one-based slice numbers",
+  "target": null,
+  "scope": "whole",
+  "basis": "stem",
+  "basisName": "脑干走行",
+  "plane": "coronal",
+  "referencePointsRAS": [
+    [
+      0,
+      -22,
+      -13
+    ],
+    [
+      0,
+      -36,
+      -49
+    ]
+  ],
+  "tiltMagnitudeDegrees": 21.2505,
+  "centerRAS": [
+    0,
+    -17.635389,
+    0.080429
+  ],
+  "screenRight": [
+    1,
+    0,
+    0
+  ],
+  "screenUp": [
+    0,
+    0.362446,
+    0.932005
+  ],
+  "sliceDirection": [
+    0,
+    -0.932005,
+    0.362446
+  ],
+  "fov": [
+    220,
+    220
+  ],
+  "inPlaneMargin": null,
+  "depth": 185,
+  "thickness": 5,
+  "gap": 0,
+  "count": 37,
+  "preview": 19,
+  "recommended": 19,
+  "slices": [
+    {
+      "number": 1,
+      "centerRAS": [
+        0,
+        66.245032,
+        -32.539735
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 2,
+      "centerRAS": [
+        0,
+        61.585008,
+        -30.727503
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 3,
+      "centerRAS": [
+        0,
+        56.924985,
+        -28.915272
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 4,
+      "centerRAS": [
+        0,
+        52.264962,
+        -27.103041
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 5,
+      "centerRAS": [
+        0,
+        47.604938,
+        -25.290809
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 6,
+      "centerRAS": [
+        0,
+        42.944915,
+        -23.478578
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 7,
+      "centerRAS": [
+        0,
+        38.284892,
+        -21.666347
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 8,
+      "centerRAS": [
+        0,
+        33.624868,
+        -19.854115
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 9,
+      "centerRAS": [
+        0,
+        28.964845,
+        -18.041884
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 10,
+      "centerRAS": [
+        0,
+        24.304821,
+        -16.229653
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 11,
+      "centerRAS": [
+        0,
+        19.644798,
+        -14.417421
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 12,
+      "centerRAS": [
+        0,
+        14.984775,
+        -12.60519
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 13,
+      "centerRAS": [
+        0,
+        10.324751,
+        -10.792959
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 14,
+      "centerRAS": [
+        0,
+        5.664728,
+        -8.980728
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 15,
+      "centerRAS": [
+        0,
+        1.004705,
+        -7.168496
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 16,
+      "centerRAS": [
+        0,
+        -3.655319,
+        -5.356265
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 17,
+      "centerRAS": [
+        0,
+        -8.315342,
+        -3.544034
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 18,
+      "centerRAS": [
+        0,
+        -12.975365,
+        -1.731802
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 19,
+      "centerRAS": [
+        0,
+        -17.635389,
+        0.080429
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 20,
+      "centerRAS": [
+        0,
+        -22.295412,
+        1.89266
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 21,
+      "centerRAS": [
+        0,
+        -26.955435,
+        3.704892
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 22,
+      "centerRAS": [
+        0,
+        -31.615459,
+        5.517123
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 23,
+      "centerRAS": [
+        0,
+        -36.275482,
+        7.329354
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 24,
+      "centerRAS": [
+        0,
+        -40.935506,
+        9.141585
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 25,
+      "centerRAS": [
+        0,
+        -45.595529,
+        10.953817
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 26,
+      "centerRAS": [
+        0,
+        -50.255552,
+        12.766048
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 27,
+      "centerRAS": [
+        0,
+        -54.915576,
+        14.578279
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 28,
+      "centerRAS": [
+        0,
+        -59.575599,
+        16.390511
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 29,
+      "centerRAS": [
+        0,
+        -64.235622,
+        18.202742
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 30,
+      "centerRAS": [
+        0,
+        -68.895646,
+        20.014973
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 31,
+      "centerRAS": [
+        0,
+        -73.555669,
+        21.827205
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 32,
+      "centerRAS": [
+        0,
+        -78.215692,
+        23.639436
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 33,
+      "centerRAS": [
+        0,
+        -82.875716,
+        25.451667
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 34,
+      "centerRAS": [
+        0,
+        -87.535739,
+        27.263899
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 35,
+      "centerRAS": [
+        0,
+        -92.195762,
+        29.07613
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 36,
+      "centerRAS": [
+        0,
+        -96.855786,
+        30.888361
+      ],
+      "hasTargetVoxelCenter": null
+    },
+    {
+      "number": 37,
+      "centerRAS": [
+        0,
+        -101.515809,
+        32.700592
+      ],
+      "hasTargetVoxelCenter": null
+    }
+  ]
+}

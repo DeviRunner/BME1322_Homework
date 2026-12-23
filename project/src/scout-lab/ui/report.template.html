@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三张定位像能否复现全脑定位？ · Atlas MRI</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.8 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;color:#263d4d;background:#f4f7f9;font-variant-numeric:tabular-nums}
+main{max-width:1080px;margin:auto;padding:0 clamp(18px,4vw,60px) 54px;background:white}header{padding:35px 0 25px;border-bottom:1px solid #dbe4e9}
+nav{display:flex;justify-content:space-between;gap:15px;align-items:center;flex-wrap:wrap;color:#607484;font-size:14px}nav strong{letter-spacing:.5px;color:#147a6f}
+a{color:#006e6c;text-underline-offset:4px;text-decoration-thickness:1px}a:hover{color:#083d51}
+h1,h2,h3{line-height:1.4;color:#102b3a}h1{font-size:clamp(28px,3vw,42px);margin:32px 0 15px}
+h2{font-size:24px;margin:0 0 12px}h3{font-size:18px;margin:22px 0 6px}p{margin:10px 0}
+header p{font-size:18px;max-width:900px}.action{background:#09665f;border-radius:8px;padding:8px 15px;color:white;text-decoration:none}.action:hover{color:white;background:#094f4e}
+section{padding:30px 0 15px;border-bottom:1px solid #e1eaee}b{color:#0c4e4a}strong{color:#0b2a3f}
+figure{margin:22px auto}img{display:block;width:100%;height:auto;margin:0 auto;border-radius:8px}figcaption,.fine,footer{font-size:14px;color:#526a79;line-height:1.75;margin:9px 0}
+.scroll{max-width:100%;overflow:auto;margin:16px 0}table{width:100%;text-align:right;font-size:15px;border-collapse:collapse;white-space:nowrap}
+tr{border-bottom:1px solid #dfe7ec}th,td{padding:8px 11px}th{background:#edf4f5;color:#355a66;font-size:14px}th:first-child,td:first-child{text-align:left}tbody tr:hover{background:#f4f9f9}
+.callout,pre{border-left:4px solid #198377;padding:14px 20px;margin:18px 0;background:#f0f9f7;border-radius:0 6px 6px 0}pre{overflow:auto;font:15px/1.8 Consolas,monospace}
+dl{display:grid;grid-template-columns:140px auto;gap:15px;margin:20px 0}dt{font-weight:600;color:#123c4e}dd{margin:0}footer{padding:16px 0}
+@media(max-width:670px){body{font-size:15px}dl{display:block}dt{margin-top:15px}th,td{padding:7px 9px}header p{font-size:16px}}
+@media print{body{background:#fff;font-size:10pt}main{max-width:none;padding:0}header{padding:0}h1{font-size:21pt}h2{font-size:15pt;margin-top:9pt}h3{font-size:12pt}nav a{display:none}section{padding:7pt 0}a{color:inherit}p{orphans:3;widows:3}figure,.scroll,dl,.callout,pre{break-inside:avoid}h2,h3{break-after:avoid}img{max-height:15cm;object-fit:contain}table,th,td,.fine,figcaption{font-size:9pt}.scroll{overflow:visible}th,td{padding:4pt 5pt}*{print-color-adjust:exact}}
+</style>
+</head>
+<body><main>
+<header>
+<nav><strong>ATLAS MRI &nbsp; / &nbsp; BME1332</strong><span>三片定位实验 &nbsp; · &nbsp; 2026.12.15</span><a class="action" href="index.html">打开交互复扫 →</a></nav>
+<h1>三张定位像能否复现全脑定位？</h1>
+<p>20 名未参与开发的受试者中，三片直接配准 MNI 与全脑模型有 <b>$pm/20</b> 人符合预设的角度和位置阈值。相对人工标志推导的参照，直接配准有 <b>$nA/20</b> 人达标，校准后的三片方案有 <b>$nC/20</b> 人达标，全脑方案有 <b>$nB/20</b> 人达标。</p>
+<p class="fine">建议保留直接配准作为基线，优先验证经开发集校准的三片方案。现有结果只支持在模拟数据中继续研究，尚不能证明真实 GRE 定位效果或自动放行能力。</p>
+</header>
+<section>
+<h2>从零点定位像到扫描坐标</h2>
+<p>原始个体 T1w 仅供模拟器、独立三维对照和离线评分使用。三片算法收到横断、冠状、矢状各一张 161 × 161 图像及其像素到扫描空间的矩阵，三片中心均为 (0, 0, 0) mm。随机运动参数、全脑仿射和人工标志均不进入三片配准。</p>
+<figure>
+<img src="results/figures/sub-C013.png" alt="首位留出受试者的三张零点定位像与三种规划对应的第17层复扫">
+<figcaption>图 1　按编号展示首位测试者 C013。上排是同一预览层与三张定位像的交线，下排从同一体数据分别按三套处方采样。两幅横断位图像若存在相对倾斜，交线可出现在横断定位像上。</figcaption>
+</figure>
+<p>记 T 为扫描空间到图谱的六自由度刚体变换，R 为其旋转，t 为其平移。一个图谱点须先减去平移再反向旋转，方向向量只需反向旋转。第 i 层中心由层组中心和层间距确定。</p>
+<pre>T(x) = R x + t
+c_scan = Rᵀ (c_atlas − t)       n_scan = Rᵀ n_atlas
+c_i = c_scan + (i − (N + 1) / 2) × (厚度 + 间隙) × n_scan</pre>
+<p>层号从 1 开始。C013 的三片直接配准在虚拟扫描空间得到层组中心 <b>($center) mm</b>、法向 <b>($normal)</b>。JSON 同时输出 RAS+ 和 LPS 坐标、每层中心、首像素中心及方向。NIfTI 仿射映射从 0 开始的列、行、层。</p>
+<p class="fine"><a href="results/held_out/sub-C013/pose-1/scouts/geometry.json">定位像几何</a>　<a href="results/held_out/sub-C013/pose-1/A/registration.json">刚体变换</a>　<a href="results/held_out/sub-C013/pose-1/A/plan.json">逐层坐标</a>　<a href="results/held_out/sub-C013/pose-1/A/stack.nii.gz">三片复扫</a>　<a href="results/held_out/sub-C013/pose-1/B/stack.nii.gz">全脑对照复扫</a></p>
+</section>
+<section>
+<h2>比较条件与参照系</h2>
+<dl>
+<dt>A　直接配准</dt><dd>采用已有 MNI152NLin6Asym 图谱。在三张定位像上联合优化六个参数，用多起点、多尺度的空间加权归一化互相关拟合，三片权重相等。</dd>
+<dt>B　全脑对照</dt><dd>用 12 名开发集受试者的人工 AC、PC 和中线方向刚性对齐图像，构建截尾均值模板。在同一摆位的 1.5 mm 三维图像上，以独立的 SimpleITK Mattes 互信息配准估计姿态。初始化、度量及输入均独立于 A。</dd>
+<dt>C　三片校准</dt><dd>仍只给三张定位像。模板改为 75% 开发集均值和 25% MNI，扩大加权空间范围。C 与 B 共享开发集均值，因此二者一致性偏高的可能性需要由人工参照检查。这项对照不能单独拆分模板和权重的作用。</dd>
+<dt>人工参照</dt><dd>测试者的 32 个公开 AFIDs 只在预测完成后使用。AC 和 PC 确定前后方向，10 个中线点与 11 对双侧标志的中点拟合中矢状面，再用 AC–PC 中点锚定坐标原点。层组相对中点的偏移量沿用图谱，未假定每位受试者都有人工作出的完整处方。</dd>
+</dl>
+<p>两级对照都复用同一图谱规划，使差异主要来自姿态估计。主任务固定为全脑 AC–PC 横断位，视野 220 × 220 mm，33 层，厚度 5 mm，无间隙。每层按 1 mm 面内网格计算，从原始 T1w 经一次坐标反查并对层厚内 8 个采样点平均，输出 220 × 220 × 33 的浮点 NIfTI。</p>
+</section>
+<section>
+<h2>主结果 · 每人一次配对</h2>
+<p>主要分析使用扰动 1。附加平移的向量长度为 $shift mm，旋转为 $motion°，绕扫描空间原点施加。实际头位还包含各人原有的姿态。表中连续量为受试者中位数，除角度外均为 mm。</p>
+$primary
+<p class="fine">夹角取两层面法向的较小夹角。法向偏移取两个层组中心的差在右侧方案法向上的绝对投影。中心距离为三维欧氏距离。角点 RMS 为层组八个对应角点的三维均方根距离。“两项均满足”指夹角 ≤ 5° 且法向偏移 ≤ 3 mm，计入全部 20 人，包括有复核提示的样本。</p>
+<p>A 与 B 的夹角中位数为 $m1°，95% 区间为 $c1°。法向偏移中位数为 $m2 mm，95% 区间为 $c2 mm。中心距离为 $m3 mm，但角点距离已达 $r1 mm，提示面内旋转与远端误差也值得检查。A 与 B、C 与 B 的同层号复扫强度相关系数中位数分别为 $imA 和 $imC，二者都未对复扫图像再配准。</p>
+<figure><img src="results/figures/agreement.png" alt="二十名受试者的法向夹角与法向偏移逐个比较"><figcaption>图 2　每人每种方法各一个点。在上下两幅图中都进入浅绿色区才计为两项达标。A 未满足条件的个体为 $failA，C 为 $failC。</figcaption></figure>
+<h3>校准主要改善了什么？</h3>
+$paired
+<p>以同一人的误差相减，正值表示 C 较好。C 对法向位置的改善在大多数人身上都出现了，夹角的配对差区间跨过 0。以下给出相对人工参照的中位数区间，以及不依赖层组中心定义的两项补充指标。</p>
+$extra
+<p class="fine">AC–PC 偏离是两个人工点到预测基准平面的绝对距离均值。32 点平均误差为图谱标志映射后到相应个体标志的三维平均距离。均先在个体内汇总再取中位数。区间采用受试者为单位的 10,000 次百分位自助重采样，种子 1332。配对改善分析属探索性分析，样本量有限。</p>
+</section>
+<section>
+<h2>两种失败情形</h2>
+<h3>三片配准偏离全脑规划</h3>
+<p>$maxCase 是直接配准相对人工参照夹角最大的一例。A 的夹角为 $exampleA°，法向偏移为 $exampleO mm。C 的夹角降至 $exampleC°，但法向偏移仍为 $exampleCO mm，略超 3 mm。</p>
+<figure><img src="results/figures/sub-C018.png" alt="直接配准误差最大的一例，不同规划造成明显不同的切片"><figcaption>图 3　选取偏差最大的一例以展示风险。图中青色和橙色交线之间的差异可在同层复扫上直接辨认。</figcaption></figure>
+<h3>两个模型相互一致，却同时偏离人工参照</h3>
+<p>C032 的 C 和 B 只差 $ab°，相对人工参照却分别偏了 $cm° 和 $bm°。仅以全脑模型为准，会漏掉这类情况。</p>
+<div class="callout">用低相似度、多起点分歧和优化器停止状态作为复核信号时，A 对未达标个体的检出比例为 $qcA，C 为 $qcC。<b>当前质量检查不能用于自动放行。</b> 需另用独立数据开发并检验复核规则。</div>
+</section>
+<section>
+<h2>小位移与重复摆位</h2>
+<h3>只平移，不施加额外旋转</h3>
+<p>这组补充实验在完成主分析后运行。使用同一批人、相同平移向量和噪声种子，取消额外旋转。直接配准与全脑对照在 $pt/20 人上符合两项阈值。两组数字不可合并为 40 名受试者。</p>
+$tr
+<h3>是否能稳定跟随摆位变化？</h3>
+<p>每个方法先在原位估计一次。对原位估计应用已知运动，再与该方法对新摆位的独立估计比较。对每人两次扰动的误差取均值，再报告 20 人中位数。</p>
+$stability
+<p>由于额外运动很小，完全不跟随头位也可能通过宽松的二元阈值。此处更应关注连续误差。重复摆位的误差小也不保证初始定位准确，原位的系统性偏差可能在相减时抵消。</p>
+<h3>改变图谱基线后的 A 与 B</h3>
+$alternatives
+<p class="fine">这些附加计算使用同一批主分析变换与相同的图谱规则。其他基线的数字只衡量模型间一致性，未针对每一方向取得独立技师处方。</p>
+</section>
+<section>
+<h2>数据与验证边界</h2>
+<p>数据来自 <a href="https://doi.org/10.18112/openneuro.ds004470.v1.0.1">OpenNeuro SNSX v1.0.1</a> 的 32 名健康受试者。选择这一数据集是因为它同时提供亚毫米个体 T1w 与人工解剖标志。12 人用于开发，20 人用于留出测试，按人互斥。与早期课程计划中的 ds004471 和 20/20 划分有差异。<a href="protocol.json">查看本次固定的实验设置</a>。</p>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7555067/">Lau 等的采集论文</a>给出的 7 T MP2RAGE 标称分辨率为 0.7 mm 各向同性。实测文件的体素约 0.700 × 0.702 × 0.702 mm，sform 为扫描空间编码。实验使用个体 T1w，未将测试图像预先配准至 MNI。原研究有几何畸变校正等处理，因此不能据此声称数据从未经历任何处理。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10338502/">Taha 等的数据论文</a>记录了各受试者的标志重复标注。</p>
+<p>本实验从单一 T1w 图像抽取厚层，使用 7 个层内采样点、轻度模糊、灰度变化与幅度噪声模拟定位像。没有测得真实 GRE 序列信号。NIfTI (0,0,0) 是虚拟等中心，不能反推出真机床位。这一受试者群、扫描场强和序列都有限，尚未检验其他中心或真实定位像上的表现。</p>
+<p>本阶段的图谱框通过刚体变换保持宽高，尚未按个体外缘重新估算。人工内部标志也无法替代专家脑外缘和四边留量。当前结果不足以判定 FOV 覆盖、脑区命中率、自动选面、人工放行或课程完整终点。</p>
+<p class="fine">数值核验覆盖全部 $count 张主实验及仅平移复扫切片。NIfTI 仿射回算层中心的最大偏差为 $mm mm。页面重采样与 Python 的最大像素强度差为 $px。该检查只验证实现的一致性。</p>
+</section>
+<footer>
+<a href="index.html">交互页</a>　<a href="results/held_out/evaluation/paired.csv">逐人配对数据</a>　<a href="results/held_out/evaluation/dataset.csv">数据清单</a>　<a href="results/held_out/evaluation/verification.json">数值核验</a>　<a href="results/translation_only/evaluation/paired.csv">仅平移结果</a>　<a href="README.md">复现说明与引用</a>
+<p>仅用于 BME1332 课程研究和模拟。所有输出均在虚拟坐标系中生成，未连接扫描设备。</p>
+</footer>
+</main></body></html>

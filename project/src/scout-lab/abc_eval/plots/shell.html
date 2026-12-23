@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>脑 MRI 定位与切片规划 · A/B/C 对照</title>
+<style>
+:root {
+  --background:#fff; --foreground:#162f42; --muted-foreground:#506477; --border:#dbe4eb; --page:#eef3f6;
+  --head:#00645f; --soft:#edf5f5; --font-size-base:15px; --viz-series-2:#ce6d24; --viz-series-6:#008e85; --viz-series-5:#5e70ce;
+}
+@media(prefers-color-scheme: dark){
+  :root { --background:#182535;--foreground:#edf4f8;--muted-foreground:#b1c4d3;--page:#101c27;--head:#6fdbcc;--border:#364958;--soft:#223949;
+    --viz-series-2:#e3914b;--viz-series-6:#40bcb0;--viz-series-5:#91a0ee }
+}
+* {box-sizing:border-box}
+body {background:var(--page); color:var(--foreground);font:15px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;margin:0;padding:20px}
+main {max-width:1000px;margin:auto;background:var(--background);padding:25px 32px 20px;border-radius:15px}
+header,footer {display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+header {margin-bottom:18px}
+h1 {margin:0;font-size:clamp(21px,3.2vw,27px);letter-spacing:.01em}
+h3 {font-size:20px}
+header small {color:var(--head);font-weight:650;letter-spacing:.15em}
+footer {margin-top:17px;padding-top:12px;border-top:1px solid var(--border);font-size:13px;color:var(--muted-foreground)}
+button,select {font:inherit;color:inherit;background:var(--background);border:1px solid var(--border);border-radius:8px;cursor:pointer;padding:8px 13px;min-height:39px}
+button:hover {background:var(--soft)}
+button[aria-pressed=true] {background:var(--head);color:var(--background);border-color:var(--head);font-weight:600}
+:focus-visible {outline:2px solid var(--head);outline-offset:2px}
+.viz-row {display:flex;gap:8px;flex-wrap:wrap}
+.viz-controls {display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,248px),1fr));padding-bottom:15px;border-bottom:1px solid var(--border)}
+.form-label {min-width:0;font-size:13px;color:var(--muted-foreground)}
+.form-select {display:block;width:100%;margin-top:5px;font-size:15px;color:var(--foreground)}
+select:disabled {cursor:default;background:var(--soft)}
+.text-small {font-size:13px}
+.text-muted {color:var(--muted-foreground)}
+.tabular-nums {font-variant-numeric:tabular-nums}
+.abc-graphs>div {padding-top:7px}
+.abc-delta strong {font-size:16px}
+.cursor-interaction {cursor:crosshair}
+#notice {color:var(--head)}
+#hint {pointer-events:none;position:fixed;z-index:4;border-radius:7px;background:var(--foreground);color:var(--background);font-size:13px;padding:7px 10px;max-width:min(450px,90vw);font-variant-numeric:tabular-nums}
+@media(max-width:600px){
+  body {padding:0}
+  main {padding:18px 14px;border-radius:0}
+  button {font-size:14px;min-height:42px;padding:8px 9px}
+  .viz-row {gap:6px}
+  .form-select {font-size:16px}
+  .viz-controls {gap:9px}
+}
+@media print {
+  :root {color-scheme:light}
+  body,main {padding:0}
+  header .viz-row, #notice,#hint {display:none}
+  button:not([aria-pressed=true]) {display:none}
+  svg,.abc-graphs {break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div><small>MRI SCOUT LAB</small><h1>脑 MRI 定位与切片规划</h1></div>
+  <div class="viz-row">
+    <button id="vector" type="button">导出图表 SVG</button>
+    <button id="values" type="button">导出数据 CSV</button>
+  </div>
+</header>
+<!--INTERACTIVE-->
+<footer>
+  <span id="explanation"></span>
+  <span id="notice" role="status"></span>
+</footer>
+</main>
+<div id="hint" hidden></div>
+<script>
+(()=>{
+"use strict"
+const $=id=>document.getElementById(id)
+const db=JSON.parse($("abc-observations").textContent)
+const root=$("abc-scout-comparison")
+const hint=$("hint")
+const current=()=>db[root.dataset.selection]
+function save(body,ext,mime){
+  const file=new Blob([body],{type:mime+";charset=utf-8"})
+  const url=URL.createObjectURL(file)
+  const a=document.createElement("a")
+  a.href=url
+  a.download="MRI_"+root.dataset.selection.split("/").join("_")+"."+ext
+  document.body.append(a)
+  a.click()
+  a.remove()
+  setTimeout(()=>URL.revokeObjectURL(url),5000)
+  $("notice").textContent="已准备 "+ext.toUpperCase()+" 文件"
+}
+function csv(){
+  const g=current()
+  const rows=[["series","unit","sample_number","method","value","sample_type"]]
+  for(let i=0;i<g.count;i++)for(const [m,v] of Object.entries(g.methods)){
+    rows.push([root.dataset.selection,g.unit,i+1,m,v.v[i],g.kind==="session"?"session":"person"])
+  }
+  return "\uFEFF"+rows.map(r=>r.join(",")).join("\r\n")+"\r\n"
+}
+function vector(){
+  const ns="http://www.w3.org/2000/svg"
+  const svg=document.createElementNS(ns,"svg")
+  const w=1024,h=626
+  svg.setAttribute("width",w)
+  svg.setAttribute("height",h)
+  svg.setAttribute("viewBox","0 0 "+w+" "+h)
+  svg.setAttribute("font-family","Arial,Microsoft YaHei,Noto Sans CJK SC,sans-serif")
+  const add=(tag,at,content)=>{
+    let el=document.createElementNS(ns,tag)
+    for(const [k,v] of Object.entries(at))el.setAttribute(k,v)
+    if(content!==undefined)el.textContent=content
+    svg.appendChild(el)
+    return el
+  }
+  const label=(x,y,text,size=16,bold=false,fill="#162f42")=>add("text",{x,y,fill,"font-size":size,"font-weight":bold?700:400},text)
+  add("rect",{width:w,height:h,fill:"#ffffff"})
+  const g=current()
+  const c={"--viz-series-2":"#b85d20","--viz-series-6":"#007f79","--viz-series-5":"#5364bb"}
+  const palette=Object.values(c)
+  const step=$("abc-sample").selectedOptions[0].text
+  const experiment=root.querySelector("[aria-pressed=true]").textContent
+  label(32,35,"MRI   /   "+experiment+"     ·     "+step,16,true,"#006d68")
+  label(32,76,$("abc-title").textContent,27,true)
+  label(32,109,$("abc-size").textContent+"     "+$("abc-ref").textContent,15,false,"#445970")
+  ;[...$("abc-legend").children].forEach((item,i)=>label(32+i*236,144,item.textContent,17,true,palette[i]))
+  for(let i=0;i<2;i++){
+    const x=32+494*i
+    label(x,190,$(i?"abc-box-title":"abc-mean-title").textContent,18,true)
+    const source=$(i?"abc-boxes":"abc-means").querySelector("svg")
+    const plot=source.cloneNode(true)
+    plot.setAttribute("x",x)
+    plot.setAttribute("y",204)
+    plot.setAttribute("width",466)
+    plot.setAttribute("height",294)
+    plot.setAttribute("preserveAspectRatio","xMidYMid meet")
+    for(const el of plot.querySelectorAll("*")){
+      for(const attr of ["fill","stroke"]){
+        const v=el.getAttribute(attr)
+        if(!v)continue
+        let col=v
+        if(v==="var(--foreground)")col="#162f42"
+        if(v==="var(--border)")col="#dbe4eb"
+        if(v==="var(--muted-foreground)")col="#506477"
+        for(const [name,val] of Object.entries(c)){
+          if(v.includes(name)){
+            col=val
+            if(v.includes("36%"))el.setAttribute("fill-opacity",".3")
+          }
+        }
+        el.setAttribute(attr,col)
+      }
+      el.removeAttribute("style")
+      el.removeAttribute("data-tooltip")
+      el.removeAttribute("class")
+    }
+    svg.appendChild(plot)
+  }
+  add("line",{x1:32,y1:520,x2:992,y2:520,stroke:"#dbe4eb"})
+  label(32,554,$("abc-change-label").textContent,15,false,"#506477")
+  ;[...$("abc-changes").children].forEach((item,i)=>label(32+445*i,591,item.textContent,18,true))
+  return new XMLSerializer().serializeToString(svg)
+}
+$("values").addEventListener("click",()=>save(csv(),"csv","text/csv"))
+$("vector").addEventListener("click",()=>save(vector(),"svg","image/svg+xml"))
+function explain(){
+  const g=current()
+  $("explanation").textContent=g.count<5?"各条线连接同一人在不同策略下的结果。下方数字是各策略的中位数。":
+   (g.kind==="session"?"每个点表示同一人的一次实扫。":"每个点表示一位受试者的均值。")+"箱体显示中间 50% 的观测，横线为中位数，须按 1.5 倍四分位距计算。"
+}
+explain()
+root.addEventListener("abc-view",()=>{$("notice").textContent="";hint.hidden=true;explain()})
+root.addEventListener("pointermove",e=>{
+  const el=e.target.closest("[data-tooltip]")
+  hint.hidden=!el
+  if(!el)return
+  hint.textContent=el.getAttribute("data-tooltip")
+  hint.style.left=Math.max(6,Math.min(e.clientX+14,window.innerWidth-hint.offsetWidth-9))+"px"
+  hint.style.top=(e.clientY+hint.offsetHeight+20<window.innerHeight?e.clientY+12:e.clientY-hint.offsetHeight-10)+"px"
+})
+root.addEventListener("pointerleave",()=>hint.hidden=true)
+window.addEventListener("scroll",()=>hint.hidden=true,{passive:true})
+document.addEventListener("keydown",e=>{if(e.key==="Escape")hint.hidden=true})
+})()
+</script>
+</body>
+</html>

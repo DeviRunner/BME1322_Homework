@@ -1,0 +1,15 @@
+{
+  "protocol": "06c1a8d1a3842430d95c5a77e2a438566d8ce003e4845d1e9fb055e01e8b2610",
+  "guard": "2b7bd687950d5fbdcd983833e50a21ec7264c82c83d90d11b8a8f20782408db9",
+  "files": {
+    "abc_eval/results/crossfield/summary.json": "f2819cf0b382b3fba75e53bd8a25c7278db80aaa1ab38574306c9570b5c34466",
+    "abc_eval/results/crossfield/paired.json": "36f2ebd3be73fdb261182590861e7a97cde9ac61b1c50596db943f4294622bd8",
+    "abc_eval/results/crossfield/motion.json": "02488ee38c746d5efad9965b0e05fdb176d2afb47a55b2f05cbfa2a10b3eec02",
+    "abc_eval/results/crossfield/trials.csv": "ffb685a688031e105c15eed49b17a67ad1a2b5e58e229d7584a3f051898305b1",
+    "abc_eval/results/crossfield/packets.csv": "2ecd72186c91fbd0603314021bb891196e1c6d0fefc14a5a932bc8d705d53f28",
+    "abc_eval/results/crossfield/metrics.csv": "a597e80a28d9417c9b57a11ff9ed3b77e8c8962f5e63ff463c6848f6d2a12608",
+    "abc_eval/results/crossfield/paired.csv": "0d75963182e54c993f34ac26b1d26e2ea2b82e742b013f39341f187f26c6f602",
+    "abc_eval/results/crossfield/estimates.csv": "248c23addbefb0d4321366e7735883f9dc456ca695554d4a5c8393b49fc701e4",
+    "abc_eval/results/crossfield/C.csv": "955a5641154b7b915183988d6587b51602bdf32fe4a4426de06cdef7c44ea0af"
+  }
+}

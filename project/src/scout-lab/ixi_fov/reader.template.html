@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>人工视野定位 · 三片盲评</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--page:#0c151c;--paper:#15242f;--soft:#1c303e;--line:#344956;--title:#f3f8fb;--muted:#b3c6d3;--mint:#79e0ce;--gold:#ffc565}
+body{margin:0;background:var(--page);color:var(--title);font:14px/1.55 "Microsoft YaHei",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1480px;margin:auto;padding:15px clamp(14px,2.5vw,42px)}
+h1,h2,p{margin:0}h1{font-size:22px;letter-spacing:.01em}h2{font-size:15px;font-weight:600}
+.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.spread{justify-content:space-between}
+.sub{color:var(--muted);font-size:13px}.tag{font-size:12px;padding:3px 8px;border:1px solid var(--line);border-radius:6px;color:var(--mint)}
+button,select,input{font:inherit;color:inherit;background:var(--soft);border:1px solid #496070;border-radius:6px;padding:7px 11px}
+button,select{cursor:pointer}button:not(:disabled):hover{border-color:var(--mint)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}button:disabled{cursor:default;opacity:.4}
+.main{background:var(--mint);border-color:var(--mint);color:#042f2d;font-weight:700}
+label{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted)}
+input,select{color:var(--title)}input[type=number]{padding:4px 5px;width:75px;text-align:right}
+#reader{max-width:108px}#case{max-width:160px}
+.session{padding:12px 0;margin:12px 0;border-block:1px solid var(--line)}
+.task{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 12px}
+.task b{font-size:16px;color:var(--mint)}
+progress{height:6px;width:102px;accent-color:var(--mint)}
+.panes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:10px 0}
+.pane{position:relative;background:#070d12;overflow:hidden;border:1px solid #2c4352;border-radius:8px;aspect-ratio:1}
+.pane span{position:absolute;top:8px;left:10px;font-weight:600;pointer-events:none}
+.pane svg{display:block;width:100%;height:100%;cursor:crosshair;touch-action:none;user-select:none}
+svg text{font-family:Arial,sans-serif;fill:#cadddf;font-size:9px;paint-order:stroke;stroke:#091922;stroke-width:2px;pointer-events:none}
+svg image{pointer-events:none}
+.key{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:7px 20px;font-size:12px;color:var(--muted)}
+.key b{font-weight:600}.mint{color:var(--mint)}.gold{color:var(--gold)}
+.controls{padding:13px 20px;background:var(--paper);border-radius:9px;margin:12px 0;display:grid;grid-template-columns:1fr 1fr;gap:14px 38px}
+.slider{display:grid;grid-template-columns:minmax(82px,100px) minmax(75px,1fr) 75px;gap:12px;align-items:center;margin:9px 0 0}
+.slider label{color:var(--title)}input[type=range]{padding:0;width:100%;margin:0;min-width:0;accent-color:var(--mint)}
+.actions{margin:12px 0}.actions button{padding:9px 18px}.warn{color:var(--gold)}.saved{color:var(--mint)}
+details{border-top:1px solid var(--line);padding:11px 0;font-size:13px;color:var(--muted)}
+summary{cursor:pointer}details p{margin:7px 0}
+dialog{border:1px solid var(--line);border-radius:12px;max-width:min(460px,92vw);background:var(--paper);padding:22px;color:var(--title)}dialog::backdrop{background:#0009}
+dialog .row{margin-top:15px}dialog select{width:100%;margin-top:10px}
+@media(min-width:1200px) and (max-height:900px){main{max-width:clamp(1070px,calc(300vh - 1275px),1400px)}.session{margin:9px 0;padding:8px 0}.slider{margin-top:6px}.controls{padding-block:9px}.actions{margin:8px 0}}
+@media(max-width:990px){.panes{gap:6px}.controls{padding-inline:12px;gap:13px}.slider{grid-template-columns:80px 1fr 65px;gap:6px}input[type=number]{width:65px}.row{gap:8px}}
+@media(max-width:660px){.panes,.controls{grid-template-columns:1fr}.pane{max-width:440px;width:100%;margin:auto}.key{justify-content:flex-start}main{padding:10px}input[type=number]{font-size:16px}.actions button{padding:9px 10px}}
+</style>
+</head>
+<body>
+<main>
+ <header class="row spread">
+  <div class="row"><h1>人工视野定位</h1><span class="tag">三片盲评</span><span class="sub">课程模拟研究，仅供离线标注</span></div>
+  <div class="row"><label>读者代号 <input id="reader" type="text" maxlength="16" value="R01" autocomplete="off" spellcheck="false"></label>
+    <button id="resume">导入进度</button><input id="file" type="file" accept=".json,application/json" hidden><button id="export">导出记录</button></div>
+ </header>
+ <section class="row spread session">
+   <div class="row"><label>任务组 <select id="group"><option value="N">主组 · 全脑矢状位 · 125 人</option><option value="I">补充组 · 全脑矢状位 · 40 人</option><option value="S">补充组 · 全脑矢状位 · 20 人</option></select></label>
+    <label>病例 <select id="case"></select></label>
+   </div>
+   <div class="row"><span id="status" aria-live="polite"></span><progress id="progress" aria-label="组内进度"></progress><span class="sub" id="count"></span></div>
+ </section>
+ <div class="task"><p><b id="goal"></b>　<span id="detail" class="sub"></span></p><p id="dimensions" class="sub"></p></div>
+ <section class="panes" id="views"></section>
+ <div class="key">
+  <b class="mint">青色实线　层组与定位片的交界</b><b class="gold">橙色实线　中央层交线</b>
+  <span>白色十字　中心投影</span><span>在任一定位片上拖动可移动中心</span>
+ </div>
+ <div class="controls">
+  <section><h2>扫描中心 <span class="sub">（mm）</span></h2><div id="translation"></div></section>
+  <section><h2>调整切面 <span class="sub">（°）</span></h2><div id="rotation"></div></section>
+ </div>
+ <section class="actions row spread">
+   <div class="row"><button id="prev">上一例</button><button id="next">下一例</button><button id="reset">当前例归零</button></div>
+   <p id="note" class="sub" role="status"></p>
+   <div class="row"><button id="skip">无法判读</button><button id="save" class="main">确认并继续</button></div>
+ </section>
+ <details><summary>操作说明与结果保存</summary>
+   <p>每名读者使用独立代号。只根据这里的三张定位像完成规划，不要参考其他读者、原始全脑影像、分割或模型的结果。可先做主组，另两组需单独统计。</p>
+   <p>三张图都是过扫描原点的模拟定位片。全脑任务尽量完整覆盖大脑、小脑及脑干，并保持要求的方向。扫描框宽高、层厚和层数已固定。中心和角度均可调。扫描框与定位面平行且不相交时，交线不显示。</p>
+   <p>坐标遵循 RAS+。X、Y、Z 分别朝右、前、上为正，角度依次绕固定的 X、Y、Z 轴旋转。十字是共同中心在各定位面上的投影。单击或拖动改变该视图内的两个坐标，第三个坐标保留。</p>
+   <p>每个病例都从零开始。仅“确认并继续”或“无法判读”会形成有效记录。修改已确认的参数后要重新确认。请定期导出 JSON 作为备份，导入时使用相同代号。页面仅在本机保存，无网络通信。建议在桌面浏览器使用。</p>
+ </details>
+ <dialog id="abstain"><h2>这例无法判读的原因</h2>
+   <select id="reason" aria-label="原因"><option value="insufficient">定位片未覆盖必要结构</option><option value="unreliable">图像质量不足</option><option value="uncertain">无法可靠确定切面或中心</option><option value="other">其他原因</option></select>
+   <div class="row spread"><button id="cancel">返回</button><button id="confirmSkip" class="main">记录并继续</button></div>
+ </dialog>
+</main>
+<script id="payload" type="application/json">__CASES__</script>
+<script>
+'use strict';
+const BUILD='__PROTOCOL__', FORMAT='brain-fov-reader-1', q=id=>document.getElementById(id);
+const DATA=JSON.parse(q('payload').textContent);
+const FRAMES=[[[1,0,0],[0,-1,0]],[[1,0,0],[0,0,-1]],[[0,-1,0],[0,0,-1]]];
+const NAMES=['轴位定位像','冠状位定位像','矢状位定位像'];
+const sides=[['L','R','A','P'],['L','R','S','I'],['A','P','S','I']];
+const validName=s=>/^[a-zA-Z0-9_-]{1,16}$/.test(s);
+const blank=()=>[0,0,0,0,0,0],dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);
+let reader='R01',group='N',items=[],idx=0,params=blank(),answers={},changing=false,drag=null;
+const cur=()=>items[idx],key=()=>FORMAT+'/'+BUILD+'/'+reader;
+const record=()=>answers[cur().key],target=()=>'sagittal';
+const bounds=j=>j<3?150:45;
+const clamp=(x,j)=>Math.round(2*Math.min(bounds(j),Math.max(-bounds(j),x)))/2;
+const say=(msg,warn=false)=>{q('note').textContent=msg;q('note').className=warn?'warn':'sub'};
+function saveLocal(){
+  try{localStorage.setItem(key(),JSON.stringify(answers));say('已保存在本机')}
+  catch(e){say('本地存储不可用，请及时导出',true)}
+}
+function loadLocal(){
+  try{answers=JSON.parse(localStorage.getItem(key())||'{}')}catch(e){answers={}}
+}
+function basis(p,view){
+  const [a,b,c]=p.slice(3).map(d=>d*Math.PI/180),[u,v,w]=[a,b,c].map(Math.cos),[l,m,n]=[a,b,c].map(Math.sin);
+  const x=[w*v,n*v,-m],y=[w*m*l-n*u,n*m*l+w*u,v*l],z=[w*m*u+n*l,n*m*u-w*l,v*u];
+  return view==='axial'?[x,y,z]:[y.map(t=>-t),z,x];
+}
+function clip(poly,a,b,d){
+  const res=[];if(!poly.length)return res;
+  for(let i=0;i<poly.length;i++){
+    const p=poly[i],r=poly[(i+1)%poly.length],f=a*p[0]+b*p[1]-d,g=a*r[0]+b*r[1]-d;
+    if(f<=1e-8)res.push(p);
+    if((f<=1e-8)!==(g<=1e-8)){
+      const t=f/(f-g);res.push([p[0]+t*(r[0]-p[0]),p[1]+t*(r[1]-p[1])]);
+    }
+  }
+  return res;
+}
+function segment(poly,a,b,d){
+  if(a*a+b*b<1e-10)return [];
+  const p=[];
+  for(let i=0;i<poly.length;i++){
+    const x=poly[i],y=poly[(i+1)%poly.length],u=a*x[0]+b*x[1]-d,v=a*y[0]+b*y[1]-d;
+    if(Math.abs(u)<1e-7)p.push(x);
+    if(u*v<0){const t=u/(u-v);p.push([x[0]+t*(y[0]-x[0]),x[1]+t*(y[1]-x[1])])}
+  }
+  if(p.length<2)return [];
+  p.sort((x,y)=>b*(x[0]-y[0])-a*(x[1]-y[1]));return [p[0],p[p.length-1]];
+}
+function draw(){
+  const R=basis(params,target()),C=params.slice(0,3),size=[110,110,76.5];
+  FRAMES.forEach(([X,Y],i)=>{
+    const cx=dot(C,X),cy=dot(C,Y);
+    let poly=[[-700,-700],[700,-700],[700,700],[-700,700]];
+    R.forEach((a,j)=>{
+      const u=dot(X,a),v=dot(Y,a),d=dot(C,a);
+      poly=clip(poly,u,v,d+size[j]);poly=clip(poly,-u,-v,size[j]-d);
+    });
+    const ls=segment(poly,dot(X,R[2]),dot(Y,R[2]),dot(C,R[2]));
+    const pts=ps=>ps.map(p=>p.map(v=>v.toFixed(4)).join(',')).join(' ');
+    q('overlay'+i).innerHTML=(poly.length?'<polygon fill="#6ee2cc" fill-opacity=".032" stroke="#6ee2cc" stroke-width="1.24" points="'+pts(poly)+'"/>':'')
+      +(ls.length?'<polyline fill="none" stroke="#ffc565" stroke-width="1.35" points="'+pts(ls)+'"/>':'')
+      +'<g transform="translate('+cx+' '+cy+')"><path d="M-6 0H6 M0 -6V6" stroke="#0a1720" stroke-width="2.4"/><path d="M-6 0H6 M0 -6V6" stroke="white" stroke-width="1"/></g>';
+  });
+  params.forEach((v,j)=>{q('slide'+j).value=v;if(document.activeElement!==q('num'+j))q('num'+j).value=v});
+}
+function status(){
+  const n=items.filter(r=>answers[r.key]).length;
+  const ok=items.filter(r=>answers[r.key]?.state==='confirmed').length;
+  q('progress').max=items.length;q('progress').value=n;
+  q('count').textContent=n+' / '+items.length+' 已处理，'+ok+' 例已确认';
+  q('status').textContent=changing?'当前例待确认':record()?.state==='confirmed'?'已确认':record()?.state==='skip'?'无法判读':'未处理';
+  q('status').className=changing?'warn':record()?'saved':'sub';
+}
+function dirty(){
+  changing=true;status();draw();say('当前修改尚未确认',true);
+}
+function install(){
+  NAMES.forEach((name,i)=>{
+    const d=document.createElement('div');d.className='pane';
+    const [left,right,top,bottom]=sides[i];
+    d.innerHTML='<svg id="scout'+i+'" aria-label="'+name+'" role="img" viewBox="-150 -150 300 300"><image id="plane'+i+'" x="-120.75" y="-120.75" width="241.5" height="241.5"/><g id="overlay'+i+'"></g><g text-anchor="middle"><text x="-136" y="3">'+left+'</text><text x="136" y="3">'+right+'</text><text y="-131">'+top+'</text><text y="138">'+bottom+'</text></g></svg><span>'+name+'</span>';
+    q('views').appendChild(d);
+    const svg=q('scout'+i);
+    function update(e){
+      const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse()),[x,y]=FRAMES[i];
+      params=params.map((v,j)=>j<3&&(x[j]||y[j])?clamp(p.x*x[j]+p.y*y[j],j):v);
+      dirty();
+    }
+    svg.addEventListener('pointerdown',e=>{if(e.button!==0)return;svg.setPointerCapture(e.pointerId);drag=i;update(e)});
+    svg.addEventListener('pointermove',e=>{if(drag===i)update(e)});
+    svg.addEventListener('lostpointercapture',()=>drag=null);
+  });
+  ['X　左 → 右','Y　后 → 前','Z　下 → 上','绕左右轴','绕前后轴','绕上下轴'].forEach((name,j)=>{
+    const d=document.createElement('div');d.className='slider';
+    const props=' min="-'+bounds(j)+'" max="'+bounds(j)+'" step=".5" value="0"';
+    d.innerHTML='<label for="slide'+j+'">'+name+'</label><input type="range" id="slide'+j+'"'+props+'><input type="number" aria-label="'+name+'数值" id="num'+j+'"'+props+'>';
+    q(j<3?'translation':'rotation').appendChild(d);
+    q('slide'+j).oninput=e=>{params[j]=Number(e.target.value);dirty()};
+    q('num'+j).oninput=e=>{if(e.target.value!==''){params[j]=clamp(Number(e.target.value),j);dirty()}};
+    q('num'+j).onchange=e=>{e.target.value=params[j]};
+  });
+}
+function display(){
+  q('case').replaceChildren(...items.map((z,j)=>new Option(String(j+1).padStart(3,'0')+'　'+(answers[z.key]?.state==='confirmed'?'已确认':answers[z.key]?'无法判读':'未处理'),j)));
+  q('case').value=idx;
+  q('prev').disabled=idx===0;q('next').disabled=idx===items.length-1;
+  params=record()?.state==='confirmed'?record().pose.slice():blank();changing=false;
+  cur().ims.forEach((s,j)=>q('plane'+j).setAttribute('href',s));
+  q('goal').textContent='全脑正中矢状位';
+  q('detail').textContent='参考大脑纵裂和中线，尽量完整覆盖全脑。';
+  q('dimensions').textContent='220 × 220 mm　/　'+51+' 层　/　层厚 3 mm，无间隔';
+  status();draw();
+}
+function fresh(){
+  items=DATA.filter(z=>z.group===group);
+  idx=Math.max(0,items.findIndex(z=>!answers[z.key]));
+  display();say('建议定期导出记录');
+}
+function discard(){return !changing||confirm('尚未确认当前修改。要放弃本次修改吗？')}
+function commit(skip){
+  answers[cur().key]=skip?{state:'skip',reason:q('reason').value}:{state:'confirmed',pose:params.slice()};
+  saveLocal();
+  const j=items.findIndex((z,k)=>k>idx&&!answers[z.key]),k=items.findIndex(z=>!answers[z.key]);
+  idx=j>=0?j:k>=0?k:idx;
+  display();if(k<0)say('本组已完成，请导出记录');
+}
+q('case').onchange=e=>{if(!discard()){e.target.value=idx;return}idx=Number(e.target.value);display();say('')};
+q('group').onchange=e=>{if(!discard()){e.target.value=group;return}group=e.target.value;fresh()};
+q('reader').onchange=e=>{
+  const name=e.target.value.trim();
+  if(!validName(name)){say('代号只能包含字母、数字、下划线或短横线',true);e.target.value=reader;return}
+  if(!discard()){e.target.value=reader;return}reader=name;loadLocal();fresh()
+};
+q('prev').onclick=()=>{if(idx>0&&discard()){idx--;display();say('')}};
+q('next').onclick=()=>{if(idx<items.length-1&&discard()){idx++;display();say('')}};
+q('reset').onclick=()=>{params=blank();dirty()};
+q('save').onclick=()=>commit(false);
+q('skip').onclick=()=>q('abstain').showModal();
+q('cancel').onclick=()=>q('abstain').close();
+q('confirmSkip').onclick=()=>{q('abstain').close();commit(true)};
+q('export').onclick=()=>{
+  if(!Object.keys(answers).length){say('尚无已确认或无法判读的记录',true);return}
+  if(changing&&!confirm('当前修改不会导出。仅导出已保存的记录吗？'))return;
+  const out={schema:FORMAT,version:BUILD,reader,answers};
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(out,null,1)],{type:'application/json'}));
+  a.download='FOV-'+reader+'-'+Object.keys(answers).length+'.json';a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),3000);
+};
+q('resume').onclick=()=>q('file').click();
+q('file').onchange=async e=>{
+  const file=e.target.files[0];if(!file)return;
+  try{
+    if(file.size>512000)throw Error();
+    const out=JSON.parse(await file.text());
+    if(out.schema!==FORMAT||out.version!==BUILD||!validName(out.reader)||!out.answers||typeof out.answers!=='object'||Array.isArray(out.answers))throw Error();
+    if(out.reader!==reader){say('请先切换到相同的读者代号',true);return}
+    for(const [k,v] of Object.entries(out.answers)){
+      if(!DATA.some(r=>r.key===k))throw Error();
+      if(v.state==='skip'&&['insufficient','unreliable','uncertain','other'].includes(v.reason))continue;
+      if(v.state!=='confirmed'||!Array.isArray(v.pose)||v.pose.length!==6||v.pose.some((x,j)=>!Number.isFinite(x)||Math.abs(x)>bounds(j)))throw Error();
+    }
+    if(!discard()||!confirm('导入的记录将替换当前读者代号下的相同病例。继续吗？'))return;
+    Object.assign(answers,out.answers);saveLocal();fresh()
+  }catch{say('文件格式有误或版本不一致',true)}finally{e.target.value=''}
+};
+window.addEventListener('beforeunload',e=>{if(changing){e.preventDefault();e.returnValue=''}});
+install();loadLocal();fresh();
+</script>
+</body>
+</html>

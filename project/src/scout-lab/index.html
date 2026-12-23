@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#10151d">
+  <title>Atlas MRI · 三片定位与虚拟复扫</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="ui/style.css">
+  <script defer src="../atlas-agent/icons.js"></script>
+  <script defer src="../atlas-agent/anatomy.js"></script>
+  <script defer src="../atlas-agent/intent.js"></script>
+  <script defer src="../atlas-agent/agent.js"></script>
+  <script defer src="../atlas-agent/volume.js"></script>
+  <script defer src="../atlas-agent/brain-envelope.js"></script>
+  <script defer src="../atlas-agent/planner.js"></script>
+  <script defer src="../atlas-agent/planning-intent.js"></script>
+  <script defer src="../atlas-agent/atlas-data.js"></script>
+  <script defer src="ui/scan.js"></script>
+  <script defer src="ui/display.js"></script>
+  <script defer src="ui/details.js"></script>
+  <script defer src="ui/live.js"></script>
+  <script defer src="assets/index.js"></script>
+  <script defer src="ui/lab.js"></script>
+</head>
+<body>
+  <header>
+    <h1><svg class="symbol" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+      <path d="m4 25.3 13.5 7.8a5 5 0 0 0 5 0L36 25.3" stroke="#398e94" stroke-width="3" stroke-linecap="round"/>
+      <path d="m4 19 13.5 7.8a5 5 0 0 0 5 0L36 19" stroke="#4dc7ba" stroke-width="3" stroke-linecap="round"/>
+      <path d="M17.8 4.9a4.4 4.4 0 0 1 4.4 0L35 12.2a1.6 1.6 0 0 1 0 2.8l-12.8 7.3a4.4 4.4 0 0 1-4.4 0L5 15a1.6 1.6 0 0 1 0-2.8z" fill="#78eed5"/>
+      <ellipse cx="20" cy="13.6" rx="5.8" ry="3.2" fill="#13282b"/>
+    </svg>Atlas <em>MRI</em><span>三片定位实验</span></h1>
+    <nav>
+      <a class="plain" href="../atlas-agent/index.html" title="返回图谱与语音规划"><i data-icon="layers"></i>图谱规划</a>
+      <button id="cohort"><i data-icon="messages-square"></i><span>配对统计</span></button>
+      <button id="how" class="square" title="查看实验方法与限制" aria-label="实验说明"><i data-icon="circle-help"></i></button>
+      <button id="export" class="main"><i data-icon="download"></i>导出复扫</button>
+    </nav>
+  </header>
+  <main>
+    <aside>
+      <section>
+        <div class="label"><h2>受试者</h2><span id="sample-origin" class="hint">SNSX · 7 T</span><button class="link" id="new-pose" hidden><i data-icon="refresh-cw"></i>生成新摆位</button></div>
+        <div class="subject-row">
+          <button id="prev-id" class="square" aria-label="上一人"><i data-icon="chevron-left"></i></button>
+          <select id="subject" aria-label="选择受试者"></select>
+          <button id="next-id" class="square" aria-label="下一人"><i data-icon="chevron-right"></i></button>
+        </div>
+        <div id="poses" class="tabs" role="group" aria-label="摆位">
+          <button data-pose="0">原位</button><button data-pose="1" aria-pressed="true">扰动 1</button><button data-pose="2">扰动 2</button>
+          <button data-pose="3" hidden title="与扰动 1 平移相同，取消额外旋转">仅平移</button>
+          <button data-pose="4" hidden title="本机现场拟合">新摆位</button>
+        </div>
+        <p id="motion" class="hint" title="显示模拟器已知的附加运动，仅用于评估"></p>
+      </section>
+      <section>
+        <div class="label">
+          <h2>图谱规划</h2>
+          <button id="import" class="link"><i data-icon="arrow-up-right"></i>导入 JSON</button>
+          <input hidden id="file" type="file" accept="application/json,.json">
+        </div>
+        <form id="request">
+          <label class="sr" for="command">输入目标与切面</label>
+          <input id="command" placeholder="如，双侧丘脑冠状位" maxlength="180" autocomplete="off">
+          <button class="square" title="规划切片" aria-label="规划切片"><i data-icon="arrow-up"></i></button>
+        </form>
+        <div id="reply" role="status" hidden></div>
+        <div id="presets" role="group" aria-label="全脑预设">
+          <button data-plan="acpc">横断 · AC–PC</button>
+          <button data-plan="callosal">横断 · 胼胝体</button>
+          <button data-plan="stem">冠状 · 脑干</button>
+          <button data-plan="midline">矢状 · 中线</button>
+        </div>
+        <div class="info">
+          <b id="target"></b>
+          <div id="params" class="hint"></div>
+        </div>
+      </section>
+      <section class="compare">
+        <div class="label"><h2>规划差异</h2><button class="link" id="matrix-btn">坐标详情<i data-icon="arrow-right"></i></button></div>
+        <select id="pair" aria-label="比较模型">
+          <option value="A,B">A 三片 MNI ↔ B 全脑 3D</option>
+          <option value="A,manual">A 三片 MNI ↔ 人工标志推导</option>
+          <option value="B,manual">B 全脑 3D ↔ 人工标志推导</option>
+          <option value="C,B">C 三片校准 ↔ B 全脑 3D</option>
+          <option value="C,manual">C 三片校准 ↔ 人工标志推导</option>
+          <option value="identity,manual">不配准 ↔ 人工标志推导</option>
+        </select>
+        <dl class="metrics">
+          <div><dt title="两法向量间的锐角或直角">法向夹角</dt><dd id="angle">—</dd></div>
+          <div><dt title="两套层组中心的差沿右侧方案法向的绝对投影">法向偏移</dt><dd id="offset">—</dd></div>
+          <div><dt title="层组中心三维欧氏距离">中心距离</dt><dd id="dist">—</dd></div>
+        </dl>
+        <p id="verdict" class="verdict"></p>
+        <p id="quality" class="hint"></p>
+      </section>
+      <footer><span id="method">配准已预计算 · 复扫按需重采样</span><br>仅供教学模拟，不连接扫描设备</footer>
+    </aside>
+    <article>
+      <div class="bar">
+        <h2><i data-icon="crosshair"></i>零点定位像<span class="meta">0, 0, 0 mm · 模拟 GRE 几何</span></h2>
+        <div class="toggles"><label><input type="checkbox" id="lines" checked>定位线</label>
+        <label><input type="checkbox" id="every">所有层</label></div>
+      </div>
+      <div class="panes scouts">
+        <figure><figcaption>横断位 <small>AX</small></figcaption><canvas id="sc0" aria-label="横断定位像"></canvas><span class="note"></span></figure>
+        <figure><figcaption>冠状位 <small>COR</small></figcaption><canvas id="sc1" aria-label="冠状定位像"></canvas><span class="note"></span></figure>
+        <figure><figcaption>矢状位 <small>SAG</small></figcaption><canvas id="sc2" aria-label="矢状定位像"></canvas><span class="note"></span></figure>
+      </div>
+      <div class="bar">
+        <h2><i data-icon="layers"></i>同步复扫<span class="meta" id="scan-meta">同一受试者 · 同一层号</span></h2>
+        <div class="toggles"><label for="window">窗宽</label><input id="window" type="range" min="40" max="155" value="100" step="1" title="调节两图相同的灰度范围">
+        <button id="reset-window" class="link" title="重置窗宽" aria-label="重置窗宽"><i data-icon="refresh-cw"></i></button></div>
+      </div>
+      <div class="panes rescan">
+        <figure class="left"><figcaption><i></i><b id="name0"></b></figcaption>
+          <canvas id="slice0" aria-label="左侧规划的虚拟切片"></canvas><span class="pos" id="pos0"></span></figure>
+        <figure class="right"><figcaption><i></i><b id="name1"></b></figcaption>
+          <canvas id="slice1" aria-label="右侧规划的虚拟切片"></canvas><span class="pos" id="pos1"></span></figure>
+        <div id="progress" role="status">正在读取实验数据…</div>
+      </div>
+      <div class="player">
+        <button id="prev" class="square" aria-label="上一层"><i data-icon="chevron-left"></i></button>
+        <output id="counter" for="layer">—</output>
+        <button id="next" class="square" aria-label="下一层"><i data-icon="chevron-right"></i></button>
+        <label class="sr" for="layer">当前层</label><input type="range" id="layer" min="1" max="33" value="17">
+        <button id="home" class="plain" title="回到图谱指定的预览层"><i data-icon="locate-fixed"></i>预览层</button>
+      </div>
+    </article>
+  </main>
+  <dialog id="modal" aria-labelledby="heading">
+    <div class="modal-head"><h2 id="heading"></h2><button class="square" id="close" aria-label="关闭"><i data-icon="x"></i></button></div>
+    <div id="content"></div>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+  <noscript>需要支持 JavaScript 与 Gzip 解压的浏览器。</noscript>
+</body>
+</html>

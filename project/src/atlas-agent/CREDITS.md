@@ -1,0 +1,9 @@
+# 图谱、离线语音和图标的来源与许可
+
+Copyright (C) 1993–2009 Louis Collins, McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University. Permission to use, copy, modify, and distribute this software and its documentation for any purpose and without fee is hereby granted, provided that the above copyright notice appear in all copies. The authors and McGill University make no representations about the suitability of this software for any purpose. It is provided "as is" without express or implied warranty. The authors are not responsible for any data loss, equipment damage, property loss, or injury to subjects or patients resulting from the use or misuse of this software package.
+
+- MNI152NLin6Asym 1 mm T1 及同网格分割来自 [TemplateFlow](https://github.com/templateflow/tpl-MNI152NLin6Asym)。原始网格为 182 × 218 × 182，首体素位于 (−91, −126, −72) mm。仅将 T1 显示强度映射至 8 位，保留原分割标签与体素排列。MNI template copyright © 1993–2004 Louis Collins, McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University.
+- Harvard–Oxford 的 HOSPA 与 HOCPA 使用 25% 阈值版本。原始分割由 Harvard Center for Morphometric Analysis 等团队提供，相关工作包括 Makris 等（2006）、Frazier 等（2005）、Desikan 等（2006）与 Goldstein 等（2007）。[FSL 图谱说明及参考文献](https://fsl.fmrib.ox.ac.uk/fsl/docs/other/datasets.html) · [皮层下标签](https://raw.githubusercontent.com/templateflow/tpl-MNI152NLin6Asym/master/tpl-MNI152NLin6Asym_atlas-HOSPA_dseg.tsv) · [皮层标签](https://raw.githubusercontent.com/templateflow/tpl-MNI152NLin6Asym/master/tpl-MNI152NLin6Asym_atlas-HOCPA_dseg.tsv)
+- 小脑区域采用 TemplateFlow 的 Diedrichsen2009 分区。[Diedrichsen 等，NeuroImage，2009](https://pubmed.ncbi.nlm.nih.gov/19457380/)
+- 离线语音使用 [Vosk small-cn-0.22](https://alphacephei.com/vosk/models) 和 Ciaran O’Reilly 的 [vosk-browser 0.0.8](https://www.npmjs.com/package/vosk-browser/v/0.0.8)。本项目将模型重新打包，调整了浏览器组件的模型加载方式和内存文件系统。[Apache 2.0 许可](voice/LICENSE.txt)
+- 图标选自 [Lucide](https://lucide.dev/)，随 `icons.js` 保留许可与署名。

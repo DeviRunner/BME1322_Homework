@@ -1,0 +1,46 @@
+{
+  "purpose": "Post hoc transportability audit. The original SNSX results were known. The external score was unseen when specifying this test.",
+  "source_cohort": "OpenNeuro ds004470 v1.0.1. The original 12 template development subjects, and 20 original test subjects used only to reproduce the two fixed algorithms and to describe secondary contrasts.",
+  "external_cohort": "All 40 LHSCPD participants in ds004471. Preoperative 1.5 T contrast-enhanced structural T1. No tuning, training, landmark initialization or cross-subject normalization on these subjects.",
+  "primary_models": [
+    "A",
+    "C"
+  ],
+  "variants": {
+    "A": [
+      "mni",
+      "mni"
+    ],
+    "C": [
+      "calibrated",
+      "calibrated"
+    ],
+    "MNI_wide": [
+      "mni",
+      "calibrated"
+    ],
+    "Mix_narrow": [
+      "calibrated",
+      "mni"
+    ]
+  },
+  "variant_order": "appearance, weighting. No changes to initialization, image sampling, optimizer, acquisition simulation or downstream plan. Crossed variants are diagnostic only.",
+  "primary": "Atlas AC-PC axial plan, original 1.5 mm x 1.5 mm x 5 mm scouts through scanner RAS origin on the released native T1 affine. Perturbation and noise as trial 1, seed 1332. No orientation, scaling, re-centering or pose correction based on manual landmarks.",
+  "reference": "Anatomical frame derived from 32 external T1w-space AFIDs, same AC/PC and paired-midline convention. No B score used. Landmarks stay outside prediction. Not an expert scan prescription or FOV box.",
+  "metrics": [
+    "angle_deg",
+    "normal_offset_mm",
+    "center_mm",
+    "anchor_plane_mae_mm",
+    "tre32_mean"
+  ],
+  "joint": {
+    "angle_deg": 5,
+    "normal_offset_mm": 3
+  },
+  "unit": "One primary pose per participant. Failure or technical exclusion counts as not passing, missing measurements are reported separately. Show flags, do not omit flagged cases. Summary medians conditional on valid measurements. Bootstrap paired medians with fixed seed 1332, 10000 draws.",
+  "analysis": "Compare C versus A to assess transport to the external cohort. Report manual agreement and within-subject absolute error differences. 2x2 template and weighting ablation is exploratory. Nominal rates and uncertainty, no data-driven tuning.",
+  "sensitivity": "All external participants also run through A and C using the FOV grid midpoint as virtual scanner origin to probe header dependence. Same noise and physical rigid perturbation. No AFIDs or image content used for recentering. Report separately and never as extra participants.",
+  "limits": "Spatial/contrast-proxy simulation from pre-existing T1w only. Cohort, contrast and scanner can all change. Two cohorts do not test arbitrary scanners or real GRE localizers."
+}
+

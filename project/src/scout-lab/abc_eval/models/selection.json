@@ -1,0 +1,215 @@
+{
+  "score": {
+    "A-NMI": {
+      "all": {
+        "criterion": 7.849873501285549,
+        "angle_deg": 3.5652009643512823,
+        "normal_offset_mm": 2.0793409704263834,
+        "rot_deg": 4.20289997327673,
+        "anchor_mm": 3.6469735280088176,
+        "corner_rms_mm": 11.156749188304955
+      },
+      "T1": {
+        "criterion": 6.798078595706949,
+        "angle_deg": 2.7656215022570345,
+        "normal_offset_mm": 2.3408213463034175,
+        "rot_deg": 3.275749037247346,
+        "anchor_mm": 3.522329558459604,
+        "corner_rms_mm": 9.093716613247418
+      },
+      "T2": {
+        "criterion": 6.389872429001943,
+        "angle_deg": 2.907240730564053,
+        "normal_offset_mm": 1.8604837880993728,
+        "rot_deg": 3.212613900276316,
+        "anchor_mm": 3.177258528725626,
+        "corner_rms_mm": 8.660438592698451
+      },
+      "PD": {
+        "criterion": 13.102146750796415,
+        "angle_deg": 6.210582483144136,
+        "normal_offset_mm": 2.822886630294262,
+        "rot_deg": 7.320628680128313,
+        "anchor_mm": 5.781518070668101,
+        "corner_rms_mm": 18.93618734987504
+      }
+    },
+    "A-NCC": {
+      "all": {
+        "criterion": 18.97051528528511,
+        "angle_deg": 8.915668934944858,
+        "normal_offset_mm": 5.248244153950078,
+        "rot_deg": 10.341069481112388,
+        "anchor_mm": 8.629445804172725,
+        "corner_rms_mm": 27.15231359299791
+      },
+      "T1": {
+        "criterion": 8.002378395232714,
+        "angle_deg": 3.3171510010418057,
+        "normal_offset_mm": 2.120879237178908,
+        "rot_deg": 3.8732142208656293,
+        "anchor_mm": 4.1291641743670855,
+        "corner_rms_mm": 10.66239373116706
+      },
+      "T2": {
+        "criterion": 39.50265619580821,
+        "angle_deg": 19.12841160139081,
+        "normal_offset_mm": 11.306099957245248,
+        "rot_deg": 22.1043733719282,
+        "anchor_mm": 17.39828282388,
+        "corner_rms_mm": 57.38317641252441
+      },
+      "PD": {
+        "criterion": 25.778930329982224,
+        "angle_deg": 11.932376132560814,
+        "normal_offset_mm": 7.448894819064133,
+        "rot_deg": 13.90030099970875,
+        "anchor_mm": 11.878629330273476,
+        "corner_rms_mm": 36.62764510645183
+      }
+    },
+    "B-0": {
+      "all": {
+        "criterion": 5.23903364251874,
+        "angle_deg": 2.437443872781197,
+        "normal_offset_mm": 1.3058285029671262,
+        "rot_deg": 2.684531402260855,
+        "anchor_mm": 2.554502240257885,
+        "corner_rms_mm": 7.23239769929308
+      },
+      "T1": {
+        "criterion": 4.902946039564655,
+        "angle_deg": 2.2701046635698487,
+        "normal_offset_mm": 1.229264343107795,
+        "rot_deg": 2.5176473555642436,
+        "anchor_mm": 2.385298684000411,
+        "corner_rms_mm": 6.80393008002174
+      },
+      "T2": {
+        "criterion": 5.946523419449135,
+        "angle_deg": 2.6066477219396784,
+        "normal_offset_mm": 1.5277696204762004,
+        "rot_deg": 2.9043292234632703,
+        "anchor_mm": 3.042194195985866,
+        "corner_rms_mm": 7.982428506748627
+      },
+      "PD": {
+        "criterion": 6.15818626394235,
+        "angle_deg": 2.7088703134847165,
+        "normal_offset_mm": 1.5943531436734026,
+        "rot_deg": 3.052184666452952,
+        "anchor_mm": 3.1060015974893997,
+        "corner_rms_mm": 8.339695411189972
+      }
+    },
+    "B-1": {
+      "all": {
+        "criterion": 5.1006168654776,
+        "angle_deg": 2.3719026700285766,
+        "normal_offset_mm": 1.3143258062988254,
+        "rot_deg": 2.582881569048517,
+        "anchor_mm": 2.5177352964290836,
+        "corner_rms_mm": 6.976646721184863
+      },
+      "T1": {
+        "criterion": 4.865010692147636,
+        "angle_deg": 2.292382960860821,
+        "normal_offset_mm": 1.2171370464611688,
+        "rot_deg": 2.5162880872068962,
+        "anchor_mm": 2.3487226049407397,
+        "corner_rms_mm": 6.770107544392923
+      },
+      "T2": {
+        "criterion": 5.490360329460982,
+        "angle_deg": 2.277277937563621,
+        "normal_offset_mm": 1.5863236412731512,
+        "rot_deg": 2.5039911822650938,
+        "anchor_mm": 2.9863691471958878,
+        "corner_rms_mm": 7.043066373182501
+      },
+      "PD": {
+        "criterion": 5.927437098527807,
+        "angle_deg": 2.5998937124801547,
+        "normal_offset_mm": 1.5891070717437998,
+        "rot_deg": 2.9050917527551072,
+        "anchor_mm": 3.0223453457726985,
+        "corner_rms_mm": 7.95418429394467
+      }
+    },
+    "B-3": {
+      "all": {
+        "criterion": 5.141649755600345,
+        "angle_deg": 2.44021808409713,
+        "normal_offset_mm": 1.2912498223128435,
+        "rot_deg": 2.6288642677054495,
+        "anchor_mm": 2.512785487894897,
+        "corner_rms_mm": 7.068682777826671
+      },
+      "T1": {
+        "criterion": 4.9768880839202945,
+        "angle_deg": 2.438536704314971,
+        "normal_offset_mm": 1.190377452997268,
+        "rot_deg": 2.6351571467477326,
+        "anchor_mm": 2.3417309371725628,
+        "corner_rms_mm": 7.020372498917051
+      },
+      "T2": {
+        "criterion": 5.424919993656841,
+        "angle_deg": 2.2710480657178316,
+        "normal_offset_mm": 1.5356389802099943,
+        "rot_deg": 2.4768202597807276,
+        "anchor_mm": 2.9480997338761132,
+        "corner_rms_mm": 6.937633696505439
+      },
+      "PD": {
+        "criterion": 5.734669598365388,
+        "angle_deg": 2.469739318902585,
+        "normal_offset_mm": 1.5633284452789644,
+        "rot_deg": 2.7380503856989336,
+        "anchor_mm": 2.9966192126664546,
+        "corner_rms_mm": 7.568804276090806
+      }
+    }
+  },
+  "winner": {
+    "A": "A-NMI",
+    "B": "B-1"
+  },
+  "n": 930,
+  "options": {
+    "A-NMI": [
+      "A",
+      1.0,
+      "NMI"
+    ],
+    "A-NCC": [
+      "A",
+      1.0,
+      "NCC"
+    ],
+    "B-0": [
+      "B",
+      0.0,
+      "NMI"
+    ],
+    "B-1": [
+      "B",
+      1.0,
+      "NMI"
+    ],
+    "B-3": [
+      "B",
+      3.0,
+      "NMI"
+    ]
+  },
+  "source": {
+    "abc_eval/engine.py": "e5a50a786926be75633f2dd39ecdb8568ce1eeec517b4dea9e49a7a2e5600c08",
+    "abc_eval/portable.py": "e4136a3cf51c8f24396d5a739158635f72329c51dfe3b879ba9dc9ad8210e3eb",
+    "abc_eval/pyramid.py": "698d1ac5cdf828f8b830fd7f333c0c72dc6e541809668329c9e1dbeca23a707e",
+    "abc_eval/develop.py": "ca2ec5d70768f06a7289dc11b240b77fd6fc41ccd48e391e5c940bfd1f0c5f35",
+    "abc_eval/models/cnn/cnn.json": "30298b7a34d2a9547bc5a89fbfd826dce990b8d1571cdeb4552bb515cb3535ea",
+    "abc_eval/models/pyramid/index.json": "6d170aabde872ab30c49d4774e34f34e9cea52e577c415ffc9db7b50e207cc89"
+  },
+  "rule": "Minimum person-averaged 3D orientation (deg) + central anchor displacement (mm) on validation only"
+}

@@ -1,0 +1,5942 @@
+[
+  {
+    "id": "LUMC0011",
+    "protocol": "lf",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0011/ses-01/anat/sub-0011_ses-01_run-1_T1w.nii.gz",
+      "size": 663681,
+      "crc": 2379761574
+    },
+    "field_T": 0.064,
+    "source": "LUMC0011_lf_T1",
+    "sha": "51c45793d9dd2ae3b61f7dfba3c4386bf8eb17ceb259968b27c5d533665f5f89",
+    "voxel_size_mm": [
+      1.600000023841858,
+      1.600000023841858,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      112,
+      136,
+      40
+    ],
+    "affine": [
+      [
+        -1.600000023841858,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.600000023841858,
+        0.0,
+        -216.0
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -88.80000132322311,
+      -107.99999839067459,
+      -97.5
+    ],
+    "header_offset_mm": 170.4572963747523,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0011",
+    "protocol": "lf",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0011/ses-01/anat/sub-0011_ses-01_run-1_T2w.nii.gz",
+      "size": 650162,
+      "crc": 2285954261
+    },
+    "field_T": 0.064,
+    "source": "LUMC0011_lf_T2",
+    "sha": "ddf62192d63753494c80a78515f5fad03715729016c7f1b53642eb679ade23c0",
+    "voxel_size_mm": [
+      1.600000023841858,
+      1.600000023841858,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      112,
+      136,
+      40
+    ],
+    "affine": [
+      [
+        -1.600000023841858,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.600000023841858,
+        0.0,
+        -216.0
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -88.80000132322311,
+      -107.99999839067459,
+      -97.5
+    ],
+    "header_offset_mm": 170.4572963747523,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0011",
+    "protocol": "lf",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0011/ses-01/anat/sub-0011_ses-01_run-1_FLAIR.nii.gz",
+      "size": 613863,
+      "crc": 972200262
+    },
+    "field_T": 0.064,
+    "source": "LUMC0011_lf_FLAIR",
+    "sha": "32e762d6953b72f9252a9067b0ed08602b41a3f8da5dd1ebc96f0e76f8de9f39",
+    "voxel_size_mm": [
+      1.7000000476837158,
+      1.7000000476837158,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      106,
+      130,
+      40
+    ],
+    "affine": [
+      [
+        -1.7000000476837158,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.7000000476837158,
+        0.0,
+        -219.3000030517578
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -89.25000250339508,
+      -109.64999997615814,
+      -97.5
+    ],
+    "header_offset_mm": 171.7408962408998,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0011",
+    "protocol": "lr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0011/anat/sub-0011_acq-lowres_T1w.nii.gz",
+      "size": 721837,
+      "crc": 1837936279
+    },
+    "field_T": 3.0,
+    "source": "LUMC0011_lr_T1",
+    "sha": "c26dc7149c55102ba5b756ef4ef4606a68125dd468946e77f52eb47053cef4cb",
+    "voxel_size_mm": [
+      1.3749999552321992,
+      1.3749999552321992,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      31
+    ],
+    "affine": [
+      [
+        -1.3739418983459473,
+        -0.0539308525621891,
+        0.0,
+        117.02289581298828
+      ],
+      [
+        -0.0539308525621891,
+        1.3739418983459473,
+        0.0,
+        -98.4278564453125
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -11.873733520507812
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      3.50701211579144,
+      6.513021694496274,
+      63.12626647949219
+    ],
+    "header_offset_mm": 63.558194634627135,
+    "forms_max_abs": 4.480286386332466e-08
+  },
+  {
+    "id": "LUMC0011",
+    "protocol": "lr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0011/anat/sub-0011_acq-lowres_T2w.nii.gz",
+      "size": 23301253,
+      "crc": 83886402
+    },
+    "field_T": 3.0,
+    "source": "LUMC0011_lr_T2",
+    "sha": "c3e1e8d1a6e8f673d2b4b3cfc017248ec7afbc7f836acbad92f674fb0b1a0f3f",
+    "voxel_size_mm": [
+      0.49107144663739,
+      0.49107144663739,
+      1.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      448,
+      448,
+      156
+    ],
+    "affine": [
+      [
+        -0.4906935691833496,
+        -0.019261019304394722,
+        0.0,
+        117.48185729980469
+      ],
+      [
+        -0.019261019304394722,
+        0.4906935691833496,
+        0.0,
+        -98.85214233398438
+      ],
+      [
+        0.0,
+        -0.0,
+        1.0,
+        -14.373733520507812
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      3.5070067727938294,
+      6.513032563962042,
+      63.12626647949219
+    ],
+    "header_offset_mm": 63.5581954536432,
+    "forms_max_abs": 1.3804575760278937e-08
+  },
+  {
+    "id": "LUMC0011",
+    "protocol": "lr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0011/anat/sub-0011_acq-lowres_FLAIR.nii.gz",
+      "size": 608080,
+      "crc": 3747991936
+    },
+    "field_T": 3.0,
+    "source": "LUMC0011_lr_FLAIR",
+    "sha": "3d37af3be7a5860992a2fc8b9b58d45601fb961fe77c6b67159af42c748a6cae",
+    "voxel_size_mm": [
+      1.3749999552321992,
+      1.3749999552321992,
+      5.5
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      28
+    ],
+    "affine": [
+      [
+        -1.3739418983459473,
+        -0.0539308525621891,
+        0.0,
+        117.02289581298828
+      ],
+      [
+        -0.0539308525621891,
+        1.3739418983459473,
+        0.0,
+        -98.4278564453125
+      ],
+      [
+        0.0,
+        -0.0,
+        5.5,
+        -11.123733520507812
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      3.50701211579144,
+      6.513021694496274,
+      63.12626647949219
+    ],
+    "header_offset_mm": 63.558194634627135,
+    "forms_max_abs": 4.480286386332466e-08
+  },
+  {
+    "id": "LUMC0011",
+    "protocol": "hr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0011/anat/sub-0011_acq-highres_T1w.nii.gz",
+      "size": 22925980,
+      "crc": 175753877
+    },
+    "field_T": 3.0,
+    "source": "LUMC0011_hr_T1",
+    "sha": "cd65bdf3d1ad1b7baf8676d9ab9a60b3ece25781b190ddb60ed71343bef93f8f",
+    "voxel_size_mm": [
+      0.8999999761437536,
+      0.4910714168580004,
+      0.4910714328289032
+    ],
+    "header_unit": "mm",
+    "shape": [
+      150,
+      448,
+      448
+    ],
+    "affine": [
+      [
+        -0.8993074297904968,
+        -0.019261019304394722,
+        0.0,
+        74.81024932861328
+      ],
+      [
+        -0.03530019521713257,
+        0.4906935393810272,
+        0.0,
+        -100.52711486816406
+      ],
+      [
+        -0.0,
+        -0.0,
+        0.4910714328289032,
+        -46.628196716308594
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      3.5070079946890473,
+      6.513026639819145,
+      63.12626852095127
+    ],
+    "header_offset_mm": 63.558196941583,
+    "forms_max_abs": 1.592600762378993e-08
+  },
+  {
+    "id": "LUMC0011",
+    "protocol": "hr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0011/anat/sub-0011_acq-highres_T2w.nii.gz",
+      "size": 31923202,
+      "crc": 1929111954
+    },
+    "field_T": 3.0,
+    "source": "LUMC0011_hr_T2",
+    "sha": "0714e936f43621360101370a5dc34efe3fe231937cacd1d58d5c8ffd49efffe1",
+    "voxel_size_mm": [
+      0.2182539646861757,
+      0.2182539646861757,
+      3.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      1008,
+      1008,
+      50
+    ],
+    "affine": [
+      [
+        -0.21808601915836334,
+        -0.008560452610254288,
+        0.0,
+        117.6235122680664
+      ],
+      [
+        -0.008560452610254288,
+        0.21808601915836334,
+        0.0,
+        -98.98309326171875
+      ],
+      [
+        0.0,
+        -0.0,
+        3.0,
+        -10.373733520507812
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      3.5070137325674295,
+      6.513029495254159,
+      63.12626647949219
+    ],
+    "header_offset_mm": 63.55819552320791,
+    "forms_max_abs": 5.454425050510636e-09
+  },
+  {
+    "id": "LUMC0011",
+    "protocol": "hr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0011/anat/sub-0011_acq-highres_FLAIR.nii.gz",
+      "size": 5234006,
+      "crc": 2314536263
+    },
+    "field_T": 3.0,
+    "source": "LUMC0011_hr_FLAIR",
+    "sha": "92a4c6665cdb376d3a1f206d72d5685249e6fca90cc31044559d6f8199cf42fe",
+    "voxel_size_mm": [
+      0.4296874860374588,
+      0.4296874860374588,
+      5.5
+    ],
+    "header_unit": "mm",
+    "shape": [
+      512,
+      512,
+      27
+    ],
+    "affine": [
+      [
+        -0.4293568432331085,
+        -0.016853392124176025,
+        0.0,
+        117.51373291015625
+      ],
+      [
+        -0.016853392124176025,
+        0.4293568432331085,
+        0.0,
+        -98.88160705566406
+      ],
+      [
+        0.0,
+        -0.0,
+        5.5,
+        -8.373733520507812
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      3.5070177763700485,
+      6.51302470266819,
+      63.12626647949219
+    ],
+    "header_offset_mm": 63.55819525522417,
+    "forms_max_abs": 1.4000894943411168e-08
+  },
+  {
+    "id": "LUMC0015",
+    "protocol": "lf",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0015/ses-01/anat/sub-0015_ses-01_run-1_T1w.nii.gz",
+      "size": 767094,
+      "crc": 2153632669
+    },
+    "field_T": 0.064,
+    "source": "LUMC0015_lf_T1",
+    "sha": "1d4e5244197ad2b5bae8e372d694a5315eb70fd6a898e840fb94a9efc716e906",
+    "voxel_size_mm": [
+      1.600000023841858,
+      1.600000023841858,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      112,
+      136,
+      40
+    ],
+    "affine": [
+      [
+        -1.600000023841858,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.600000023841858,
+        0.0,
+        -216.0
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -88.80000132322311,
+      -107.99999839067459,
+      -97.5
+    ],
+    "header_offset_mm": 170.4572963747523,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0015",
+    "protocol": "lf",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0015/ses-01/anat/sub-0015_ses-01_run-1_T2w.nii.gz",
+      "size": 703180,
+      "crc": 3563666334
+    },
+    "field_T": 0.064,
+    "source": "LUMC0015_lf_T2",
+    "sha": "76e36418245fc898770c477767ad43d74d786bd9b4115bc29aec995c2f6feabd",
+    "voxel_size_mm": [
+      1.600000023841858,
+      1.600000023841858,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      112,
+      136,
+      40
+    ],
+    "affine": [
+      [
+        -1.600000023841858,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.600000023841858,
+        0.0,
+        -216.0
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -88.80000132322311,
+      -107.99999839067459,
+      -97.5
+    ],
+    "header_offset_mm": 170.4572963747523,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0015",
+    "protocol": "lf",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0015/ses-01/anat/sub-0015_ses-01_run-1_FLAIR.nii.gz",
+      "size": 654118,
+      "crc": 189561037
+    },
+    "field_T": 0.064,
+    "source": "LUMC0015_lf_FLAIR",
+    "sha": "47e2cf267ea39eae28dc602324ff69da74096f64c71c48f55eff194c29a66bbe",
+    "voxel_size_mm": [
+      1.7000000476837158,
+      1.7000000476837158,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      106,
+      130,
+      40
+    ],
+    "affine": [
+      [
+        -1.7000000476837158,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.7000000476837158,
+        0.0,
+        -219.3000030517578
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -89.25000250339508,
+      -109.64999997615814,
+      -97.5
+    ],
+    "header_offset_mm": 171.7408962408998,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0015",
+    "protocol": "lr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0015/anat/sub-0015_acq-lowres_T1w.nii.gz",
+      "size": 667451,
+      "crc": 2211817589
+    },
+    "field_T": 3.0,
+    "source": "LUMC0015_lr_T1",
+    "sha": "d0f6833b75757f6907b27b171b4a28d58c5295badbe7771abce07e15227d7e2f",
+    "voxel_size_mm": [
+      1.3750000165041023,
+      1.3750000068317059,
+      4.999998754698667
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      31
+    ],
+    "affine": [
+      [
+        -1.3718805313110352,
+        0.0,
+        -0.336611270904541,
+        113.6126708984375
+      ],
+      [
+        0.005496175028383732,
+        1.3725742101669312,
+        -0.29619836807250977,
+        -102.10558319091797
+      ],
+      [
+        -0.0924047902226448,
+        0.08163979649543762,
+        4.979854106903076,
+        -45.45705032348633
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -0.5010004043579102,
+      3.008036911021918,
+      28.384944278746843
+    ],
+    "header_offset_mm": 28.54828101954302,
+    "forms_max_abs": 8.48566991934474e-06
+  },
+  {
+    "id": "LUMC0015",
+    "protocol": "lr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0015/anat/sub-0015_acq-lowres_T2w.nii.gz",
+      "size": 675651,
+      "crc": 355471614
+    },
+    "field_T": 3.0,
+    "source": "LUMC0015_lr_T2",
+    "sha": "b8797d87cf2e81e115fb78264d0a1b953d8fae0ca0335220fed26cf815fe20fd",
+    "voxel_size_mm": [
+      1.3750000165041023,
+      1.3750000068317059,
+      5.000000184743152
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      31
+    ],
+    "affine": [
+      [
+        -1.3718805313110352,
+        0.0,
+        -0.336611270904541,
+        113.6126708984375
+      ],
+      [
+        0.005496175028383732,
+        1.3725742101669312,
+        -0.29619845747947693,
+        -102.10558319091797
+      ],
+      [
+        -0.0924047902226448,
+        0.08163979649543762,
+        4.979855537414551,
+        -45.45706558227539
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -0.5010004043579102,
+      3.0080355699174106,
+      28.3849504776299
+    ],
+    "header_offset_mm": 28.548287041652028,
+    "forms_max_abs": 8.43785655535445e-06
+  },
+  {
+    "id": "LUMC0015",
+    "protocol": "lr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0015/anat/sub-0015_acq-lowres_FLAIR.nii.gz",
+      "size": 632179,
+      "crc": 2000755867
+    },
+    "field_T": 3.0,
+    "source": "LUMC0015_lr_FLAIR",
+    "sha": "e0bec6015e63715167ac18edf35abd7b25d7e8e65cec6518c2972db90142c91b",
+    "voxel_size_mm": [
+      1.3750000165041023,
+      1.3750000068317059,
+      5.500000014839994
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      28
+    ],
+    "affine": [
+      [
+        -1.3718805313110352,
+        0.0,
+        -0.3702723979949951,
+        113.56217956542969
+      ],
+      [
+        0.005496175028383732,
+        1.3725742101669312,
+        -0.32581833004951477,
+        -102.15000915527344
+      ],
+      [
+        -0.0924047902226448,
+        0.08163979649543762,
+        5.477840900421143,
+        -44.710086822509766
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -0.5010000467300415,
+      3.0080390120856464,
+      28.384948331862688
+    ],
+    "header_offset_mm": 28.5482852645753,
+    "forms_max_abs": 9.281642210867691e-06
+  },
+  {
+    "id": "LUMC0015",
+    "protocol": "hr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0015/anat/sub-0015_acq-highres_T1w.nii.gz",
+      "size": 23019795,
+      "crc": 3002475674
+    },
+    "field_T": 3.0,
+    "source": "LUMC0015_hr_T1",
+    "sha": "6857a0d27d97e7611ffd7ccbd6de8ec3332a4a95b53888d68cc21424f16f2418",
+    "voxel_size_mm": [
+      0.49107143439448747,
+      0.49107143538767956,
+      1.000000616866959
+    ],
+    "header_unit": "mm",
+    "shape": [
+      448,
+      448,
+      156
+    ],
+    "affine": [
+      [
+        -0.489957332611084,
+        0.0,
+        -0.0673222541809082,
+        114.22193908691406
+      ],
+      [
+        0.001962919719517231,
+        0.4902050793170929,
+        -0.059239860624074936,
+        -102.40042114257812
+      ],
+      [
+        -0.03300170972943306,
+        0.02915707230567932,
+        0.9959716796875,
+        -47.943580627441406
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -0.5009994506835938,
+      3.0080374437384307,
+      28.384948084130883
+    ],
+    "header_offset_mm": 28.54828484254918,
+    "forms_max_abs": 1.7031662650213164e-06
+  },
+  {
+    "id": "LUMC0015",
+    "protocol": "hr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0015/anat/sub-0015_acq-highres_T2w.nii.gz",
+      "size": 32338038,
+      "crc": 3752048885
+    },
+    "field_T": 3.0,
+    "source": "LUMC0015_hr_T2",
+    "sha": "46f336412646dc9a532d5b21617118604622dcd65e066a69f2e3e42677d70806",
+    "voxel_size_mm": [
+      0.21825396097227934,
+      0.2182539712342605,
+      2.999999920582498
+    ],
+    "header_unit": "mm",
+    "shape": [
+      1008,
+      1008,
+      50
+    ],
+    "affine": [
+      [
+        -0.21775880455970764,
+        0.0,
+        -0.20196674764156342,
+        114.0887451171875
+      ],
+      [
+        0.0008724087965674698,
+        0.21786892414093018,
+        -0.1777190864086151,
+        -102.77410888671875
+      ],
+      [
+        -0.01466742716729641,
+        0.012958697974681854,
+        2.987913131713867,
+        -43.958580017089844
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -0.5009982958436012,
+      3.0080346303002443,
+      28.384946561418474
+    ],
+    "header_offset_mm": 28.548283011839892,
+    "forms_max_abs": 5.047812769609639e-06
+  },
+  {
+    "id": "LUMC0015",
+    "protocol": "hr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0015/anat/sub-0015_acq-highres_FLAIR.nii.gz",
+      "size": 5170344,
+      "crc": 2697116268
+    },
+    "field_T": 3.0,
+    "source": "LUMC0015_hr_FLAIR",
+    "sha": "ff50f1a871d7e5ea2e044bccb7fcd5e1652ec538700300253bcdf3a246d38d11",
+    "voxel_size_mm": [
+      0.4296875051264706,
+      0.4296874798225996,
+      5.500000012833635
+    ],
+    "header_unit": "mm",
+    "shape": [
+      512,
+      512,
+      27
+    ],
+    "affine": [
+      [
+        -0.4287126660346985,
+        0.0,
+        -0.37027236819267273,
+        113.84862518310547
+      ],
+      [
+        0.0017175547545775771,
+        0.4289294183254242,
+        -0.32581833004951477,
+        -102.78663635253906
+      ],
+      [
+        -0.028876496478915215,
+        0.025512436404824257,
+        5.477840900421143,
+        -41.96746826171875
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -0.50100177526474,
+      3.008026978757698,
+      28.384946094825864
+    ],
+    "header_offset_mm": 28.548281802762187,
+    "forms_max_abs": 9.251839884039104e-06
+  },
+  {
+    "id": "LUMC0023",
+    "protocol": "lf",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0023/ses-01/anat/sub-0023_ses-01_run-1_T1w.nii.gz",
+      "size": 782432,
+      "crc": 2048480148
+    },
+    "field_T": 0.064,
+    "source": "LUMC0023_lf_T1",
+    "sha": "33b97ead7256439f0162c81171b1939604b3f099718d55090efeafd39138d6a1",
+    "voxel_size_mm": [
+      1.600000023841858,
+      1.600000023841858,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      112,
+      136,
+      40
+    ],
+    "affine": [
+      [
+        -1.600000023841858,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.600000023841858,
+        0.0,
+        -216.0
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -88.80000132322311,
+      -107.99999839067459,
+      -97.5
+    ],
+    "header_offset_mm": 170.4572963747523,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0023",
+    "protocol": "lf",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0023/ses-01/anat/sub-0023_ses-01_run-1_T2w.nii.gz",
+      "size": 767774,
+      "crc": 1141141646
+    },
+    "field_T": 0.064,
+    "source": "LUMC0023_lf_T2",
+    "sha": "08a1c4ce7e345cfb8a75a8e99df13c22d4ad18084601de719bf4cd263333dcf3",
+    "voxel_size_mm": [
+      1.600000023841858,
+      1.600000023841858,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      112,
+      136,
+      40
+    ],
+    "affine": [
+      [
+        -1.600000023841858,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.600000023841858,
+        0.0,
+        -216.0
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -88.80000132322311,
+      -107.99999839067459,
+      -97.5
+    ],
+    "header_offset_mm": 170.4572963747523,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0023",
+    "protocol": "lf",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0023/ses-01/anat/sub-0023_ses-01_run-1_FLAIR.nii.gz",
+      "size": 698167,
+      "crc": 4292195719
+    },
+    "field_T": 0.064,
+    "source": "LUMC0023_lf_FLAIR",
+    "sha": "4373c42b920e32a9c2a1806292801d4bd23f53d5e36b26fee5bf3797f908544a",
+    "voxel_size_mm": [
+      1.7000000476837158,
+      1.7000000476837158,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      106,
+      130,
+      40
+    ],
+    "affine": [
+      [
+        -1.7000000476837158,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.7000000476837158,
+        0.0,
+        -219.3000030517578
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -89.25000250339508,
+      -109.64999997615814,
+      -97.5
+    ],
+    "header_offset_mm": 171.7408962408998,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0023",
+    "protocol": "lr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0023/anat/sub-0023_acq-lowres_T1w.nii.gz",
+      "size": 780357,
+      "crc": 1798214077
+    },
+    "field_T": 3.0,
+    "source": "LUMC0023_lr_T1",
+    "sha": "9019a0ec9a4f20fa95a0bfc456033a76998499467f799d9f4f3d74b54a0a64fb",
+    "voxel_size_mm": [
+      1.3750000000726168,
+      1.3749999777840958,
+      4.999999630185003
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      31
+    ],
+    "affine": [
+      [
+        -1.369075059890747,
+        0.11637253314256668,
+        0.18950700759887695,
+        95.12596130371094
+      ],
+      [
+        0.11259006708860397,
+        1.3670902252197266,
+        -0.34521961212158203,
+        -103.77340698242188
+      ],
+      [
+        0.05984945595264435,
+        0.09025900810956955,
+        4.984466552734375,
+        -55.638484954833984
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -1.6212844587862492,
+      8.682882074266672,
+      31.062136229127645
+    ],
+    "header_offset_mm": 32.29361100169517,
+    "forms_max_abs": 1.4377096529183397e-05
+  },
+  {
+    "id": "LUMC0023",
+    "protocol": "lr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0023/anat/sub-0023_acq-lowres_T2w.nii.gz",
+      "size": 796615,
+      "crc": 703727997
+    },
+    "field_T": 3.0,
+    "source": "LUMC0023_lr_T2",
+    "sha": "e32751b22a024b36907fa884f0b9a02bb7d42f3c88525b53b0198694cc53658f",
+    "voxel_size_mm": [
+      1.3750000000726168,
+      1.3749999777840958,
+      5.00000010965615
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      31
+    ],
+    "affine": [
+      [
+        -1.369075059890747,
+        0.11637253314256668,
+        0.18950700759887695,
+        95.12596130371094
+      ],
+      [
+        0.11259006708860397,
+        1.3670902252197266,
+        -0.3452196717262268,
+        -103.77340698242188
+      ],
+      [
+        0.05984945595264435,
+        0.09025900810956955,
+        4.984467029571533,
+        -55.63848876953125
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -1.6212844587862492,
+      8.682881180197,
+      31.062139566987753
+    ],
+    "header_offset_mm": 32.29361397187913,
+    "forms_max_abs": 1.4395170698622284e-05
+  },
+  {
+    "id": "LUMC0023",
+    "protocol": "lr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0023/anat/sub-0023_acq-lowres_FLAIR.nii.gz",
+      "size": 717494,
+      "crc": 3319146360
+    },
+    "field_T": 3.0,
+    "source": "LUMC0023_lr_FLAIR",
+    "sha": "698fed29290638bb3ff6eda07c9cd3a7e32900b1d49d3baf336fb22c1e9ac164",
+    "voxel_size_mm": [
+      1.3750000000726168,
+      1.3749999777840958,
+      5.499999885001531
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      28
+    ],
+    "affine": [
+      [
+        -1.369075059890747,
+        0.11637253314256668,
+        0.20845770835876465,
+        95.15438842773438
+      ],
+      [
+        0.11259006708860397,
+        1.3670902252197266,
+        -0.3797416687011719,
+        -103.82518768310547
+      ],
+      [
+        0.05984945595264435,
+        0.09025900810956955,
+        5.482913494110107,
+        -54.89081954956055
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -1.6212833859026432,
+      8.682883027940989,
+      31.062135513871908
+    ],
+    "header_offset_mm": 32.29361051626857,
+    "forms_max_abs": 1.5765315303561955e-05
+  },
+  {
+    "id": "LUMC0023",
+    "protocol": "hr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0023/anat/sub-0023_acq-highres_T1w.nii.gz",
+      "size": 25166680,
+      "crc": 980919569
+    },
+    "field_T": 3.0,
+    "source": "LUMC0023_hr_T1",
+    "sha": "67ef5d78c5f752e3d6e2ad0072dece4ce89b03462ac5a412508b447ab1f953e1",
+    "voxel_size_mm": [
+      0.4910714286061939,
+      0.49107141254626,
+      0.9999977169177431
+    ],
+    "header_unit": "mm",
+    "shape": [
+      448,
+      448,
+      156
+    ],
+    "affine": [
+      [
+        -0.48895537853240967,
+        0.04156162217259407,
+        0.03790140151977539,
+        95.4338607788086
+      ],
+      [
+        0.04021073877811432,
+        0.48824650049209595,
+        -0.06904411315917969,
+        -104.0763931274414
+      ],
+      [
+        0.02137480489909649,
+        0.03223536163568497,
+        0.9968910813331604,
+        -58.17879104614258
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -1.6212851498275995,
+      8.682881079614162,
+      31.06213997770101
+    ],
+    "header_offset_mm": 32.29361437457976,
+    "forms_max_abs": 2.503078157654881e-06
+  },
+  {
+    "id": "LUMC0023",
+    "protocol": "hr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0023/anat/sub-0023_acq-highres_T2w.nii.gz",
+      "size": 37082825,
+      "crc": 1774891310
+    },
+    "field_T": 3.0,
+    "source": "LUMC0023_hr_T2",
+    "sha": "da64ab53755268be16f4a5d91820d76c4a1dba9c9ccca49343c475d90ef794d9",
+    "voxel_size_mm": [
+      0.21825396500384842,
+      0.21825395938541364,
+      3.000000065511302
+    ],
+    "header_unit": "mm",
+    "shape": [
+      1008,
+      1008,
+      50
+    ],
+    "affine": [
+      [
+        -0.2173134982585907,
+        0.01847183145582676,
+        0.11370419710874557,
+        95.70974731445312
+      ],
+      [
+        0.017871439456939697,
+        0.21699844300746918,
+        -0.20713180303573608,
+        -104.49937438964844
+      ],
+      [
+        0.009499914012849331,
+        0.01432682666927576,
+        2.99068021774292,
+        -54.20629119873047
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -1.6212790915742517,
+      8.682882256805897,
+      31.062138069421053
+    ],
+    "header_offset_mm": 32.29361255143356,
+    "forms_max_abs": 8.644552999759192e-06
+  },
+  {
+    "id": "LUMC0023",
+    "protocol": "hr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0023/anat/sub-0023_acq-highres_FLAIR.nii.gz",
+      "size": 5854503,
+      "crc": 891944621
+    },
+    "field_T": 3.0,
+    "source": "LUMC0023_hr_FLAIR",
+    "sha": "e455f65353b695cd3260dc18a139ea237a16d0d24425e88718fd7213409f0074",
+    "voxel_size_mm": [
+      0.42968748503081367,
+      0.42968749320633043,
+      5.499999884436756
+    ],
+    "header_unit": "mm",
+    "shape": [
+      512,
+      512,
+      27
+    ],
+    "affine": [
+      [
+        -0.42783594131469727,
+        0.03636641800403595,
+        0.20845769345760345,
+        95.6892318725586
+      ],
+      [
+        0.03518439456820488,
+        0.42721569538116455,
+        -0.3797416687011719,
+        -104.52369689941406
+      ],
+      [
+        0.018702954053878784,
+        0.02820594049990177,
+        5.482913494110107,
+        -52.20096206665039
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -1.6212813183665276,
+      8.682884389534593,
+      31.062135915271938
+    ],
+    "header_offset_mm": 32.29361116465817,
+    "forms_max_abs": 1.5780216464755803e-05
+  },
+  {
+    "id": "LUMC0025",
+    "protocol": "lf",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0025/ses-01/anat/sub-0025_ses-01_run-1_T1w.nii.gz",
+      "size": 698526,
+      "crc": 2135506472
+    },
+    "field_T": 0.064,
+    "source": "LUMC0025_lf_T1",
+    "sha": "90bcb2070e2584d385c38c9ad6ebbd9eaa1db1a15397b33e9abe5141e7b2a720",
+    "voxel_size_mm": [
+      1.600000023841858,
+      1.600000023841858,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      112,
+      136,
+      40
+    ],
+    "affine": [
+      [
+        -1.600000023841858,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.600000023841858,
+        0.0,
+        -216.0
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -88.80000132322311,
+      -107.99999839067459,
+      -97.5
+    ],
+    "header_offset_mm": 170.4572963747523,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0025",
+    "protocol": "lf",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0025/ses-01/anat/sub-0025_ses-01_run-1_T2w.nii.gz",
+      "size": 699024,
+      "crc": 1361516542
+    },
+    "field_T": 0.064,
+    "source": "LUMC0025_lf_T2",
+    "sha": "39b28f07090f82e723594fdb76838559a6ff7ffbe62c17dd151dd639eca11dec",
+    "voxel_size_mm": [
+      1.600000023841858,
+      1.600000023841858,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      112,
+      136,
+      40
+    ],
+    "affine": [
+      [
+        -1.600000023841858,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.600000023841858,
+        0.0,
+        -216.0
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -88.80000132322311,
+      -107.99999839067459,
+      -97.5
+    ],
+    "header_offset_mm": 170.4572963747523,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0025",
+    "protocol": "lf",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0025/ses-01/anat/sub-0025_ses-01_run-1_FLAIR.nii.gz",
+      "size": 652075,
+      "crc": 85287808
+    },
+    "field_T": 0.064,
+    "source": "LUMC0025_lf_FLAIR",
+    "sha": "c9352aa5521c792443dd619d926c86732d4c266c32b279bd8ad7ea89d9015a2f",
+    "voxel_size_mm": [
+      1.7000000476837158,
+      1.7000000476837158,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      106,
+      130,
+      40
+    ],
+    "affine": [
+      [
+        -1.7000000476837158,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.7000000476837158,
+        0.0,
+        -219.3000030517578
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -89.25000250339508,
+      -109.64999997615814,
+      -97.5
+    ],
+    "header_offset_mm": 171.7408962408998,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0025",
+    "protocol": "lr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0025/anat/sub-0025_acq-lowres_T1w.nii.gz",
+      "size": 734476,
+      "crc": 2464809411
+    },
+    "field_T": 3.0,
+    "source": "LUMC0025_lr_T1",
+    "sha": "63c30ee6fbedae40ac7f7968309795e336bef86f1d4a8c53503da697b3643e4f",
+    "voxel_size_mm": [
+      1.3750000055066447,
+      1.3750000202221653,
+      4.99999914086513
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      31
+    ],
+    "affine": [
+      [
+        -1.3745795488357544,
+        0.03389325365424156,
+        -0.009842753410339355,
+        107.70930480957031
+      ],
+      [
+        0.033989161252975464,
+        1.3726414442062378,
+        -0.26536130905151367,
+        -106.34349822998047
+      ],
+      [
+        -0.0009033178212121129,
+        0.07301896065473557,
+        4.992942810058594,
+        -53.070919036865234
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      0.977103041484952,
+      1.50321526825428,
+      27.556416719278786
+    ],
+    "header_offset_mm": 27.614678866554637,
+    "forms_max_abs": 0.0002062622277513495
+  },
+  {
+    "id": "LUMC0025",
+    "protocol": "lr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0025/anat/sub-0025_acq-lowres_T2w.nii.gz",
+      "size": 743150,
+      "crc": 1654449881
+    },
+    "field_T": 3.0,
+    "source": "LUMC0025_lr_T2",
+    "sha": "2aac8544916f80b940f4228127801357c096e3baf685202ef15207d7bd13d8e0",
+    "voxel_size_mm": [
+      1.3750000055066447,
+      1.3750000202221653,
+      5.000000094744068
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      31
+    ],
+    "affine": [
+      [
+        -1.3745795488357544,
+        0.03389325365424156,
+        -0.009842737577855587,
+        107.70930480957031
+      ],
+      [
+        0.033989161252975464,
+        1.3726414442062378,
+        -0.26536133885383606,
+        -106.34349822998047
+      ],
+      [
+        -0.0009033178212121129,
+        0.07301896065473557,
+        4.99294376373291,
+        -53.07093048095703
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      0.9771032789722085,
+      1.5032148212194443,
+      27.556419580301736
+    ],
+    "header_offset_mm": 27.61468170560995,
+    "forms_max_abs": 0.0002062799769331075
+  },
+  {
+    "id": "LUMC0025",
+    "protocol": "lr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0025/anat/sub-0025_acq-lowres_FLAIR.nii.gz",
+      "size": 650965,
+      "crc": 1028631167
+    },
+    "field_T": 3.0,
+    "source": "LUMC0025_lr_FLAIR",
+    "sha": "d98ac607cafac8fc07bc5b86751c836399f60f46572d566655736a66f0726fe2",
+    "voxel_size_mm": [
+      1.3750000055066447,
+      1.3750000202221653,
+      5.5000000091439825
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      28
+    ],
+    "affine": [
+      [
+        -1.3745795488357544,
+        0.03389325365424156,
+        -0.010827011428773403,
+        107.70783233642578
+      ],
+      [
+        0.033989161252975464,
+        1.3726414442062378,
+        -0.2918974757194519,
+        -106.38330078125
+      ],
+      [
+        -0.0009033178212121129,
+        0.07301896065473557,
+        5.4922380447387695,
+        -52.32198715209961
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      0.9771072152070701,
+      1.5032164305448532,
+      27.556420057138894
+    ],
+    "header_offset_mm": 27.61468240832323,
+    "forms_max_abs": 0.0002269078814941608
+  },
+  {
+    "id": "LUMC0025",
+    "protocol": "hr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0025/anat/sub-0025_acq-highres_T1w.nii.gz",
+      "size": 23605856,
+      "crc": 275711367
+    },
+    "field_T": 3.0,
+    "source": "LUMC0025_hr_T1",
+    "sha": "5caeb78cca98851c20f01419636a352c54b487a6264818c2b8ab4716aa6b0400",
+    "voxel_size_mm": [
+      0.4910714518386895,
+      0.4910714485398533,
+      0.9999997788800106
+    ],
+    "header_unit": "mm",
+    "shape": [
+      448,
+      448,
+      156
+    ],
+    "affine": [
+      [
+        -0.490921288728714,
+        0.012104733847081661,
+        -0.001968503464013338,
+        108.14515686035156
+      ],
+      [
+        0.012138986960053444,
+        0.4902290999889374,
+        -0.053072456270456314,
+        -106.66293334960938
+      ],
+      [
+        -0.00032261351589113474,
+        0.026078199967741966,
+        0.998588502407074,
+        -55.5905647277832
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      0.9770978258457035,
+      1.5032187225297093,
+      27.55641778075369
+    ],
+    "header_offset_mm": 27.614679929278093,
+    "forms_max_abs": 3.7353055892120745e-05
+  },
+  {
+    "id": "LUMC0025",
+    "protocol": "hr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0025/anat/sub-0025_acq-highres_T2w.nii.gz",
+      "size": 35136803,
+      "crc": 1037892489
+    },
+    "field_T": 3.0,
+    "source": "LUMC0025_hr_T2",
+    "sha": "157ed58332fa758edbd2d681c040c22526dcba361a875f1d2567d7d331c8b1f5",
+    "voxel_size_mm": [
+      0.2182539670036123,
+      0.21825397052843612,
+      2.99999996098111
+    ],
+    "header_unit": "mm",
+    "shape": [
+      1008,
+      1008,
+      50
+    ],
+    "affine": [
+      [
+        -0.21818722784519196,
+        0.005379881709814072,
+        -0.00590564263984561,
+        108.27029418945312
+      ],
+      [
+        0.005395105108618736,
+        0.21787959337234497,
+        -0.15921679139137268,
+        -107.01478576660156
+      ],
+      [
+        -0.00014338378969114274,
+        0.01159031130373478,
+        2.9957661628723145,
+        -51.6033821105957
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      0.977107165614143,
+      1.5032135294750333,
+      27.556416883096972
+    ],
+    "header_offset_mm": 27.61467908130245,
+    "forms_max_abs": 0.00012376789302760705
+  },
+  {
+    "id": "LUMC0025",
+    "protocol": "hr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0025/anat/sub-0025_acq-highres_FLAIR.nii.gz",
+      "size": 5439900,
+      "crc": 3564975292
+    },
+    "field_T": 3.0,
+    "source": "LUMC0025_hr_FLAIR",
+    "sha": "ff053090871c5915f6f8e37d4859d58b40b2cc2f0b43c36294e449d002e04e80",
+    "voxel_size_mm": [
+      0.4296874942725385,
+      0.42968751378769504,
+      5.500000009140316
+    ],
+    "header_unit": "mm",
+    "shape": [
+      512,
+      512,
+      27
+    ],
+    "affine": [
+      [
+        -0.42955610156059265,
+        0.010591641999781132,
+        -0.010827009566128254,
+        108.16327667236328
+      ],
+      [
+        0.010621612891554832,
+        0.4289504587650299,
+        -0.2918974757194519,
+        -107.01277923583984
+      ],
+      [
+        -0.0002822868409566581,
+        0.02281842567026615,
+        5.4922380447387695,
+        -49.60066223144531
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      0.9771061302162707,
+      1.5032178880646825,
+      27.556415821047267
+    ],
+    "header_offset_mm": 27.6146782221189,
+    "forms_max_abs": 0.00022690974413931003
+  },
+  {
+    "id": "LUMC0027",
+    "protocol": "lf",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0027/ses-01/anat/sub-0027_ses-01_run-1_T1w.nii.gz",
+      "size": 743027,
+      "crc": 1063815886
+    },
+    "field_T": 0.064,
+    "source": "LUMC0027_lf_T1",
+    "sha": "ead669c60d4d9393de1bed46c9d254b6fe6529f18b62b4062346adedda2793a0",
+    "voxel_size_mm": [
+      1.600000023841858,
+      1.600000023841858,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      112,
+      136,
+      40
+    ],
+    "affine": [
+      [
+        -1.600000023841858,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.600000023841858,
+        0.0,
+        -216.0
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -88.80000132322311,
+      -107.99999839067459,
+      -97.5
+    ],
+    "header_offset_mm": 170.4572963747523,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0027",
+    "protocol": "lf",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0027/ses-01/anat/sub-0027_ses-01_run-1_T2w.nii.gz",
+      "size": 671680,
+      "crc": 1196962163
+    },
+    "field_T": 0.064,
+    "source": "LUMC0027_lf_T2",
+    "sha": "8470d215f114220ad2e62708e00cac61f88ccd664a4839f7a017356a89d43cdf",
+    "voxel_size_mm": [
+      1.600000023841858,
+      1.600000023841858,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      112,
+      136,
+      40
+    ],
+    "affine": [
+      [
+        -1.600000023841858,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.600000023841858,
+        0.0,
+        -216.0
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -88.80000132322311,
+      -107.99999839067459,
+      -97.5
+    ],
+    "header_offset_mm": 170.4572963747523,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0027",
+    "protocol": "lf",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0027/ses-01/anat/sub-0027_ses-01_run-1_FLAIR.nii.gz",
+      "size": 643249,
+      "crc": 2345362424
+    },
+    "field_T": 0.064,
+    "source": "LUMC0027_lf_FLAIR",
+    "sha": "efeba3b1ff960de4f4bdccd4801b598a6eb87079774203e18564812f3c34e2fc",
+    "voxel_size_mm": [
+      1.7000000476837158,
+      1.7000000476837158,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      106,
+      130,
+      40
+    ],
+    "affine": [
+      [
+        -1.7000000476837158,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.7000000476837158,
+        0.0,
+        -219.3000030517578
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -89.25000250339508,
+      -109.64999997615814,
+      -97.5
+    ],
+    "header_offset_mm": 171.7408962408998,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0027",
+    "protocol": "lr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0027/anat/sub-0027_acq-lowres_T1w.nii.gz",
+      "size": 684864,
+      "crc": 2422699544
+    },
+    "field_T": 3.0,
+    "source": "LUMC0027_lr_T1",
+    "sha": "5d05ed3ded3fc00dbe162fcaaa8a09d922a75a64dcd66ce6a3cd2ed910724f81",
+    "voxel_size_mm": [
+      1.375000023668782,
+      1.3750000669861093,
+      4.999997745418467
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      31
+    ],
+    "affine": [
+      [
+        -1.3738858699798584,
+        -0.011015846394002438,
+        -0.197214737534523,
+        112.05565643310547
+      ],
+      [
+        -0.010778644122183323,
+        1.374943733215332,
+        -0.022632122039794922,
+        -100.59661865234375
+      ],
+      [
+        -0.05428169295191765,
+        0.005793602671474218,
+        4.996055603027344,
+        -42.528564453125
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -1.0022510816343129,
+      7.5150240999646485,
+      28.557466414989904
+    ],
+    "header_offset_mm": 29.546725410728055,
+    "forms_max_abs": 1.1598647506327886e-06
+  },
+  {
+    "id": "LUMC0027",
+    "protocol": "lr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0027/anat/sub-0027_acq-lowres_T2w.nii.gz",
+      "size": 775965,
+      "crc": 2427045618
+    },
+    "field_T": 3.0,
+    "source": "LUMC0027_lr_T2",
+    "sha": "31825a074ae75723d4b35b3b3becb122df181cc16e5502e1558365eb2d023bf1",
+    "voxel_size_mm": [
+      1.375000023668782,
+      1.3750000669861093,
+      5.000000126420109
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      31
+    ],
+    "affine": [
+      [
+        -1.3738858699798584,
+        -0.011015846394002438,
+        -0.19721472263336182,
+        112.05564880371094
+      ],
+      [
+        -0.010778644122183323,
+        1.374943733215332,
+        -0.022631963714957237,
+        -100.59662628173828
+      ],
+      [
+        -0.05428169295191765,
+        0.005793602671474218,
+        4.996057987213135,
+        -42.52859878540039
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -1.0022584875114262,
+      7.5150188454426825,
+      28.557467845501378
+    ],
+    "header_offset_mm": 29.546725708104994,
+    "forms_max_abs": 1.0413119883034838e-06
+  },
+  {
+    "id": "LUMC0027",
+    "protocol": "lr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0027/anat/sub-0027_acq-lowres_FLAIR.nii.gz",
+      "size": 675514,
+      "crc": 3762744901
+    },
+    "field_T": 3.0,
+    "source": "LUMC0027_lr_FLAIR",
+    "sha": "5a2a2425555accca76edc19b9de89f3234583cd6ce2efa6d7a1b264c941bf0fb",
+    "voxel_size_mm": [
+      1.375000023668782,
+      1.3750000669861093,
+      5.499999996263585
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      28
+    ],
+    "affine": [
+      [
+        -1.3738858699798584,
+        -0.011015846394002438,
+        -0.21693620085716248,
+        112.02606964111328
+      ],
+      [
+        -0.010778644122183323,
+        1.374943733215332,
+        -0.024895139038562775,
+        -100.60002136230469
+      ],
+      [
+        -0.05428169295191765,
+        0.005793602671474218,
+        5.495663642883301,
+        -41.77919006347656
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -1.0022555221803486,
+      7.515018843580037,
+      28.557465938152745
+    ],
+    "header_offset_mm": 29.54672376355555,
+    "forms_max_abs": 1.1488952979532563e-06
+  },
+  {
+    "id": "LUMC0027",
+    "protocol": "hr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0027/anat/sub-0027_acq-highres_T1w.nii.gz",
+      "size": 24735933,
+      "crc": 2010805781
+    },
+    "field_T": 3.0,
+    "source": "LUMC0027_hr_T1",
+    "sha": "4d895e0a4fdf3a180930e1c5bccbc7dba68c54f46a881e844c2c646211f9432e",
+    "voxel_size_mm": [
+      0.4910714540611522,
+      0.4910714354642394,
+      0.9999987787504881
+    ],
+    "header_unit": "mm",
+    "shape": [
+      448,
+      448,
+      156
+    ],
+    "affine": [
+      [
+        -0.4906735420227051,
+        -0.0039342306554317474,
+        -0.03944277763366699,
+        112.59939575195312
+      ],
+      [
+        -0.0038495156913995743,
+        0.4910513162612915,
+        -0.0045261383056640625,
+        -101.02381134033203
+      ],
+      [
+        -0.01938631944358349,
+        0.0020691438112407923,
+        0.9992103576660156,
+        -45.01095199584961
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -1.0022567082196474,
+      7.51501536834985,
+      28.55746196943801
+    ],
+    "header_offset_mm": 29.546719084047282,
+    "forms_max_abs": 1.2301257142424693e-07
+  },
+  {
+    "id": "LUMC0027",
+    "protocol": "hr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0027/anat/sub-0027_acq-highres_T2w.nii.gz",
+      "size": 33747381,
+      "crc": 4045232788
+    },
+    "field_T": 3.0,
+    "source": "LUMC0027_hr_T2",
+    "sha": "d0832e7f373ed76e4a4c4710fb55ee57091ab81c17bf81446aaafa6c6ffbc95f",
+    "voxel_size_mm": [
+      0.21825397296576796,
+      0.21825397131831792,
+      2.9999999328355376
+    ],
+    "header_unit": "mm",
+    "shape": [
+      1008,
+      1008,
+      50
+    ],
+    "affine": [
+      [
+        -0.21807712316513062,
+        -0.0017485470743849874,
+        -0.11832883208990097,
+        112.57902526855469
+      ],
+      [
+        -0.0017108959145843983,
+        0.2182450294494629,
+        -0.013579173944890499,
+        -101.17723083496094
+      ],
+      [
+        -0.008616141974925995,
+        0.0009196194587275386,
+        2.9976346492767334,
+        -41.0093879699707
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -1.0022560832439922,
+      7.515015638200566,
+      28.557461850403342
+    ],
+    "header_offset_mm": 29.546719016432956,
+    "forms_max_abs": 6.224095208673397e-07
+  },
+  {
+    "id": "LUMC0027",
+    "protocol": "hr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0027/anat/sub-0027_acq-highres_FLAIR.nii.gz",
+      "size": 5628954,
+      "crc": 4178537332
+    },
+    "field_T": 3.0,
+    "source": "LUMC0027_hr_FLAIR",
+    "sha": "fa191f7dca5d0789587dd5e6dfd97f8dfeae9f2d355b73c53a6400c47e73a044",
+    "voxel_size_mm": [
+      0.42968752229431656,
+      0.4296875209337481,
+      5.499999996331034
+    ],
+    "header_unit": "mm",
+    "shape": [
+      512,
+      512,
+      27
+    ],
+    "affine": [
+      [
+        -0.42933934926986694,
+        -0.0034424520563334227,
+        -0.21693620085716248,
+        112.39366149902344
+      ],
+      [
+        -0.0033683262299746275,
+        0.42966991662979126,
+        -0.02489515393972397,
+        -101.0813980102539
+      ],
+      [
+        -0.01696302928030491,
+        0.0018105008639395237,
+        5.495663642883301,
+        -39.01469039916992
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -1.0022593509638682,
+      7.515021335682832,
+      28.557465947931632
+    ],
+    "header_offset_mm": 29.546724536733972,
+    "forms_max_abs": 1.1500701778688338e-06
+  },
+  {
+    "id": "LUMC0035",
+    "protocol": "lf",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0035/ses-01/anat/sub-0035_ses-01_run-1_T1w.nii.gz",
+      "size": 817338,
+      "crc": 3905704651
+    },
+    "field_T": 0.064,
+    "source": "LUMC0035_lf_T1",
+    "sha": "1319ec24b81ef1f17826315fbed014510bb6a1214d2f3f5ca06dd3b5f3987453",
+    "voxel_size_mm": [
+      1.600000023841858,
+      1.600000023841858,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      112,
+      136,
+      40
+    ],
+    "affine": [
+      [
+        -1.600000023841858,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.600000023841858,
+        0.0,
+        -216.0
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -88.80000132322311,
+      -107.99999839067459,
+      -97.5
+    ],
+    "header_offset_mm": 170.4572963747523,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0035",
+    "protocol": "lf",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0035/ses-01/anat/sub-0035_ses-01_run-1_T2w.nii.gz",
+      "size": 779363,
+      "crc": 3304705822
+    },
+    "field_T": 0.064,
+    "source": "LUMC0035_lf_T2",
+    "sha": "4777dc81e19fcba43c9d5fb745053a911981b2156031d069f569b2dc98b83fd0",
+    "voxel_size_mm": [
+      1.600000023841858,
+      1.600000023841858,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      112,
+      136,
+      40
+    ],
+    "affine": [
+      [
+        -1.600000023841858,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.600000023841858,
+        0.0,
+        -216.0
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -88.80000132322311,
+      -107.99999839067459,
+      -97.5
+    ],
+    "header_offset_mm": 170.4572963747523,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0035",
+    "protocol": "lf",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0035/ses-01/anat/sub-0035_ses-01_run-1_FLAIR.nii.gz",
+      "size": 730056,
+      "crc": 235248189
+    },
+    "field_T": 0.064,
+    "source": "LUMC0035_lf_FLAIR",
+    "sha": "9c04f62cf9fe26c187b8d72e7579df2d9d1299c5609e59f4c5dea015a7f48ebd",
+    "voxel_size_mm": [
+      1.7000000476837158,
+      1.7000000476837158,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      106,
+      130,
+      40
+    ],
+    "affine": [
+      [
+        -1.7000000476837158,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.7000000476837158,
+        0.0,
+        -219.3000030517578
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -89.25000250339508,
+      -109.64999997615814,
+      -97.5
+    ],
+    "header_offset_mm": 171.7408962408998,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0035",
+    "protocol": "lr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0035/anat/sub-0035_acq-lowres_T1w.nii.gz",
+      "size": 893434,
+      "crc": 1961995896
+    },
+    "field_T": 3.0,
+    "source": "LUMC0035_lr_T1",
+    "sha": "a8da58a53743ed1423bc13c78ceaa0a7ab5d6d03d1b3ddae125f2c1d4095f7ce",
+    "voxel_size_mm": [
+      1.374999940955002,
+      1.375,
+      5.000000141108556
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      31
+    ],
+    "affine": [
+      [
+        -1.3738470077514648,
+        -7.447880597934616e-20,
+        -0.2047128677368164,
+        113.29353332519531
+      ],
+      [
+        -7.45413098143822e-20,
+        1.375,
+        0.0,
+        -91.77742004394531
+      ],
+      [
+        -0.0562959760427475,
+        -3.051909527202105e-21,
+        4.995807647705078,
+        -4.8303093910217285
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      1.0020031929016113,
+      17.535079956054688,
+      65.63127522915602
+    ],
+    "header_offset_mm": 67.94076337272818,
+    "forms_max_abs": 8.352523955090785e-06
+  },
+  {
+    "id": "LUMC0035",
+    "protocol": "lr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0035/anat/sub-0035_acq-lowres_T2w.nii.gz",
+      "size": 881950,
+      "crc": 3728455652
+    },
+    "field_T": 3.0,
+    "source": "LUMC0035_lr_T2",
+    "sha": "1c7e88546cc8943ee514a65eab719d697b1d3ae17faa093bbe2580f876e38838",
+    "voxel_size_mm": [
+      1.374999940955002,
+      1.375,
+      5.000000131957183
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      31
+    ],
+    "affine": [
+      [
+        -1.3738470077514648,
+        -7.447880597934616e-20,
+        -0.2047126442193985,
+        113.29352569580078
+      ],
+      [
+        -7.45413098143822e-20,
+        1.375,
+        0.0,
+        -91.77742004394531
+      ],
+      [
+        -0.0562959760427475,
+        -3.051909527202105e-21,
+        4.995807647705078,
+        -4.83030366897583
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      1.0019989162683487,
+      17.535079956054688,
+      65.63128095120192
+    ],
+    "header_offset_mm": 67.94076883719401,
+    "forms_max_abs": 8.12900653718307e-06
+  },
+  {
+    "id": "LUMC0035",
+    "protocol": "lr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0035/anat/sub-0035_acq-lowres_FLAIR.nii.gz",
+      "size": 785248,
+      "crc": 2493895559
+    },
+    "field_T": 3.0,
+    "source": "LUMC0035_lr_FLAIR",
+    "sha": "cda2e331332fff041239fbfca42687aa9df66560c67c482e596b93ca66c7d1d7",
+    "voxel_size_mm": [
+      1.374999940955002,
+      1.375,
+      5.499999763209917
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      28
+    ],
+    "affine": [
+      [
+        -1.3738470077514648,
+        -7.447880597934616e-20,
+        -0.2251838892698288,
+        113.2628173828125
+      ],
+      [
+        -7.45413098143822e-20,
+        1.375,
+        0.0,
+        -91.77742004394531
+      ],
+      [
+        -0.0562959760427475,
+        -3.051909527202105e-21,
+        5.495388031005859,
+        -4.080932140350342
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      1.0019977614283562,
+      17.535079956054688,
+      65.63127618283033
+    ],
+    "header_offset_mm": 67.94076421388039,
+    "forms_max_abs": 8.92253568132717e-06
+  },
+  {
+    "id": "LUMC0035",
+    "protocol": "hr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0035/anat/sub-0035_acq-highres_T1w.nii.gz",
+      "size": 29142258,
+      "crc": 2825566085
+    },
+    "field_T": 3.0,
+    "source": "LUMC0035_hr_T1",
+    "sha": "956792a38411161dd551661e9925d8e761d80bdc0dda50ab5af8210ae9b804f7",
+    "voxel_size_mm": [
+      0.49107141594816084,
+      0.4910714328289032,
+      1.0000002822559015
+    ],
+    "header_unit": "mm",
+    "shape": [
+      448,
+      448,
+      156
+    ],
+    "affine": [
+      [
+        -0.4906596541404724,
+        -2.6599574256446686e-20,
+        -0.04094266891479492,
+        113.83748626708984
+      ],
+      [
+        -2.6621895208288546e-20,
+        0.4910714328289032,
+        0.0,
+        -92.2193832397461
+      ],
+      [
+        -0.02010570466518402,
+        -1.0899676738615809e-21,
+        0.9991617798805237,
+        -7.310131549835205
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      1.0019967257976532,
+      17.53508199751377,
+      65.63128139823675
+    ],
+    "header_offset_mm": 67.94076976361526,
+    "forms_max_abs": 1.756111150726103e-06
+  },
+  {
+    "id": "LUMC0035",
+    "protocol": "hr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0035/anat/sub-0035_acq-highres_T2w.nii.gz",
+      "size": 41238375,
+      "crc": 147608485
+    },
+    "field_T": 3.0,
+    "source": "LUMC0035_hr_T2",
+    "sha": "34e8f32c17bfbef68e43d0c39d5030b2f8675be9be2528423fc9a6d07bef9e03",
+    "voxel_size_mm": [
+      0.21825395933503447,
+      0.2182539701461792,
+      3.0000001742787488
+    ],
+    "header_unit": "mm",
+    "shape": [
+      1008,
+      1008,
+      50
+    ],
+    "affine": [
+      [
+        -0.21807095408439636,
+        -1.1822033002865194e-20,
+        -0.12282758206129074,
+        113.81000518798828
+      ],
+      [
+        -1.1831953515660861e-20,
+        0.2182539701461792,
+        0.0,
+        -92.35578918457031
+      ],
+      [
+        -0.008935868740081787,
+        -4.844300660524586e-22,
+        2.9974846839904785,
+        -3.3078815937042236
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      1.0020040459930897,
+      17.535084784030914,
+      65.63128325343132
+    ],
+    "header_offset_mm": 67.94077238288857,
+    "forms_max_abs": 4.863172502006519e-06
+  },
+  {
+    "id": "LUMC0035",
+    "protocol": "hr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0035/anat/sub-0035_acq-highres_FLAIR.nii.gz",
+      "size": 6490570,
+      "crc": 1785330560
+    },
+    "field_T": 3.0,
+    "source": "LUMC0035_hr_FLAIR",
+    "sha": "76e6424dd2f766fa770e46df32f59cf031dfe267d2e0d50c302cfb18862dfd97",
+    "voxel_size_mm": [
+      0.42968748151030745,
+      0.4296875,
+      5.499999763820008
+    ],
+    "header_unit": "mm",
+    "shape": [
+      512,
+      512,
+      27
+    ],
+    "affine": [
+      [
+        -0.42932718992233276,
+        -2.327462646464889e-20,
+        -0.22518390417099,
+        113.62248992919922
+      ],
+      [
+        -2.3294158913097653e-20,
+        0.4296875,
+        0.0,
+        -92.25007629394531
+      ],
+      [
+        -0.01759249158203602,
+        -9.537216767635598e-22,
+        5.495388031005859,
+        -1.3138865232467651
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      1.0020021498203278,
+      17.535079956054688,
+      65.6312762806192
+    ],
+    "header_offset_mm": 67.94076437306578,
+    "forms_max_abs": 8.956958986394703e-06
+  },
+  {
+    "id": "LUMC0046",
+    "protocol": "lf",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0046/ses-01/anat/sub-0046_ses-01_run-1_T1w.nii.gz",
+      "size": 811288,
+      "crc": 496384842
+    },
+    "field_T": 0.064,
+    "source": "LUMC0046_lf_T1",
+    "sha": "86c1db74e9c21998d223b0b2cff33bc92a43d2ad7cd33b743f8b2268a1e523e3",
+    "voxel_size_mm": [
+      1.600000023841858,
+      1.600000023841858,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      112,
+      136,
+      40
+    ],
+    "affine": [
+      [
+        -1.600000023841858,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.600000023841858,
+        0.0,
+        -216.0
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -88.80000132322311,
+      -107.99999839067459,
+      -97.5
+    ],
+    "header_offset_mm": 170.4572963747523,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0046",
+    "protocol": "lf",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0046/ses-01/anat/sub-0046_ses-01_run-1_T2w.nii.gz",
+      "size": 752674,
+      "crc": 1323330828
+    },
+    "field_T": 0.064,
+    "source": "LUMC0046_lf_T2",
+    "sha": "a9f582d31f9342d1a0f3b89abdc1115c1d4d8d7d7279482b45966e6bc466f84c",
+    "voxel_size_mm": [
+      1.600000023841858,
+      1.600000023841858,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      112,
+      136,
+      40
+    ],
+    "affine": [
+      [
+        -1.600000023841858,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.600000023841858,
+        0.0,
+        -216.0
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -88.80000132322311,
+      -107.99999839067459,
+      -97.5
+    ],
+    "header_offset_mm": 170.4572963747523,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0046",
+    "protocol": "lf",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0046/ses-01/anat/sub-0046_ses-01_run-1_FLAIR.nii.gz",
+      "size": 698089,
+      "crc": 3252361507
+    },
+    "field_T": 0.064,
+    "source": "LUMC0046_lf_FLAIR",
+    "sha": "bace8d9f354013e088fe57b9cc8b7a0827c30c3905122d9a1c97efda7adadfde",
+    "voxel_size_mm": [
+      1.7000000476837158,
+      1.7000000476837158,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      106,
+      130,
+      40
+    ],
+    "affine": [
+      [
+        -1.7000000476837158,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.7000000476837158,
+        0.0,
+        -219.3000030517578
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -89.25000250339508,
+      -109.64999997615814,
+      -97.5
+    ],
+    "header_offset_mm": 171.7408962408998,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0046",
+    "protocol": "lr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0046/anat/sub-0046_acq-lowres_T1w.nii.gz",
+      "size": 844298,
+      "crc": 3568522745
+    },
+    "field_T": 3.0,
+    "source": "LUMC0046_lr_T1",
+    "sha": "c04bb8be640615e856eff86922dc87b206138d689a0ac9547cf8bbfb89663db1",
+    "voxel_size_mm": [
+      1.3749999677208793,
+      1.3750000514399716,
+      4.9999979089210855
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      31
+    ],
+    "affine": [
+      [
+        -1.3749219179153442,
+        -0.014650285243988037,
+        0.0,
+        112.4749984741211
+      ],
+      [
+        -0.014578203670680523,
+        1.368157148361206,
+        -0.49538135528564453,
+        -94.16688537597656
+      ],
+      [
+        -0.0014514978975057602,
+        0.13622234761714935,
+        4.975397109985352,
+        -47.26695251464844
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      2.004008322954178,
+      6.011920397635549,
+      38.0782866878435
+    ],
+    "header_offset_mm": 38.60200970555258,
+    "forms_max_abs": 0.002639084621941143
+  },
+  {
+    "id": "LUMC0046",
+    "protocol": "lr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0046/anat/sub-0046_acq-lowres_T2w.nii.gz",
+      "size": 825298,
+      "crc": 1962709621
+    },
+    "field_T": 3.0,
+    "source": "LUMC0046_lr_T2",
+    "sha": "64434f295956109d1095ea9e80e4b023e4f1e6f21b6798f85e0a18ff1b722169",
+    "voxel_size_mm": [
+      1.3749999677208793,
+      1.3750000514399716,
+      4.999999877750183
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      31
+    ],
+    "affine": [
+      [
+        -1.3749219179153442,
+        -0.014650285243988037,
+        0.0,
+        112.4749984741211
+      ],
+      [
+        -0.014578203670680523,
+        1.368157148361206,
+        -0.49538207054138184,
+        -94.16687774658203
+      ],
+      [
+        -0.0014514978975057602,
+        0.13622234761714935,
+        4.975399017333984,
+        -47.2669792175293
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      2.004008322954178,
+      6.011917298194021,
+      38.078288595192134
+    ],
+    "header_offset_mm": 38.60201110431338,
+    "forms_max_abs": 0.002639087009377281
+  },
+  {
+    "id": "LUMC0046",
+    "protocol": "lr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0046/anat/sub-0046_acq-lowres_FLAIR.nii.gz",
+      "size": 735519,
+      "crc": 1395622997
+    },
+    "field_T": 3.0,
+    "source": "LUMC0046_lr_FLAIR",
+    "sha": "63fe71fc91ec3c2c413cd82228effa132d309203984a484c0916ed36fefcdbc8",
+    "voxel_size_mm": [
+      1.3749999677208793,
+      1.3750000514399716,
+      5.49999996514774
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      28
+    ],
+    "affine": [
+      [
+        -1.3749219179153442,
+        -0.014650285243988037,
+        0.0,
+        112.4749984741211
+      ],
+      [
+        -0.014578203670680523,
+        1.368157148361206,
+        -0.5449203252792358,
+        -94.24118041992188
+      ],
+      [
+        -0.0014514978975057602,
+        0.13622234761714935,
+        5.4729390144348145,
+        -46.52067184448242
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      2.004008322954178,
+      6.011921291705221,
+      38.07828740309924
+    ],
+    "header_offset_mm": 38.60201055034769,
+    "forms_max_abs": 0.002902995710315009
+  },
+  {
+    "id": "LUMC0046",
+    "protocol": "hr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0046/anat/sub-0046_acq-highres_T1w.nii.gz",
+      "size": 26301835,
+      "crc": 661897992
+    },
+    "field_T": 3.0,
+    "source": "LUMC0046_hr_T1",
+    "sha": "bcb37ee7972d47d0b4f8be1d7f72145d92775eeaba6c56e947779ea597c50be5",
+    "voxel_size_mm": [
+      0.49107144258441787,
+      0.49107144694284705,
+      0.999999202191384
+    ],
+    "header_unit": "mm",
+    "shape": [
+      448,
+      448,
+      156
+    ],
+    "affine": [
+      [
+        -0.4910435676574707,
+        -0.0052322447299957275,
+        0.0,
+        112.92164611816406
+      ],
+      [
+        -0.0052065011113882065,
+        0.488627552986145,
+        -0.0990762710571289,
+        -94.35427856445312
+      ],
+      [
+        -0.0005183920729905367,
+        0.0486508384346962,
+        0.9950790405273438,
+        -49.797935485839844
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      2.0040020495653152,
+      6.0119155226275325,
+      38.07829191687051
+    ],
+    "header_offset_mm": 38.60201377871727,
+    "forms_max_abs": 0.0005278167641869065
+  },
+  {
+    "id": "LUMC0046",
+    "protocol": "hr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0046/anat/sub-0046_acq-highres_T2w.nii.gz",
+      "size": 37227191,
+      "crc": 853963262
+    },
+    "field_T": 3.0,
+    "source": "LUMC0046_hr_T2",
+    "sha": "d9c26e598a1bd89039c2d9d11ae21fab6528def6f68d8a5d687771b1c00151a2",
+    "voxel_size_mm": [
+      0.21825397613893574,
+      0.2182539697888077,
+      3.0000000233199415
+    ],
+    "header_unit": "mm",
+    "shape": [
+      1008,
+      1008,
+      50
+    ],
+    "affine": [
+      [
+        -0.2182415872812271,
+        -0.0023254421539604664,
+        0.0,
+        113.05950164794922
+      ],
+      [
+        -0.0023140006233006716,
+        0.21716779470443726,
+        -0.29722926020622253,
+        -94.88485717773438
+      ],
+      [
+        -0.0002303964865859598,
+        0.021622594445943832,
+        2.9852395057678223,
+        -45.831050872802734
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      2.004002327332273,
+      6.011911267065443,
+      38.0782886910456
+    ],
+    "header_offset_mm": 38.6020099483127,
+    "forms_max_abs": 0.0015834522056263685
+  },
+  {
+    "id": "LUMC0046",
+    "protocol": "hr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0046/anat/sub-0046_acq-highres_FLAIR.nii.gz",
+      "size": 5850976,
+      "crc": 2446405168
+    },
+    "field_T": 3.0,
+    "source": "LUMC0046_hr_FLAIR",
+    "sha": "e56df81b053a899f4bd05e3427061f407ff96f462ccd0e2b835c3438ffaf6838",
+    "voxel_size_mm": [
+      0.4296875122638649,
+      0.4296875009711873,
+      5.499999959242325
+    ],
+    "header_unit": "mm",
+    "shape": [
+      512,
+      512,
+      27
+    ],
+    "affine": [
+      [
+        -0.42966312170028687,
+        -0.004578214138746262,
+        0.0,
+        112.95266723632812
+      ],
+      [
+        -0.004555688705295324,
+        0.4275490939617157,
+        -0.5449202656745911,
+        -94.97893524169922
+      ],
+      [
+        -0.00045359309297055006,
+        0.04256948083639145,
+        5.4729390144348145,
+        -43.830528259277344
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      2.004005929455161,
+      6.011916347546503,
+      38.078288246819284
+    ],
+    "header_offset_mm": 38.60201048835467,
+    "forms_max_abs": 0.002902995710315009
+  },
+  {
+    "id": "LUMC0047",
+    "protocol": "lf",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0047/ses-01/anat/sub-0047_ses-01_run-1_T1w.nii.gz",
+      "size": 776598,
+      "crc": 2983430887
+    },
+    "field_T": 0.064,
+    "source": "LUMC0047_lf_T1",
+    "sha": "5836b747c1b40e740e02b70d5c2ed7932dcfcc7a64c387c741bf79b568aa25a5",
+    "voxel_size_mm": [
+      1.600000023841858,
+      1.600000023841858,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      112,
+      136,
+      40
+    ],
+    "affine": [
+      [
+        -1.600000023841858,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.600000023841858,
+        0.0,
+        -216.0
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -88.80000132322311,
+      -107.99999839067459,
+      -97.5
+    ],
+    "header_offset_mm": 170.4572963747523,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0047",
+    "protocol": "lf",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0047/ses-01/anat/sub-0047_ses-01_run-1_T2w.nii.gz",
+      "size": 702887,
+      "crc": 295775189
+    },
+    "field_T": 0.064,
+    "source": "LUMC0047_lf_T2",
+    "sha": "265998b3d9ae57ae8a06410bcb3812626c3fc2e1f3f872abae981e7c30a99266",
+    "voxel_size_mm": [
+      1.600000023841858,
+      1.600000023841858,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      112,
+      136,
+      40
+    ],
+    "affine": [
+      [
+        -1.600000023841858,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.600000023841858,
+        0.0,
+        -216.0
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -88.80000132322311,
+      -107.99999839067459,
+      -97.5
+    ],
+    "header_offset_mm": 170.4572963747523,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0047",
+    "protocol": "lf",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0047/ses-01/anat/sub-0047_ses-01_run-1_FLAIR.nii.gz",
+      "size": 666505,
+      "crc": 1643621153
+    },
+    "field_T": 0.064,
+    "source": "LUMC0047_lf_FLAIR",
+    "sha": "959d077f539d44e8e902d5c0bae4a587166a1f19dfb1c3b6060765d9e6f96d2c",
+    "voxel_size_mm": [
+      1.7000000476837158,
+      1.7000000476837158,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      106,
+      130,
+      40
+    ],
+    "affine": [
+      [
+        -1.7000000476837158,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.7000000476837158,
+        0.0,
+        -219.3000030517578
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -89.25000250339508,
+      -109.64999997615814,
+      -97.5
+    ],
+    "header_offset_mm": 171.7408962408998,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0047",
+    "protocol": "lr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0047/anat/sub-0047_acq-lowres_T1w.nii.gz",
+      "size": 841315,
+      "crc": 2750102444
+    },
+    "field_T": 3.0,
+    "source": "LUMC0047_lr_T1",
+    "sha": "902572caa952465f61349f83908992091d957167f63711f59116b28c913c6e8e",
+    "voxel_size_mm": [
+      1.3749999904278807,
+      1.3750000408576661,
+      5.00000197878346
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      31
+    ],
+    "affine": [
+      [
+        -1.374487280845642,
+        0.02930302731692791,
+        -0.08535958081483841,
+        111.22859954833984
+      ],
+      [
+        0.029307296499609947,
+        1.374687671661377,
+        0.0,
+        -105.6055679321289
+      ],
+      [
+        -0.023468507453799248,
+        0.000500330759678036,
+        4.999273300170898,
+        -31.084033966064453
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      3.0060576805844903,
+      6.012032036669552,
+      42.07909548931639
+    ],
+    "header_offset_mm": 42.61257078830082,
+    "forms_max_abs": 8.027523719728036e-06
+  },
+  {
+    "id": "LUMC0047",
+    "protocol": "lr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0047/anat/sub-0047_acq-lowres_T2w.nii.gz",
+      "size": 829636,
+      "crc": 3145174272
+    },
+    "field_T": 3.0,
+    "source": "LUMC0047_lr_T2",
+    "sha": "3ec72418c9c18a6a70fdf253498e297a2e0f720031a77c68a20bebafebba7342",
+    "voxel_size_mm": [
+      1.3749999904278807,
+      1.3750000408576661,
+      5.000000069041689
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      31
+    ],
+    "affine": [
+      [
+        -1.374487280845642,
+        0.02930302731692791,
+        -0.08535942435264587,
+        111.22859191894531
+      ],
+      [
+        0.029307296499609947,
+        1.374687671661377,
+        0.0,
+        -105.6055679321289
+      ],
+      [
+        -0.023468507453799248,
+        0.000500330759678036,
+        4.999271392822266,
+        -31.084007263183594
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      3.006052398122847,
+      6.012032036669552,
+      42.079093581967754
+    ],
+    "header_offset_mm": 42.61256853218544,
+    "forms_max_abs": 7.90362050370752e-06
+  },
+  {
+    "id": "LUMC0047",
+    "protocol": "lr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0047/anat/sub-0047_acq-lowres_FLAIR.nii.gz",
+      "size": 762210,
+      "crc": 3206224290
+    },
+    "field_T": 3.0,
+    "source": "LUMC0047_lr_FLAIR",
+    "sha": "edfac53f25b43d8c0dc582d9b52124b73e8873ce13202508a1abe2f9ef0c77cc",
+    "voxel_size_mm": [
+      1.3749999904278807,
+      1.3750000408576661,
+      5.499999980617763
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      28
+    ],
+    "affine": [
+      [
+        -1.374487280845642,
+        0.02930302731692791,
+        -0.09389536827802658,
+        111.21578979492188
+      ],
+      [
+        0.029307296499609947,
+        1.374687671661377,
+        0.0,
+        -105.6055679321289
+      ],
+      [
+        -0.023468507453799248,
+        0.000500330759678036,
+        5.4991984367370605,
+        -30.33411407470703
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      3.006054167635739,
+      6.012032036669552,
+      42.07909477406065
+    ],
+    "header_offset_mm": 42.61256983418249,
+    "forms_max_abs": 8.69547266471593e-06
+  },
+  {
+    "id": "LUMC0047",
+    "protocol": "hr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0047/anat/sub-0047_acq-highres_T1w.nii.gz",
+      "size": 26471667,
+      "crc": 2157204383
+    },
+    "field_T": 3.0,
+    "source": "LUMC0047_hr_T1",
+    "sha": "017975067c6935dde14249eb2fcd3000fb342d9ea5864ff124ccf6990f156c27",
+    "voxel_size_mm": [
+      0.49107143791480423,
+      0.49107144316061757,
+      1.0000008334851556
+    ],
+    "header_unit": "mm",
+    "shape": [
+      448,
+      448,
+      156
+    ],
+    "affine": [
+      [
+        -0.4908883273601532,
+        0.010465366765856743,
+        -0.01707172393798828,
+        111.70364379882812
+      ],
+      [
+        0.010466891340911388,
+        0.49095988273620605,
+        0.0,
+        -106.05685424804688
+      ],
+      [
+        -0.008381609804928303,
+        0.00017868955910671502,
+        0.999855101108551,
+        -33.576324462890625
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      3.0060535008087754,
+      6.0120297581888735,
+      42.079093198080955
+    ],
+    "header_offset_mm": 42.61256790943085,
+    "forms_max_abs": 1.4055469884227678e-06
+  },
+  {
+    "id": "LUMC0047",
+    "protocol": "hr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0047/anat/sub-0047_acq-highres_T2w.nii.gz",
+      "size": 37600711,
+      "crc": 1278526828
+    },
+    "field_T": 3.0,
+    "source": "LUMC0047_hr_T2",
+    "sha": "4ddbeda3bf0bacae3f769e24639f78d6774846033e8e204564568368c09b0bba",
+    "voxel_size_mm": [
+      0.21825396248787007,
+      0.2182539763922598,
+      2.9999999460333213
+    ],
+    "header_unit": "mm",
+    "shape": [
+      1008,
+      1008,
+      50
+    ],
+    "affine": [
+      [
+        -0.2181725800037384,
+        0.004651274066418409,
+        -0.051215652376413345,
+        111.7688217163086
+      ],
+      [
+        0.004651952069252729,
+        0.21820439398288727,
+        0.0,
+        -106.19613647460938
+      ],
+      [
+        -0.0037251601461321115,
+        7.941758667584509e-05,
+        2.9995627403259277,
+        -29.57456398010254
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      3.00606069364585,
+      6.012033762643114,
+      42.07909177919646
+    ],
+    "header_offset_mm": 42.61256758069246,
+    "forms_max_abs": 4.739937125061711e-06
+  },
+  {
+    "id": "LUMC0047",
+    "protocol": "hr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0047/anat/sub-0047_acq-highres_FLAIR.nii.gz",
+      "size": 6399848,
+      "crc": 2452372182
+    },
+    "field_T": 3.0,
+    "source": "LUMC0047_hr_FLAIR",
+    "sha": "0ea94f6c43c10591be931f425b00b83df9de659d04c3fc900291c39fde2b6174",
+    "voxel_size_mm": [
+      0.42968750446098347,
+      0.42968751276058176,
+      5.499999980363373
+    ],
+    "header_unit": "mm",
+    "shape": [
+      512,
+      512,
+      27
+    ],
+    "affine": [
+      [
+        -0.42952728271484375,
+        0.009157195687294006,
+        -0.09389535337686539,
+        111.6312484741211
+      ],
+      [
+        0.00915853027254343,
+        0.4295898973941803,
+        0.0,
+        -106.08819580078125
+      ],
+      [
+        -0.007333908695727587,
+        0.00015635337331332266,
+        5.4991984367370605,
+        -27.57662010192871
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      3.006051644682884,
+      6.0120274680666625,
+      42.07909419077623
+    ],
+    "header_offset_mm": 42.61256843565648,
+    "forms_max_abs": 8.680571498054235e-06
+  },
+  {
+    "id": "LUMC0048",
+    "protocol": "lf",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0048/ses-01/anat/sub-0048_ses-01_run-1_T1w.nii.gz",
+      "size": 795711,
+      "crc": 3859675322
+    },
+    "field_T": 0.064,
+    "source": "LUMC0048_lf_T1",
+    "sha": "51acbf19a14c0db0e505d7a85f37816e05a9b67b78051e2844b8f6f2adac1598",
+    "voxel_size_mm": [
+      1.600000023841858,
+      1.600000023841858,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      112,
+      136,
+      40
+    ],
+    "affine": [
+      [
+        -1.600000023841858,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.600000023841858,
+        0.0,
+        -216.0
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -88.80000132322311,
+      -107.99999839067459,
+      -97.5
+    ],
+    "header_offset_mm": 170.4572963747523,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0048",
+    "protocol": "lf",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0048/ses-01/anat/sub-0048_ses-01_run-1_T2w.nii.gz",
+      "size": 718221,
+      "crc": 3767901267
+    },
+    "field_T": 0.064,
+    "source": "LUMC0048_lf_T2",
+    "sha": "111ec8c419d30c70bac58782ba993c38e0fc4b73561c76a032842d2cc1fdbeff",
+    "voxel_size_mm": [
+      1.600000023841858,
+      1.600000023841858,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      112,
+      136,
+      40
+    ],
+    "affine": [
+      [
+        -1.600000023841858,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.600000023841858,
+        0.0,
+        -216.0
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -88.80000132322311,
+      -107.99999839067459,
+      -97.5
+    ],
+    "header_offset_mm": 170.4572963747523,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0048",
+    "protocol": "lf",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0048/ses-01/anat/sub-0048_ses-01_run-1_FLAIR.nii.gz",
+      "size": 685928,
+      "crc": 2326089553
+    },
+    "field_T": 0.064,
+    "source": "LUMC0048_lf_FLAIR",
+    "sha": "349aff45008d1e930d58bf5127a3f209704966254e57db5c53a17983f04d412f",
+    "voxel_size_mm": [
+      1.7000000476837158,
+      1.7000000476837158,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      106,
+      130,
+      40
+    ],
+    "affine": [
+      [
+        -1.7000000476837158,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.7000000476837158,
+        0.0,
+        -219.3000030517578
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -89.25000250339508,
+      -109.64999997615814,
+      -97.5
+    ],
+    "header_offset_mm": 171.7408962408998,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0048",
+    "protocol": "lr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0048/anat/sub-0048_acq-lowres_T1w.nii.gz",
+      "size": 801994,
+      "crc": 856272121
+    },
+    "field_T": 3.0,
+    "source": "LUMC0048_lr_T1",
+    "sha": "c1357e45dbc1d3fe4784f1e8f075eff2d074b57225e20e4d1f84992b31dee222",
+    "voxel_size_mm": [
+      1.3749999722435213,
+      1.3749999902698926,
+      5.000000350467565
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      31
+    ],
+    "affine": [
+      [
+        -1.371690034866333,
+        -0.09326633810997009,
+        0.0720663070678711,
+        112.96746063232422
+      ],
+      [
+        -0.09534868597984314,
+        1.3417333364486694,
+        -1.0367487668991089,
+        -66.18946075439453
+      ],
+      [
+        -4.4992082282035994e-10,
+        0.285793662071228,
+        4.890803813934326,
+        -38.96842575073242
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -2.4155764132738113,
+      17.346887454390526,
+      57.11422755717639
+    ],
+    "header_offset_mm": 59.739304508979544,
+    "forms_max_abs": 7.262907882844838e-05
+  },
+  {
+    "id": "LUMC0048",
+    "protocol": "lr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0048/anat/sub-0048_acq-lowres_T2w.nii.gz",
+      "size": 800385,
+      "crc": 32445909
+    },
+    "field_T": 3.0,
+    "source": "LUMC0048_lr_T2",
+    "sha": "7bc7596da4ea5b757af63bf61924176d5c3631e6280bf4369fdef415a6c63d22",
+    "voxel_size_mm": [
+      1.3749999722435213,
+      1.3749999902698926,
+      5.000000176475043
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      31
+    ],
+    "affine": [
+      [
+        -1.371690034866333,
+        -0.09326633810997009,
+        0.07206624001264572,
+        112.96746063232422
+      ],
+      [
+        -0.09534868597984314,
+        1.3417333364486694,
+        -1.036747932434082,
+        -66.1894760131836
+      ],
+      [
+        -4.4992082282035994e-10,
+        0.285793662071228,
+        4.890803813934326,
+        -38.968421936035156
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -2.415577419102192,
+      17.346884712576866,
+      57.11423137187366
+    ],
+    "header_offset_mm": 59.73930740056355,
+    "forms_max_abs": 6.189560740944844e-05
+  },
+  {
+    "id": "LUMC0048",
+    "protocol": "lr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0048/anat/sub-0048_acq-lowres_FLAIR.nii.gz",
+      "size": 707670,
+      "crc": 173076700
+    },
+    "field_T": 3.0,
+    "source": "LUMC0048_lr_FLAIR",
+    "sha": "1ee9b1cfe0eac9cd3066dd0196cee40b2f5066e505603533b2f31cc8368e4dea",
+    "voxel_size_mm": [
+      1.3749999722435213,
+      1.3749999902698926,
+      5.499999769537507
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      28
+    ],
+    "affine": [
+      [
+        -1.371690034866333,
+        -0.09326633810997009,
+        0.07927287369966507,
+        112.978271484375
+      ],
+      [
+        -0.09534868597984314,
+        1.3417333364486694,
+        -1.1404227018356323,
+        -66.34498596191406
+      ],
+      [
+        -4.4992082282035994e-10,
+        0.285793662071228,
+        5.379883766174316,
+        -38.23480224609375
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -2.415576372295618,
+      17.34688727557659,
+      57.11422469615344
+    ],
+    "header_offset_mm": 59.73930172009594,
+    "forms_max_abs": 6.809485390517345e-05
+  },
+  {
+    "id": "LUMC0048",
+    "protocol": "hr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0048/anat/sub-0048_acq-highres_T1w.nii.gz",
+      "size": 25966178,
+      "crc": 1734567141
+    },
+    "field_T": 3.0,
+    "source": "LUMC0048_hr_T1",
+    "sha": "a47d25e74530fdb959ba8b278f5c5426c39564e91b50de4dacae7c380469dfcb",
+    "voxel_size_mm": [
+      0.4910714144111746,
+      0.4910714161959604,
+      0.9999997711201184
+    ],
+    "header_unit": "mm",
+    "shape": [
+      448,
+      448,
+      156
+    ],
+    "affine": [
+      [
+        -0.4898892939090729,
+        -0.03330940753221512,
+        0.01441335678100586,
+        113.40229797363281
+      ],
+      [
+        -0.034053102135658264,
+        0.479190468788147,
+        -0.20734785497188568,
+        -66.07186126708984
+      ],
+      [
+        -1.6068600616758744e-10,
+        0.10206916183233261,
+        0.9781608581542969,
+        -41.505699157714844
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -2.4155766479671,
+      17.346881419420242,
+      57.114224982856186
+    ],
+    "header_offset_mm": 59.73930030485748,
+    "forms_max_abs": 1.1659796966415406e-05
+  },
+  {
+    "id": "LUMC0048",
+    "protocol": "hr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0048/anat/sub-0048_acq-highres_T2w.nii.gz",
+      "size": 35419167,
+      "crc": 3452184994
+    },
+    "field_T": 3.0,
+    "source": "LUMC0048_hr_T2",
+    "sha": "a90d05faa3da377abed7e0123d0700554e956922009de01dc8faeba73e66d7a7",
+    "voxel_size_mm": [
+      0.2182539718491885,
+      0.21825397132002008,
+      2.9999999267632886
+    ],
+    "header_unit": "mm",
+    "shape": [
+      1008,
+      1008,
+      50
+    ],
+    "affine": [
+      [
+        -0.21772858500480652,
+        -0.014804180711507797,
+        0.04323974624276161,
+        113.60529327392578
+      ],
+      [
+        -0.015134711749851704,
+        0.21297354996204376,
+        -0.6220487952232361,
+        -67.02477264404297
+      ],
+      [
+        -7.14160050541146e-11,
+        0.045364074409008026,
+        2.9344820976257324,
+        -37.62139892578125
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -2.4155804812908173,
+      17.34688691282645,
+      57.11422389502678
+    ],
+    "header_offset_mm": 59.739301014987035,
+    "forms_max_abs": 3.8423674189790036e-05
+  },
+  {
+    "id": "LUMC0048",
+    "protocol": "hr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0048/anat/sub-0048_acq-highres_FLAIR.nii.gz",
+      "size": 5538165,
+      "crc": 1914369383
+    },
+    "field_T": 3.0,
+    "source": "LUMC0048_hr_FLAIR",
+    "sha": "f4663ce289194d5cbe9f44457c42cd5a08635feaff3274e68e574e14b7325c69",
+    "voxel_size_mm": [
+      0.42968747646080974,
+      0.42968750422966323,
+      5.499999794255506
+    ],
+    "header_unit": "mm",
+    "shape": [
+      512,
+      512,
+      27
+    ],
+    "affine": [
+      [
+        -0.42865312099456787,
+        -0.029145730659365654,
+        0.07927287369966507,
+        113.521484375
+      ],
+      [
+        -0.02979646436870098,
+        0.4192916750907898,
+        -1.1404228210449219,
+        -67.34364318847656
+      ],
+      [
+        -1.4060025366191553e-10,
+        0.08931051939725876,
+        5.379883766174316,
+        -35.64310073852539
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -2.4155748644843698,
+      17.346886477433145,
+      57.11422589181697
+    ],
+    "header_offset_mm": 59.73930257048853,
+    "forms_max_abs": 6.809485390517345e-05
+  },
+  {
+    "id": "LUMC0064",
+    "protocol": "lf",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0064/ses-01/anat/sub-0064_ses-01_run-1_T1w.nii.gz",
+      "size": 2352002,
+      "crc": 4064855737
+    },
+    "field_T": 0.064,
+    "source": "LUMC0064_lf_T1",
+    "sha": "111c793264c02b6e832b1d6a358ebb544f2989fa6bbb3ceb401d162f3e918646",
+    "voxel_size_mm": [
+      0.8100000023841858,
+      0.800000011920929,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      224,
+      272,
+      40
+    ],
+    "affine": [
+      [
+        -0.8100000023841858,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        0.800000011920929,
+        0.0,
+        -216.8000030517578
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -90.31500026583672,
+      -108.40000143647194,
+      -97.5
+    ],
+    "header_offset_mm": 171.50396375724148,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0064",
+    "protocol": "lf",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0064/ses-01/anat/sub-0064_ses-01_run-1_T2w.nii.gz",
+      "size": 1914374,
+      "crc": 4080502255
+    },
+    "field_T": 0.064,
+    "source": "LUMC0064_lf_T2",
+    "sha": "4dda28073b13d38ecf88090f7b5628b6eed2e2f96f43994776292408f9650ad5",
+    "voxel_size_mm": [
+      0.800000011920929,
+      0.800000011920929,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      224,
+      276,
+      40
+    ],
+    "affine": [
+      [
+        -0.800000011920929,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        0.800000011920929,
+        0.0,
+        -220.0
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -89.20000132918358,
+      -109.99999836087227,
+      -97.5
+    ],
+    "header_offset_mm": 171.9386224107843,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0064",
+    "protocol": "lf",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0064/ses-01/anat/sub-0064_ses-01_run-1_FLAIR.nii.gz",
+      "size": 2255183,
+      "crc": 4055503756
+    },
+    "field_T": 0.064,
+    "source": "LUMC0064_lf_FLAIR",
+    "sha": "7c78f4e6a54050e62aa6485a4fc2639aba511806ae5895e733aa7f589e6cd177",
+    "voxel_size_mm": [
+      0.8500000238418579,
+      0.8500000238418579,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      212,
+      260,
+      40
+    ],
+    "affine": [
+      [
+        -0.8500000238418579,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        0.8500000238418579,
+        0.0,
+        -220.14999389648438
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -89.67500251531601,
+      -110.07499080896378,
+      -97.5
+    ],
+    "header_offset_mm": 172.2334452936345,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0064",
+    "protocol": "lr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0064/anat/sub-0064_acq-lowres_T1w.nii.gz",
+      "size": 904047,
+      "crc": 133865355
+    },
+    "field_T": 3.0,
+    "source": "LUMC0064_lr_T1",
+    "sha": "a831ce06a16036bdfd7c36125a23429a00b26cd3372b11e1464c62a5071543df",
+    "voxel_size_mm": [
+      1.375,
+      1.375,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      31
+    ],
+    "affine": [
+      [
+        -1.375,
+        -7.45413098143822e-20,
+        0.0,
+        113.82151794433594
+      ],
+      [
+        -7.45413098143822e-20,
+        1.375,
+        0.0,
+        -95.78544616699219
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -22.394775390625
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      4.5090179443359375,
+      13.527053833007812,
+      52.605224609375
+    ],
+    "header_offset_mm": 54.503413511689594,
+    "forms_max_abs": 7.45413098143822e-20
+  },
+  {
+    "id": "LUMC0064",
+    "protocol": "lr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0064/anat/sub-0064_acq-lowres_T2w.nii.gz",
+      "size": 838010,
+      "crc": 1787606614
+    },
+    "field_T": 3.0,
+    "source": "LUMC0064_lr_T2",
+    "sha": "3c9504856f8599122e925a65ccb29ec2e3f6e7d1872b602d0fdba7caea5e3c74",
+    "voxel_size_mm": [
+      1.375,
+      1.375,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      31
+    ],
+    "affine": [
+      [
+        -1.375,
+        -7.45413098143822e-20,
+        0.0,
+        113.82151794433594
+      ],
+      [
+        -7.45413098143822e-20,
+        1.375,
+        0.0,
+        -95.78544616699219
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -22.394775390625
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      4.5090179443359375,
+      13.527053833007812,
+      52.605224609375
+    ],
+    "header_offset_mm": 54.503413511689594,
+    "forms_max_abs": 7.45413098143822e-20
+  },
+  {
+    "id": "LUMC0064",
+    "protocol": "lr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0064/anat/sub-0064_acq-lowres_FLAIR.nii.gz",
+      "size": 764417,
+      "crc": 3460391985
+    },
+    "field_T": 3.0,
+    "source": "LUMC0064_lr_FLAIR",
+    "sha": "b58492ebe846bb9c1b2cce9fef26ba58afeaf3e0655cea56fa282342b7fd5598",
+    "voxel_size_mm": [
+      1.375,
+      1.375,
+      5.5
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      28
+    ],
+    "affine": [
+      [
+        -1.375,
+        -7.45413098143822e-20,
+        0.0,
+        113.82151794433594
+      ],
+      [
+        -7.45413098143822e-20,
+        1.375,
+        0.0,
+        -95.78544616699219
+      ],
+      [
+        0.0,
+        -0.0,
+        5.5,
+        -21.644775390625
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      4.5090179443359375,
+      13.527053833007812,
+      52.605224609375
+    ],
+    "header_offset_mm": 54.503413511689594,
+    "forms_max_abs": 7.45413098143822e-20
+  },
+  {
+    "id": "LUMC0064",
+    "protocol": "hr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0064/anat/sub-0064_acq-highres_T1w.nii.gz",
+      "size": 27544577,
+      "crc": 1140546124
+    },
+    "field_T": 3.0,
+    "source": "LUMC0064_hr_T1",
+    "sha": "148cda2cbb9850f30e665625548171e3e64b1018a373182832ad70951353f995",
+    "voxel_size_mm": [
+      0.4910714328289032,
+      0.4910714328289032,
+      1.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      448,
+      448,
+      156
+    ],
+    "affine": [
+      [
+        -0.4910714328289032,
+        -2.6621895208288546e-20,
+        0.0,
+        114.26348114013672
+      ],
+      [
+        -2.6621895208288546e-20,
+        0.4910714328289032,
+        0.0,
+        -96.2274169921875
+      ],
+      [
+        0.0,
+        -0.0,
+        1.0,
+        -24.894775390625
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      4.509015902876854,
+      13.527048245072365,
+      52.605224609375
+    ],
+    "header_offset_mm": 54.50341195594736,
+    "forms_max_abs": 2.6621895208288546e-20
+  },
+  {
+    "id": "LUMC0064",
+    "protocol": "hr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0064/anat/sub-0064_acq-highres_T2w.nii.gz",
+      "size": 39304375,
+      "crc": 3570901042
+    },
+    "field_T": 3.0,
+    "source": "LUMC0064_hr_T2",
+    "sha": "d617c744fc4837070818a8cd57a45005609ddd1bd75b9af4348ceeed9685127d",
+    "voxel_size_mm": [
+      0.2182539701461792,
+      0.2182539701461792,
+      3.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      1008,
+      1008,
+      50
+    ],
+    "affine": [
+      [
+        -0.2182539701461792,
+        -1.1831953515660861e-20,
+        0.0,
+        114.39989471435547
+      ],
+      [
+        -1.1831953515660861e-20,
+        0.2182539701461792,
+        0.0,
+        -96.36382293701172
+      ],
+      [
+        0.0,
+        -0.0,
+        3.0,
+        -20.894775390625
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      4.509020745754242,
+      13.527051031589508,
+      52.605224609375
+    ],
+    "header_offset_mm": 54.50341304817215,
+    "forms_max_abs": 1.1831953515660861e-20
+  },
+  {
+    "id": "LUMC0064",
+    "protocol": "hr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0064/anat/sub-0064_acq-highres_FLAIR.nii.gz",
+      "size": 6484060,
+      "crc": 3449661091
+    },
+    "field_T": 3.0,
+    "source": "LUMC0064_hr_FLAIR",
+    "sha": "ba2d7dc09e94dc4fe903415d84b95dc01cd7fd0f5557f89452288a5558396bf8",
+    "voxel_size_mm": [
+      0.4296875,
+      0.4296875,
+      5.5
+    ],
+    "header_unit": "mm",
+    "shape": [
+      512,
+      512,
+      27
+    ],
+    "affine": [
+      [
+        -0.4296875,
+        -2.3294158913097653e-20,
+        0.0,
+        114.29417419433594
+      ],
+      [
+        -2.3294158913097653e-20,
+        0.4296875,
+        0.0,
+        -96.25810241699219
+      ],
+      [
+        0.0,
+        -0.0,
+        5.5,
+        -18.894775390625
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      4.5090179443359375,
+      13.527053833007812,
+      52.605224609375
+    ],
+    "header_offset_mm": 54.503413511689594,
+    "forms_max_abs": 2.3294158913097653e-20
+  },
+  {
+    "id": "LUMC0066",
+    "protocol": "lf",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0066/ses-01/anat/sub-0066_ses-01_run-1_T1w.nii.gz",
+      "size": 697446,
+      "crc": 895741141
+    },
+    "field_T": 0.064,
+    "source": "LUMC0066_lf_T1",
+    "sha": "58c62288cb38e9b65c167b0421cd46259a09c2b2f5a3a9a438e299212f7feaf2",
+    "voxel_size_mm": [
+      1.600000023841858,
+      1.600000023841858,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      112,
+      136,
+      40
+    ],
+    "affine": [
+      [
+        -1.600000023841858,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.600000023841858,
+        0.0,
+        -216.0
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -88.80000132322311,
+      -107.99999839067459,
+      -97.5
+    ],
+    "header_offset_mm": 170.4572963747523,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0066",
+    "protocol": "lf",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0066/ses-01/anat/sub-0066_ses-01_run-1_T2w.nii.gz",
+      "size": 643360,
+      "crc": 2773911427
+    },
+    "field_T": 0.064,
+    "source": "LUMC0066_lf_T2",
+    "sha": "fe8d5858f44bf140754f4ee599114b66dde123d205a51ca6563d8f7ad7f3362f",
+    "voxel_size_mm": [
+      1.600000023841858,
+      1.600000023841858,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      112,
+      136,
+      40
+    ],
+    "affine": [
+      [
+        -1.600000023841858,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.600000023841858,
+        0.0,
+        -216.0
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -88.80000132322311,
+      -107.99999839067459,
+      -97.5
+    ],
+    "header_offset_mm": 170.4572963747523,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0066",
+    "protocol": "lf",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0066/ses-01/anat/sub-0066_ses-01_run-1_FLAIR.nii.gz",
+      "size": 626065,
+      "crc": 1383873428
+    },
+    "field_T": 0.064,
+    "source": "LUMC0066_lf_FLAIR",
+    "sha": "d86a2dcca26739cb018866f662e04a18496b7cfa30e41d4cd3b4b276dfb1f7a6",
+    "voxel_size_mm": [
+      1.7000000476837158,
+      1.7000000476837158,
+      5.0
+    ],
+    "header_unit": "mm",
+    "shape": [
+      106,
+      130,
+      40
+    ],
+    "affine": [
+      [
+        -1.7000000476837158,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.7000000476837158,
+        0.0,
+        -219.3000030517578
+      ],
+      [
+        0.0,
+        -0.0,
+        5.0,
+        -195.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -89.25000250339508,
+      -109.64999997615814,
+      -97.5
+    ],
+    "header_offset_mm": 171.7408962408998,
+    "forms_max_abs": 0.0
+  },
+  {
+    "id": "LUMC0066",
+    "protocol": "lr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0066/anat/sub-0066_acq-lowres_T1w.nii.gz",
+      "size": 773030,
+      "crc": 4190912480
+    },
+    "field_T": 3.0,
+    "source": "LUMC0066_lr_T1",
+    "sha": "a089f195c787dcfed5ba7e259a68b4ca1abd1d4a3728535ba64e15e927790913",
+    "voxel_size_mm": [
+      1.3750000228286954,
+      1.375,
+      5.000000083013515
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      31
+    ],
+    "affine": [
+      [
+        -1.375,
+        -7.45413098143822e-20,
+        -0.0009111175313591957,
+        109.32616424560547
+      ],
+      [
+        -7.45413098143822e-20,
+        1.375,
+        0.0,
+        -84.26239776611328
+      ],
+      [
+        -0.000250557204708457,
+        -1.358317189050352e-23,
+        5.0,
+        -22.87586784362793
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -2.5173649191856384e-06,
+      25.05010223388672,
+      52.10421285859775
+    ],
+    "header_offset_mm": 57.81311805760216,
+    "forms_max_abs": 0.0009111175313591957
+  },
+  {
+    "id": "LUMC0066",
+    "protocol": "lr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0066/anat/sub-0066_acq-lowres_T2w.nii.gz",
+      "size": 771802,
+      "crc": 2962145731
+    },
+    "field_T": 3.0,
+    "source": "LUMC0066_lr_T2",
+    "sha": "c3d6496ab478faa83006aa692aa3f6251f332c9c1a4ff4dcb804fa0b3fa142bd",
+    "voxel_size_mm": [
+      1.3750000228286954,
+      1.375,
+      5.000000083013441
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      31
+    ],
+    "affine": [
+      [
+        -1.375,
+        -7.45413098143822e-20,
+        -0.0009111171239055693,
+        109.32616424560547
+      ],
+      [
+        -7.45413098143822e-20,
+        1.375,
+        0.0,
+        -84.26239776611328
+      ],
+      [
+        -0.000250557204708457,
+        -1.358317189050352e-23,
+        5.0,
+        -22.875865936279297
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -2.5112531147897243e-06,
+      25.05010223388672,
+      52.10421476594638
+    ],
+    "header_offset_mm": 57.81311977660475,
+    "forms_max_abs": 0.0009111171239055693
+  },
+  {
+    "id": "LUMC0066",
+    "protocol": "lr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0066/anat/sub-0066_acq-lowres_FLAIR.nii.gz",
+      "size": 678223,
+      "crc": 365163216
+    },
+    "field_T": 3.0,
+    "source": "LUMC0066_lr_FLAIR",
+    "sha": "e6b7da55dcd94345dccbdc89ebcb75d212bffee86685ae53660ef4c14d9a4d74",
+    "voxel_size_mm": [
+      1.3750000228286954,
+      1.375,
+      5.5000000913147815
+    ],
+    "header_unit": "mm",
+    "shape": [
+      160,
+      160,
+      28
+    ],
+    "affine": [
+      [
+        -1.375,
+        -7.45413098143822e-20,
+        -0.001002228818833828,
+        109.3260269165039
+      ],
+      [
+        -7.45413098143822e-20,
+        1.375,
+        0.0,
+        -84.26239776611328
+      ],
+      [
+        -0.000250557204708457,
+        -1.358317189050352e-23,
+        5.5,
+        -22.125865936279297
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -3.1725503504276276e-06,
+      25.05010223388672,
+      52.10421476594638
+    ],
+    "header_offset_mm": 57.813119776604786,
+    "forms_max_abs": 0.001002228818833828
+  },
+  {
+    "id": "LUMC0066",
+    "protocol": "hr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0066/anat/sub-0066_acq-highres_T1w.nii.gz",
+      "size": 25257895,
+      "crc": 1222467689
+    },
+    "field_T": 3.0,
+    "source": "LUMC0066_hr_T1",
+    "sha": "62a8c5555d89d95c6482d56bd8f20ed6fcad05100b7c773c26cb4236c69396b7",
+    "voxel_size_mm": [
+      0.491071440982009,
+      0.4910714328289032,
+      1.000000016602703
+    ],
+    "header_unit": "mm",
+    "shape": [
+      448,
+      448,
+      156
+    ],
+    "affine": [
+      [
+        -0.4910714328289032,
+        -2.6621895208288546e-20,
+        -0.00018222350627183914,
+        109.76858520507812
+      ],
+      [
+        -2.6621895208288546e-20,
+        0.4910714328289032,
+        0.0,
+        -84.70436096191406
+      ],
+      [
+        -8.94847180461511e-05,
+        -4.851132479953726e-24,
+        1.0,
+        -25.375782012939453
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -2.353917807340622e-06,
+      25.050104275345802,
+      52.10421815257723
+    ],
+    "header_offset_mm": 57.81312371336686,
+    "forms_max_abs": 0.00018222350627183914
+  },
+  {
+    "id": "LUMC0066",
+    "protocol": "hr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0066/anat/sub-0066_acq-highres_T2w.nii.gz",
+      "size": 35205695,
+      "crc": 199987548
+    },
+    "field_T": 3.0,
+    "source": "LUMC0066_hr_T2",
+    "sha": "d014f7c13124494b61b3074d7d492afcfc254926225baf66c6836f944ff1c028",
+    "voxel_size_mm": [
+      0.21825397376978156,
+      0.2182539701461792,
+      3.000000049808056
+    ],
+    "header_unit": "mm",
+    "shape": [
+      1008,
+      1008,
+      50
+    ],
+    "affine": [
+      [
+        -0.2182539701461792,
+        -1.1831953515660861e-20,
+        -0.0005466702277772129,
+        109.90426635742188
+      ],
+      [
+        -1.1831953515660861e-20,
+        0.2182539701461792,
+        0.0,
+        -84.84076690673828
+      ],
+      [
+        -3.9770984585629776e-05,
+        -2.1560590114562514e-24,
+        3.0,
+        -21.37575912475586
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      -1.0317598935216665e-06,
+      25.050107061862946,
+      52.104216184505276
+    ],
+    "header_offset_mm": 57.81312314701964,
+    "forms_max_abs": 0.0005466702277772129
+  },
+  {
+    "id": "LUMC0066",
+    "protocol": "hr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0066/anat/sub-0066_acq-highres_FLAIR.nii.gz",
+      "size": 5645590,
+      "crc": 3737604722
+    },
+    "field_T": 3.0,
+    "source": "LUMC0066_hr_FLAIR",
+    "sha": "bc1613d3bddbd08c00741cadb1d3f7a8b78a583e2f31f144083593c8d1677153",
+    "voxel_size_mm": [
+      0.4296875071339673,
+      0.4296875,
+      5.5000000913147815
+    ],
+    "header_unit": "mm",
+    "shape": [
+      512,
+      512,
+      27
+    ],
+    "affine": [
+      [
+        -0.4296875,
+        -2.3294158913097653e-20,
+        -0.001002228818833828,
+        109.79818725585938
+      ],
+      [
+        -2.3294158913097653e-20,
+        0.4296875,
+        0.0,
+        -84.73505401611328
+      ],
+      [
+        -7.829912647139281e-05,
+        -4.2447410185671235e-24,
+        5.5,
+        -19.375778198242188
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sform": 2,
+    "qform": 0,
+    "orientation": "LAS",
+    "header_midpoint": [
+      2.0312145352363586e-06,
+      25.05010223388672,
+      52.10421637494437
+    ],
+    "header_offset_mm": 57.81312122671809,
+    "forms_max_abs": 0.001002228818833828
+  }
+]

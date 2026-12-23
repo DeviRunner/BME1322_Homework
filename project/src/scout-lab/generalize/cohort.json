@@ -1,0 +1,3922 @@
+{
+  "records": [
+    {
+      "id": "sub-C001",
+      "site": "SNSX",
+      "split": "train",
+      "sha": "4569c5e45fa61362ebde1e214fee1e5385978000d298c8da82f99f10e4b23688",
+      "shape": [
+        224,
+        342,
+        342
+      ],
+      "spacing": [
+        0.7,
+        0.70175,
+        0.70175
+      ],
+      "origin_vox": [
+        111.501,
+        148.263,
+        196.913
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "sub-C002",
+      "site": "SNSX",
+      "split": "train",
+      "sha": "8b8e998cd0a657f9c37d6c733c83f4773a7e357c9c0219df38f8c18f52d86de4",
+      "shape": [
+        224,
+        342,
+        342
+      ],
+      "spacing": [
+        0.7,
+        0.70175,
+        0.70175
+      ],
+      "origin_vox": [
+        111.501,
+        177.246,
+        214.51
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "sub-C003",
+      "site": "SNSX",
+      "split": "train",
+      "sha": "5346c9b05f493a76b719fed6138033ab2ccdb2e89686a43fd9f31d8432bb8adf",
+      "shape": [
+        224,
+        342,
+        342
+      ],
+      "spacing": [
+        0.7,
+        0.70175,
+        0.70175
+      ],
+      "origin_vox": [
+        105.273,
+        174.14,
+        192.772
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "sub-C004",
+      "site": "SNSX",
+      "split": "train",
+      "sha": "20db7259082f7702af91fcf2670a7e7d2a68deae744c8d3bc5620cfe2af126dd",
+      "shape": [
+        224,
+        342,
+        342
+      ],
+      "spacing": [
+        0.7,
+        0.70175,
+        0.70175
+      ],
+      "origin_vox": [
+        111.501,
+        175.176,
+        211.404
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "sub-C005",
+      "site": "SNSX",
+      "split": "train",
+      "sha": "51923617cb44bafeb09e5decb3a9b92d7a79d8942510b2a8d10a4c94a627f001",
+      "shape": [
+        224,
+        342,
+        342
+      ],
+      "spacing": [
+        0.7,
+        0.70175,
+        0.70175
+      ],
+      "origin_vox": [
+        111.501,
+        170.0,
+        198.983
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "sub-C006",
+      "site": "SNSX",
+      "split": "train",
+      "sha": "f3879c970cbe10d95c63d1d5d45fe8eda46dd805c4fc462525ef02c82d17bbba",
+      "shape": [
+        224,
+        342,
+        342
+      ],
+      "spacing": [
+        0.7,
+        0.70175,
+        0.70175
+      ],
+      "origin_vox": [
+        111.501,
+        156.544,
+        188.632
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "sub-C007",
+      "site": "SNSX",
+      "split": "train",
+      "sha": "c029a22ae814b6bf6b4d88efb8b033bc56a89e0a7d5c5caf208753603b2f459c",
+      "shape": [
+        224,
+        342,
+        342
+      ],
+      "spacing": [
+        0.7,
+        0.70175,
+        0.70175
+      ],
+      "origin_vox": [
+        96.972,
+        161.719,
+        232.107
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "sub-C008",
+      "site": "SNSX",
+      "split": "train",
+      "sha": "d43356b35352dc92e89c14b9536135b6424e731744ac5219956404631900101f",
+      "shape": [
+        224,
+        342,
+        342
+      ],
+      "spacing": [
+        0.7,
+        0.70175,
+        0.70175
+      ],
+      "origin_vox": [
+        108.388,
+        166.895,
+        202.088
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "sub-C009",
+      "site": "SNSX",
+      "split": "train",
+      "sha": "0bffa140e454ed0d4bf3ec8c7a52b2a2d4d332784c91b1446852f7e81877a86b",
+      "shape": [
+        224,
+        342,
+        342
+      ],
+      "spacing": [
+        0.7,
+        0.70175,
+        0.70175
+      ],
+      "origin_vox": [
+        111.501,
+        168.965,
+        195.878
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "sub-C010",
+      "site": "SNSX",
+      "split": "train",
+      "sha": "f078a3dd9aa1e5d34d5e10a82e740cc11b346a239c1f854ef731399eae467e05",
+      "shape": [
+        224,
+        342,
+        342
+      ],
+      "spacing": [
+        0.7,
+        0.70175,
+        0.70175
+      ],
+      "origin_vox": [
+        109.424,
+        178.281,
+        217.615
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "sub-C011",
+      "site": "SNSX",
+      "split": "train",
+      "sha": "1db74244c7dde7a1018820383917d13b50e794165d278430d57bb01299a52560",
+      "shape": [
+        224,
+        342,
+        342
+      ],
+      "spacing": [
+        0.7,
+        0.70175,
+        0.70175
+      ],
+      "origin_vox": [
+        109.424,
+        175.176,
+        206.229
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "sub-C012",
+      "site": "SNSX",
+      "split": "train",
+      "sha": "9411bddd0ea5a393c4b14e74f18e9a9d5c49b5acaf6ef2d064d3b1ab1a4ba5ae",
+      "shape": [
+        224,
+        342,
+        342
+      ],
+      "spacing": [
+        0.7,
+        0.70175,
+        0.70175
+      ],
+      "origin_vox": [
+        111.501,
+        172.07,
+        207.264
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "IXI014",
+      "site": "HH",
+      "split": "train",
+      "sha": "670a2e8b66a6190245a7ac46d10a717f686dd54ad91189b41f26465160af68f7",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        143.154,
+        110.41,
+        74.585
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI015",
+      "site": "HH",
+      "split": "train",
+      "sha": "8b81b5bae85a26d3ac073c6d5c13a2d0980abcba0cf7fd5cbded4f425cd9fc95",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        150.175,
+        109.251,
+        73.549
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI016",
+      "site": "Guys",
+      "split": "train",
+      "sha": "f017dd7473c854e8d079005ca312576daee71d580e142edfab59d0ce978499b0",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        126.881,
+        122.98,
+        73.461
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI017",
+      "site": "Guys",
+      "split": "train",
+      "sha": "ae112398a6689cd3602ac35a01e225b67e69cda6d160882a748fb67193e9f9f0",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        131.1,
+        108.325,
+        75.669
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI023",
+      "site": "Guys",
+      "split": "train",
+      "sha": "7a328752ea949d48b9b2b7b4ab295d89399e100d7eabaab162ee67522edbe4cc",
+      "shape": [
+        256,
+        256,
+        130
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        108.243,
+        119.746,
+        67.277
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI024",
+      "site": "Guys",
+      "split": "train",
+      "sha": "15e27b86352b23cdd42ed44ddfaab670b04d364e5931d7e89ca45da2a491d8f7",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        121.979,
+        120.58,
+        75.699
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI025",
+      "site": "Guys",
+      "split": "train",
+      "sha": "1f968a8e6b878ed208296d71aca40fb17dfe8a6f81d28714fcf7762eb3f08352",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        135.931,
+        134.277,
+        76.674
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI027",
+      "site": "Guys",
+      "split": "train",
+      "sha": "2f423d1e80ad0d6facc3252decc3d1079e6765b15a2efa285d355149e6de074d",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        134.471,
+        115.761,
+        73.995
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI028",
+      "site": "Guys",
+      "split": "train",
+      "sha": "772c0d61f906b5b36a4db93266330ad5e7c8361219f3d9ecf72b52a884ffc1e5",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        128.245,
+        150.987,
+        75.216
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI029",
+      "site": "Guys",
+      "split": "train",
+      "sha": "9e18c6fc1b81809e03c5b99667d6e5efb51bbfe92d120f169e7611794ad61025",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        121.848,
+        131.079,
+        72.56
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI030",
+      "site": "Guys",
+      "split": "train",
+      "sha": "31299be641536a406397ba5a00e1d3c4a70f1abb0b8faf8b83df09ff3be44b7e",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        134.336,
+        118.905,
+        75.723
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI031",
+      "site": "Guys",
+      "split": "train",
+      "sha": "17e653067ad5739bf792001a789147f5e9bafd41387ada0d3690da75f70a4921",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        128.61,
+        151.472,
+        74.003
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI034",
+      "site": "HH",
+      "split": "train",
+      "sha": "87d7ca4b2cb9cb0db880489ecbd157a0bbdd565342ef274fb516fb1eb6c2bd8a",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        145.771,
+        119.342,
+        78.474
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI035",
+      "site": "IOP",
+      "split": "train",
+      "sha": "236774b489f34e9fe21c419e44e754a8b708585c5b67d844574b52d633ca52c8",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.9375,
+        0.93751,
+        1.2
+      ],
+      "origin_vox": [
+        161.952,
+        127.519,
+        73.348
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI036",
+      "site": "Guys",
+      "split": "train",
+      "sha": "62878665026606f3ea16940fde51e9c012fc94de4f1874e369f6ef46d93bd884",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        125.133,
+        122.072,
+        75.081
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI037",
+      "site": "Guys",
+      "split": "train",
+      "sha": "9404e2d8f8ef4d72ccc2c1de76512acefcce45902c9f9a8b445be67d2d4456c8",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        122.165,
+        119.788,
+        75.576
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI038",
+      "site": "Guys",
+      "split": "train",
+      "sha": "765277b6105e56567401c458fba51fdf3b0f7e5ff489655c24709ca211398f50",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        133.101,
+        129.083,
+        76.389
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI039",
+      "site": "HH",
+      "split": "train",
+      "sha": "de389dd210fe80f5f7904a4a8c2f95921f1f4590fb7dacd5b2d7e776c7bc9770",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        151.946,
+        108.814,
+        75.284
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI042",
+      "site": "Guys",
+      "split": "train",
+      "sha": "d25207528b8602172a7e8ff926313d20acfb9d96687cb594c42e5d4817d71d1b",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        129.697,
+        115.402,
+        74.975
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI044",
+      "site": "Guys",
+      "split": "train",
+      "sha": "5a050cc3cdbcaa5d46a6b52a3120b1cf0b37ccd9f2217ec869c36f7e86c68399",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        133.607,
+        127.632,
+        75.607
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI045",
+      "site": "Guys",
+      "split": "train",
+      "sha": "1c6c3213c77c1393645dd460f2599c2060db6c34caf8bdf0981953207af66e4d",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        129.943,
+        120.657,
+        78.292
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI046",
+      "site": "Guys",
+      "split": "train",
+      "sha": "7c9e593cb4063b09cc7f9ca0bf3102ba4d3203e128a75efa03a2dd2b3f24a0d6",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        117.246,
+        128.559,
+        73.705
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI049",
+      "site": "HH",
+      "split": "train",
+      "sha": "44c023be37b6e20fe3c1fb9ad3563b2b59fc1d804a6fa33c166dcd04cc26caef",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        148.414,
+        114.686,
+        73.9
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI050",
+      "site": "Guys",
+      "split": "train",
+      "sha": "a363425473d173d3de065935f93d3fcb43b3a493365d3a9d541b4d8991bde330",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        126.542,
+        123.44,
+        76.308
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI052",
+      "site": "HH",
+      "split": "train",
+      "sha": "68d2bc2b112a332cdc710601b44c279507e997a1cfbd30853004eaa357ba15cc",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        144.708,
+        117.181,
+        70.345
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI054",
+      "site": "Guys",
+      "split": "train",
+      "sha": "7c4055f6cc68dedfcc2321ecb38838e7e9c2933d39a2642e4e4f9fae8817593c",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        126.028,
+        129.811,
+        74.445
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI058",
+      "site": "Guys",
+      "split": "train",
+      "sha": "67ed02e52c0e8e5c75c9337729f9e7630313fea6690d1f988a10eea42caea10f",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        143.662,
+        117.564,
+        74.983
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI059",
+      "site": "HH",
+      "split": "train",
+      "sha": "73b523e4690223daa42366ea69f207a10d2a5b3fbd7340ec86a3c25b54531715",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        153.842,
+        115.693,
+        75.936
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI061",
+      "site": "Guys",
+      "split": "train",
+      "sha": "723835143beb6ec2010c0e51d50e7119e2119bcf1d87c77c445e3aef03818f9f",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        120.273,
+        133.624,
+        75.283
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI062",
+      "site": "Guys",
+      "split": "train",
+      "sha": "ffb59c5a37adfbd2a4d2c19bf8c39c2b1cae4aa00468d09170410e2f1b44f6ff",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        131.332,
+        132.2,
+        75.763
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI063",
+      "site": "Guys",
+      "split": "train",
+      "sha": "9473a4b86945ae9b3265a0aefae24019ef356ccc015f1c923f47c054cc61841f",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        138.352,
+        125.078,
+        73.792
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI064",
+      "site": "Guys",
+      "split": "train",
+      "sha": "08818a81a02c78f11d3589356350e9724c993be26967db860ca6cc4b14588b95",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        123.419,
+        122.107,
+        73.407
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI067",
+      "site": "HH",
+      "split": "train",
+      "sha": "21ca86517d3435eb75f835756bfe899a9381626dd262d1d04bc28c98d9f6e2e1",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        147.98,
+        117.891,
+        73.744
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI072",
+      "site": "HH",
+      "split": "train",
+      "sha": "50f250c9016b4fc11f4704492fe68510df1d280990bd9f41fbe4524a23e5c707",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        150.178,
+        127.379,
+        73.677
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI080",
+      "site": "HH",
+      "split": "train",
+      "sha": "2baad7e0b1700699c5b11495f9c4c9b8918cb90ba63c42daa7a507e1cd398d27",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        141.931,
+        135.507,
+        73.863
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI083",
+      "site": "HH",
+      "split": "train",
+      "sha": "e0e6e459bb44649677a559a8ee209158bd4e0f6d05f0724bf74fbca87a5af2f9",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        150.932,
+        110.763,
+        73.151
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI092",
+      "site": "HH",
+      "split": "train",
+      "sha": "d1d93deaa315566f3f72714b2997148b3ff0c24bee01d8f6e381f30214b3c3ab",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        144.718,
+        117.836,
+        76.158
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI094",
+      "site": "HH",
+      "split": "train",
+      "sha": "3d7636406266cb5ac00088dcc2626790d32d7acad8843ca139307ccafab8b040",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        149.333,
+        115.848,
+        74.5
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI095",
+      "site": "HH",
+      "split": "train",
+      "sha": "7a5f3ac2a00ac8fefda357d94db3da578b42687a12f8722c7b1252b5a8ebc58a",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        140.396,
+        113.693,
+        77.289
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI096",
+      "site": "HH",
+      "split": "train",
+      "sha": "1fea1c2955bb2e2e6b70a4ee4f0b960dc0fa3e46f6b0b9351bf7c6188d651e74",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        147.798,
+        116.321,
+        71.925
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI097",
+      "site": "HH",
+      "split": "train",
+      "sha": "6adce22b5df4f618c6b68e5f3286fa4d7d48fe462fe5f29e66d0be1f71d4e5ac",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        148.448,
+        121.936,
+        73.455
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI104",
+      "site": "HH",
+      "split": "train",
+      "sha": "fa5b5b1d9b7ba02a3487575926f1e22b2a6d1c2935dea0fb6fa7abe206d3f0e8",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        138.652,
+        128.478,
+        71.689
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI105",
+      "site": "HH",
+      "split": "train",
+      "sha": "f0bfe42ce0256d1c2849edb023413ddb0ca1df0d9645058b13efa3a409213f85",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        139.798,
+        124.331,
+        71.864
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI126",
+      "site": "HH",
+      "split": "train",
+      "sha": "a7d09bb5f8c9d4345f21e04e0596e97735ce7377332e023c143c41d8f032919a",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        149.134,
+        118.221,
+        70.826
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI127",
+      "site": "HH",
+      "split": "train",
+      "sha": "e4aa88a41eb6f0fd1aaa90235f206534ce0b604f7204357e7cd344a7b8091a26",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        145.103,
+        130.673,
+        73.684
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI128",
+      "site": "HH",
+      "split": "train",
+      "sha": "321ae815beda67c8162d5778e1e012af49a4e0d029ade1be9b6d0f61362cb003",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        145.931,
+        133.702,
+        73.016
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI132",
+      "site": "HH",
+      "split": "train",
+      "sha": "0a858e403df6d318597fd21f071455404766edefee70be43bd6e1fdf6c5ab3b9",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        146.632,
+        110.857,
+        73.376
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI136",
+      "site": "HH",
+      "split": "train",
+      "sha": "c3977d3afbb9498c8ffd2ad75770fdc0bfae1e9bbd8113dbf6dde8032f496056",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        149.568,
+        115.327,
+        71.916
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI137",
+      "site": "HH",
+      "split": "train",
+      "sha": "99d7c08748675db779f870192ba3c728e74ea2ce1d6aaf5dd0b0f78ab4b70ef9",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        144.313,
+        125.612,
+        70.607
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI230",
+      "site": "IOP",
+      "split": "train",
+      "sha": "638c71c63cc4428ebaf1193b12c46524d1717259449e1e646b51abef336fd481",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        143.288,
+        103.1,
+        71.356
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI232",
+      "site": "IOP",
+      "split": "train",
+      "sha": "c2250bf42581e6703cff0d6853012bf88b291950d154181b408eb2569854aa6c",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.93749,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        148.86,
+        146.83,
+        73.33
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI234",
+      "site": "IOP",
+      "split": "train",
+      "sha": "6f6a0c1eb63ca873ce0c0bed5233b43a3780c5c146d01b57a7bfb93998710af0",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.9375,
+        0.93751,
+        1.2
+      ],
+      "origin_vox": [
+        154.529,
+        127.477,
+        71.344
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI238",
+      "site": "IOP",
+      "split": "train",
+      "sha": "f0931b0b8b8c4107895ffa801a41a22eaaff1155d5d9091d491d649f8e1ea6ce",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.9375,
+        0.93751,
+        1.2
+      ],
+      "origin_vox": [
+        149.493,
+        127.457,
+        72.635
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI290",
+      "site": "IOP",
+      "split": "train",
+      "sha": "86d7e2c6d2f61bbe8cf9eb41eec71211f9f7eaf1ad4ee53f89b277169bb3f314",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        141.965,
+        127.482,
+        71.525
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI291",
+      "site": "IOP",
+      "split": "train",
+      "sha": "a8a26368c0b63aaccd9f1d36b96a0182668a53dea0177475a87f67516e6ed489",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.93751,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        153.827,
+        114.345,
+        73.077
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI292",
+      "site": "IOP",
+      "split": "train",
+      "sha": "8e3030777dfcbce7aeb85c1b4b6a1329cedeeaed366b4b425d8b16e82d8e7774",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.93749,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        156.327,
+        127.493,
+        71.525
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI293",
+      "site": "IOP",
+      "split": "train",
+      "sha": "c293f5cacccf28760afff79d85ff7d71439e2d49d5e5db478656b94dc8bfe354",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.93749,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        156.326,
+        74.463,
+        74.592
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI294",
+      "site": "IOP",
+      "split": "train",
+      "sha": "f58b91b46cc1170a6be9a0745d737113d69b84ab241b0a8c89ab1e6aec13be14",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.93751,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        148.832,
+        121.258,
+        72.342
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI305",
+      "site": "IOP",
+      "split": "train",
+      "sha": "c0c6363c462d71b7fd91135926561bb0c64035ccafd13bb45c177649845f6d97",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        151.955,
+        94.484,
+        75.123
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI307",
+      "site": "IOP",
+      "split": "train",
+      "sha": "0f218b41e4d2a54b7b0dd4c5a3904455e48465ad00f2ff83df00276454f53dc0",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.93749,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        156.327,
+        108.08,
+        71.735
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI309",
+      "site": "IOP",
+      "split": "train",
+      "sha": "02dccb5aa7fe030f44060160c2654111d6da19d034c8b8f23c16319bdf0bd791",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.93751,
+        0.93751,
+        1.2
+      ],
+      "origin_vox": [
+        163.273,
+        90.69,
+        72.538
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI314",
+      "site": "IOP",
+      "split": "train",
+      "sha": "b3e80fb291660f732bd636f43852ddb409c86929c63a935928de9bd13bb2c930",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.93749,
+        0.93749,
+        1.2
+      ],
+      "origin_vox": [
+        153.766,
+        136.926,
+        70.958
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI315",
+      "site": "IOP",
+      "split": "train",
+      "sha": "1f7ed4a239b63fcb90896b90cb2892ed68ae91a633473c8e43778f669abf3bee",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.93749,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        151.956,
+        126.873,
+        72.019
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI331",
+      "site": "IOP",
+      "split": "train",
+      "sha": "8ecc7ddd5716449f0456863f1c98e403a1569a9d3aeac60bea69b799f607d163",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.93751,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        142.672,
+        120.653,
+        70.896
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI372",
+      "site": "IOP",
+      "split": "train",
+      "sha": "20d36271eec0ccef06f21bf952f51d38f2f4ea5d051f145edc96ee358ab69319",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.93749,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        148.835,
+        125.02,
+        73.038
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI373",
+      "site": "IOP",
+      "split": "train",
+      "sha": "49006fd72bb70ce15326d6e773811e793cc046a446765ce069608c28e6f6b165",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.9375,
+        0.93749,
+        1.2
+      ],
+      "origin_vox": [
+        141.334,
+        96.906,
+        72.07
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI378",
+      "site": "IOP",
+      "split": "train",
+      "sha": "fcee779615dc2b08ee0ed32f24da577d11d9973daefdd1b6a8e34b2427ea2f0d",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        148.833,
+        114.459,
+        76.074
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI382",
+      "site": "IOP",
+      "split": "train",
+      "sha": "07e73b44439a25420c1fda6777bcc6cb4a823f937948fdeb29c9c2f44942368e",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        166.968,
+        127.481,
+        71.624
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI395",
+      "site": "IOP",
+      "split": "train",
+      "sha": "fd8c4b09d9d44a7b1c278c5ba1a6bbb5e6ee5af2601f7b7ee8e343b2a6ccd866",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        166.941,
+        110.02,
+        72.713
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI424",
+      "site": "IOP",
+      "split": "train",
+      "sha": "fe8e95b556fdb92340ed8d63b8c1193edff4865d5dc58194ee3197751ddf41be",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.93749,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        165.069,
+        127.48,
+        72.013
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI426",
+      "site": "IOP",
+      "split": "train",
+      "sha": "06d1668816b7fb68dd14b32639bede5200d331409376c45b2e402904a7d57399",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.93749,
+        0.93751,
+        1.2
+      ],
+      "origin_vox": [
+        168.802,
+        127.489,
+        71.584
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI430",
+      "site": "IOP",
+      "split": "train",
+      "sha": "e5a8d6035fd74b242a265aab3bce23348460fe7acc6930a90bf82b7ca2672f9d",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.9375,
+        0.93749,
+        1.2
+      ],
+      "origin_vox": [
+        161.997,
+        127.536,
+        74.431
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI012",
+      "site": "HH",
+      "split": "valid",
+      "sha": "073461dcd7bdec3324c5624bade7f31e75d580c67d22cb24f2de4f1389800c0e",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        149.13,
+        119.807,
+        75.587
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI020",
+      "site": "Guys",
+      "split": "valid",
+      "sha": "78960a0b46e79b3f47774e7c64da6758a583eac08bc6ae700142d7e113320b57",
+      "shape": [
+        256,
+        256,
+        140
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        117.395,
+        124.21,
+        66.929
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI026",
+      "site": "Guys",
+      "split": "valid",
+      "sha": "b4db60a034ed1c499e1296a35defec0cedbc48403921b5e195cb91bcad90c100",
+      "shape": [
+        256,
+        256,
+        130
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        122.418,
+        122.574,
+        66.322
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI040",
+      "site": "Guys",
+      "split": "valid",
+      "sha": "9dbb0cbd3fed2dd7bf7f61b4f53a1156116b839d276b6864a614aae0cbae545b",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        123.167,
+        130.594,
+        75.573
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI043",
+      "site": "Guys",
+      "split": "valid",
+      "sha": "d0480042bed3ea584f45afed3fc03bf74cba8ea82968681275d91f13258dd049",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        120.697,
+        116.207,
+        79.213
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI048",
+      "site": "HH",
+      "split": "valid",
+      "sha": "235e5689ae2b0c2ee81450114528d0f747e0a015bb28c8654d0ba1f9e3120aab",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        150.086,
+        121.036,
+        69.833
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI053",
+      "site": "Guys",
+      "split": "valid",
+      "sha": "9a017ab36b48ccfefe3fe04bda2f282964920ef559fbff7b6ddd713665a5b0b8",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        140.858,
+        118.948,
+        71.572
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI060",
+      "site": "Guys",
+      "split": "valid",
+      "sha": "aa66231e26335a1a4a1d1deca49d67f37b2f12b7e44b05eb39d69de178ed5d1b",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        134.437,
+        128.779,
+        76.382
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI079",
+      "site": "HH",
+      "split": "valid",
+      "sha": "4f5f8bf1f2efddcb7796d6caa3693099d684c28c2553a7303f8547ee1b881630",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        137.911,
+        111.861,
+        75.337
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI093",
+      "site": "HH",
+      "split": "valid",
+      "sha": "96c8fb24bd07b89fb093b6aa85e9be368da045c85f10d012aa004e7b6e734a5e",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        151.568,
+        117.0,
+        75.559
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI102",
+      "site": "HH",
+      "split": "valid",
+      "sha": "0547eaf1a5fb609aa9c29fda1b42d5b983bd0f9e749864c4ea3bf6f984c1df40",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        145.549,
+        118.993,
+        74.839
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI131",
+      "site": "HH",
+      "split": "valid",
+      "sha": "77b7fb87c9cb064aeda01c85cb6e36c3a8709264b6b7e50928620e42230b0f66",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        145.12,
+        120.84,
+        75.967
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI231",
+      "site": "IOP",
+      "split": "valid",
+      "sha": "d0a23bd48f40c9879ceacfddac625a67ac43bf308924fb234787e237604476a0",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.93749,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        148.835,
+        152.112,
+        76.63
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI303",
+      "site": "IOP",
+      "split": "valid",
+      "sha": "184cc2b563bc7446540f7dceee79d0b42588a29a47b33ea337f24455ce545c10",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.93751,
+        0.93749,
+        1.2
+      ],
+      "origin_vox": [
+        145.593,
+        107.895,
+        71.696
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI306",
+      "site": "IOP",
+      "split": "valid",
+      "sha": "92d560c231d8f4c7a6b8046af52a36d87c2d649fc5b25ff63fb69044d95aa96a",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.93751,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        148.832,
+        115.619,
+        72.624
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI322",
+      "site": "IOP",
+      "split": "valid",
+      "sha": "5f6bd852a540825e5854440cb7eaaa07d1ccd88f4247fafadd85737c13f1056d",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        166.317,
+        127.52,
+        73.469
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI371",
+      "site": "IOP",
+      "split": "valid",
+      "sha": "8fd49a173d1f5c042980c08374e29a412fead6d5675e494a5276e8ba00b0729b",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        155.102,
+        119.389,
+        72.083
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI423",
+      "site": "IOP",
+      "split": "valid",
+      "sha": "d9d74c3c212557558416727c68c3bd12c9bc7dfc95efc14e4f0f340ef58704fd",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.93749,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        162.57,
+        116.298,
+        73.701
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI002",
+      "site": "Guys",
+      "split": "test",
+      "sha": "71c5d110a352f943c96e08f75f5087066b608da6f8d203eb15d8d596d1f80f47",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        138.092,
+        103.356,
+        73.867
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI013",
+      "site": "HH",
+      "split": "test",
+      "sha": "eda65d2111c9f3a7e2a766471bb29cc442b668d2101489871ef3f3ecde6e0530",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        142.953,
+        119.091,
+        72.813
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI019",
+      "site": "Guys",
+      "split": "test",
+      "sha": "4e4c0059e65e211a305b2f3fd2965ef68f1cbc077ce06f360e82ab2a7376aee3",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        136.356,
+        127.982,
+        76.936
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI021",
+      "site": "Guys",
+      "split": "test",
+      "sha": "f98713adb81e0bcf90d7412198c4aecbc3d76ee626597a94a8228ea6e9a3a58e",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        127.933,
+        123.86,
+        75.083
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI022",
+      "site": "Guys",
+      "split": "test",
+      "sha": "c0ff5dbf0614d97af48c23c79f130aa8fbc874c0b39f72e1dd61b898b9c15310",
+      "shape": [
+        256,
+        256,
+        140
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        143.063,
+        107.742,
+        70.962
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI033",
+      "site": "HH",
+      "split": "test",
+      "sha": "1f86b67a843089f8844b0ed66b5d3a50a7a9ba37cb39f47f0aab3504777d2387",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        148.988,
+        108.081,
+        73.296
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI041",
+      "site": "Guys",
+      "split": "test",
+      "sha": "1a28eed320ba5499148497f64dd7769121fc03da15cff92eab241750417d8405",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        140.094,
+        132.916,
+        75.151
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI051",
+      "site": "HH",
+      "split": "test",
+      "sha": "f3b2f5a0451bd5de1bfd091f32e243aee3d47d4a2bb032278ebb46eaeb917ddc",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        140.505,
+        116.425,
+        71.612
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI055",
+      "site": "Guys",
+      "split": "test",
+      "sha": "4eb109c70cfa59594bf8d9a5b3fb9fa4f0325b021264e7aa5e15f88b3d2b3477",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        122.372,
+        131.559,
+        72.806
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI056",
+      "site": "HH",
+      "split": "test",
+      "sha": "69b75d1515f78596f15680fc1355e35b09c6619fba590e9cd7bf8ddbd2851a09",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        153.478,
+        139.67,
+        72.153
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI057",
+      "site": "HH",
+      "split": "test",
+      "sha": "8c17cf60e0cd1e6c0092ceaa34b286274e523a81e286a44bed5959322f3a7b3d",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        144.675,
+        129.971,
+        73.205
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI130",
+      "site": "HH",
+      "split": "test",
+      "sha": "7b50165260c2487da23eff8160c6ed5aa26ae2509f31e166cad164f706058492",
+      "shape": [
+        256,
+        256,
+        150
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        147.913,
+        115.099,
+        76.564
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI233",
+      "site": "IOP",
+      "split": "test",
+      "sha": "9e459b5a0fb226ad70396e109f954a8df734bd9929aac084c84df9cf0a1d2e00",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        151.524,
+        127.561,
+        75.536
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI310",
+      "site": "IOP",
+      "split": "test",
+      "sha": "bdf90302c57531ceefa984a69926fc7412dd1b8d2167205ae63a2f4db8d0a90b",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.9375,
+        0.93751,
+        1.2
+      ],
+      "origin_vox": [
+        151.931,
+        127.481,
+        71.492
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI332",
+      "site": "IOP",
+      "split": "test",
+      "sha": "c4a8ee9dcce142a323a3d614ab1f7683b96341b7569afc3ef0397efde9619c7c",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.9375,
+        0.93751,
+        1.2
+      ],
+      "origin_vox": [
+        158.148,
+        121.665,
+        74.058
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI388",
+      "site": "IOP",
+      "split": "test",
+      "sha": "23038d668f8aa20760473d8789988f361c6a5baa65feb60d52aacdc761595212",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.9375,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        163.195,
+        119.331,
+        74.311
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI425",
+      "site": "IOP",
+      "split": "test",
+      "sha": "b2eea8a5cbc4b4f259c6c6a21b382cea8df7eb44eca680085d7706313d57b4f8",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.93749,
+        0.9375,
+        1.2
+      ],
+      "origin_vox": [
+        148.834,
+        137.592,
+        74.674
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "IXI427",
+      "site": "IOP",
+      "split": "test",
+      "sha": "5df0083ab09fc8c086f9de0de232c11ed707c203552cea5d5f7851a152bea554",
+      "shape": [
+        256,
+        256,
+        146
+      ],
+      "spacing": [
+        0.9375,
+        0.93749,
+        1.2
+      ],
+      "origin_vox": [
+        173.8,
+        110.002,
+        71.872
+      ],
+      "axes": "PSR"
+    },
+    {
+      "id": "ucla-10678",
+      "site": "UCLA",
+      "split": "train",
+      "sha": "995babd84c8e30b64b16ba2f9ca4b11629314e24d4f3b82bd57ad89148d7f5a8",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        80.125,
+        118.43,
+        108.315
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-10940",
+      "site": "UCLA",
+      "split": "train",
+      "sha": "7a86251def91e1f6a541f87ef5287584f46e287b50080af3dad2dbcfb8482fdc",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        88.322,
+        111.864,
+        113.974
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-11044",
+      "site": "UCLA",
+      "split": "train",
+      "sha": "3a197981b4ca60b7cc7c7aa5209c2c548f2f0e7142f2be6846ff715859aedc51",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        82.087,
+        112.268,
+        115.193
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-11062",
+      "site": "UCLA",
+      "split": "train",
+      "sha": "940722633968541ec0d988e7524ef630edd656d42341509734925a4fe4f5d0cf",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        87.819,
+        113.793,
+        133.56
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-11082",
+      "site": "UCLA",
+      "split": "train",
+      "sha": "eea8312d5bcc0bfefd63e05f405d20762c28095294001bbaf84b3a98c2fe9f0a",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        93.15,
+        117.727,
+        119.795
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-11090",
+      "site": "UCLA",
+      "split": "train",
+      "sha": "9c1f78e74c62cca7dd0978745838a997ee4309c47aff674697660fa50d60cf22",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        84.67,
+        110.44,
+        122.76
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-50013",
+      "site": "UCLA",
+      "split": "train",
+      "sha": "9ef6c8748b6901a87bd06b561217a71424da0d8a2cd9f0018b6bcf55ece87193",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        86.242,
+        121.692,
+        113.385
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-50014",
+      "site": "UCLA",
+      "split": "train",
+      "sha": "ec680c06963db64e88e58c85f8f037aa2cd919e1b220929070017405a06a3c9e",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        86.242,
+        95.856,
+        129.074
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-50021",
+      "site": "UCLA",
+      "split": "train",
+      "sha": "503ce961fc5edf0daa06929e37f851c228ffa1403c3a6b88a4baf011107cce80",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        110.172,
+        121.311,
+        137.622
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-50056",
+      "site": "UCLA",
+      "split": "train",
+      "sha": "fe7ffe5109409fb6c7ff77e693d06ddc28cb6f8e3cbb86ccc009e46cd8e61247",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        85.009,
+        104.724,
+        127.259
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-50058",
+      "site": "UCLA",
+      "split": "train",
+      "sha": "8ade193dd5101aa7feeb2954b744edb3328c3c2936021a35d804545d9e8dc725",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        86.607,
+        115.002,
+        133.901
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-50083",
+      "site": "UCLA",
+      "split": "train",
+      "sha": "374f137a5efe823f7cd849fe6b1e5789995671283a73b02a1fccdfd7bb9217f3",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        86.94,
+        110.357,
+        129.167
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-60001",
+      "site": "UCLA",
+      "split": "train",
+      "sha": "f04830c55349f1c8c6dadcaff6713542569fed62795f82637c0eefc490ad1a26",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.00001,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        92.701,
+        114.76,
+        140.156
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-60036",
+      "site": "UCLA",
+      "split": "train",
+      "sha": "fd659ffad8d6284a5dc67d0ae71bf57048a954ece874c6391d4c24748f1c4274",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        88.136,
+        118.52,
+        134.822
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-60038",
+      "site": "UCLA",
+      "split": "train",
+      "sha": "daa63059fa41cc5ccc2e8d42c49a0fa95668b67bdbe7a7e8f87ba76a2c199f83",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        84.58,
+        118.915,
+        115.193
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-60055",
+      "site": "UCLA",
+      "split": "train",
+      "sha": "6d76dce7a9fab7a4ba1b7e11315bf0d123531d79f693a4625f9a30329cf3af2b",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        86.057,
+        115.391,
+        124.711
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-60072",
+      "site": "UCLA",
+      "split": "train",
+      "sha": "b4ff1917e8748017f313cc004ffa38b6d745a9ad10c31fa3e7711989abe15163",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        87.043,
+        115.066,
+        123.734
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-60084",
+      "site": "UCLA",
+      "split": "train",
+      "sha": "a231c94160dc11fd6341c3a04992a46b187e90ae2f0926fd401a36a98d0a6be3",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        88.207,
+        124.149,
+        116.083
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-70021",
+      "site": "UCLA",
+      "split": "train",
+      "sha": "28bf64bfc29c30e550802c3de7c4e4102a32616d65fa467dd28efab5cbe186e5",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        83.071,
+        110.797,
+        113.17
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-70029",
+      "site": "UCLA",
+      "split": "train",
+      "sha": "3b2f235dc534845c8e4a86f41206229bfed15212d27c67c5e92532ea662eb181",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        95.182,
+        107.807,
+        107.339
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-70046",
+      "site": "UCLA",
+      "split": "train",
+      "sha": "47d44513d9739bf70c41b127dbee618e7e97c3ff4d0202e44b4841dfdaa4a0d6",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        84.164,
+        121.217,
+        111.792
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-70061",
+      "site": "UCLA",
+      "split": "train",
+      "sha": "fb65eae9961d24bdb492485e8967adc11652939d74d279f938108198a3521232",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        88.755,
+        118.305,
+        129.563
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-70065",
+      "site": "UCLA",
+      "split": "train",
+      "sha": "fe5ceeb126c7ddb51572b96e393b8426e1f23ac5cd9866c498c556f0671bec15",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        88.042,
+        118.997,
+        127.251
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-70083",
+      "site": "UCLA",
+      "split": "train",
+      "sha": "38ab0a58ccd6a6a5b1026c156be96728523e2c0db408919ac4cbd7c026bab253",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        85.235,
+        117.306,
+        126.136
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-10631",
+      "site": "UCLA",
+      "split": "valid",
+      "sha": "f3294145d5b2b5cf97eda929b3bc48ca4cc49f500835bcc9b2cad12a50c7a6ec",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        98.604,
+        124.473,
+        90.673
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-10708",
+      "site": "UCLA",
+      "split": "valid",
+      "sha": "e6a08e65e94cd914c40baf08c71b975e9a53753b9915b8962fb2d5876a317754",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        91.588,
+        112.963,
+        132.98
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-50064",
+      "site": "UCLA",
+      "split": "valid",
+      "sha": "24568399ae6b6f2d02bab857bbcaf067b03f10805dc594a590f0cff63d3abdf8",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        86.157,
+        114.704,
+        136.436
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-50075",
+      "site": "UCLA",
+      "split": "valid",
+      "sha": "155a989e4ac92a89607c0555169e2f832ea871af7f49624ee47f7ed461f9439f",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        88.88,
+        110.52,
+        130.584
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-60008",
+      "site": "UCLA",
+      "split": "valid",
+      "sha": "3c2ea3b55d15c5ef09461a227adc44673444e3db5295e6a7dcc29fb42aa38eb6",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        86.242,
+        115.547,
+        123.601
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-60011",
+      "site": "UCLA",
+      "split": "valid",
+      "sha": "16b1ade19a7026fbe81129be8a4dba0400cc3e8b8361a03acc71896ac58edcdb",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        78.926,
+        123.406,
+        110.191
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-70069",
+      "site": "UCLA",
+      "split": "valid",
+      "sha": "ba25801b452c19dc1fa5c6ae5ab0623e7d31014cd0fd353ab070d63b84dd27eb",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        87.043,
+        101.786,
+        125.957
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-70077",
+      "site": "UCLA",
+      "split": "valid",
+      "sha": "5fc02472e79bc9ccdb3bf69d629a5ba27568bece836e0765c846de1d55346bf7",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        83.811,
+        118.204,
+        119.629
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-11112",
+      "site": "UCLA",
+      "split": "test",
+      "sha": "bcc635bac06826f7e81998e3598ee23282953fb9bcac3de780389990f7f73d0b",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        86.868,
+        118.159,
+        118.3
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-11128",
+      "site": "UCLA",
+      "split": "test",
+      "sha": "9f39d43c9a2043f5a60f96955d14953f32f5d813c350f2114617aafb0632157e",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        84.984,
+        116.611,
+        129.816
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-50010",
+      "site": "UCLA",
+      "split": "test",
+      "sha": "5f6fb4f5e5580f48fa99e59c414fd1e077ce17436cd3a5a4836c7c6cd1718681",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        86.242,
+        114.76,
+        140.12
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-50023",
+      "site": "UCLA",
+      "split": "test",
+      "sha": "af43757a2f706f2c91c4ed09f924ff3a727c42367d983201cdfcf7cfa4d24eeb",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        80.087,
+        117.384,
+        169.771
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-60065",
+      "site": "UCLA",
+      "split": "test",
+      "sha": "c96e2390a75794b83923ce7b650b5f59513ef183e5f85d09b285bd11f491cb82",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        77.109,
+        117.037,
+        129.738
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-60068",
+      "site": "UCLA",
+      "split": "test",
+      "sha": "43e679fd2f7dcce40841a9b7605172043a63c0b27d5641e80bdb78b52f512ffa",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        89.673,
+        105.889,
+        126.549
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-70004",
+      "site": "UCLA",
+      "split": "test",
+      "sha": "1c4536bdf7b184eac2de57ac9d20b4ffc690e4e13a514354fb3ec635aa8403ef",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        92.961,
+        129.039,
+        117.442
+      ],
+      "axes": "RAS"
+    },
+    {
+      "id": "ucla-70010",
+      "site": "UCLA",
+      "split": "test",
+      "sha": "ea27857e32b35ea2d57ab7dbbd242f3a303d7e50a418584ee912bdda7338bbac",
+      "shape": [
+        176,
+        256,
+        256
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "origin_vox": [
+        90.973,
+        124.224,
+        136.571
+      ],
+      "axes": "RAS"
+    }
+  ],
+  "counts": [
+    {
+      "split": "train",
+      "site": "SNSX",
+      "n": 12
+    },
+    {
+      "split": "train",
+      "site": "Guys",
+      "n": 24,
+      "min_age": 20,
+      "max_age": 74,
+      "sex": {
+        "M": 12,
+        "F": 12
+      },
+      "groups": {
+        "IXI": 24
+      },
+      "scanners": {
+        "Guys": 24
+      }
+    },
+    {
+      "split": "train",
+      "site": "HH",
+      "n": 24,
+      "min_age": 21,
+      "max_age": 68,
+      "sex": {
+        "F": 8,
+        "M": 16
+      },
+      "groups": {
+        "IXI": 24
+      },
+      "scanners": {
+        "HH": 24
+      }
+    },
+    {
+      "split": "train",
+      "site": "IOP",
+      "n": 24,
+      "min_age": 21,
+      "max_age": 72,
+      "sex": {
+        "F": 16,
+        "M": 8
+      },
+      "groups": {
+        "IXI": 24
+      },
+      "scanners": {
+        "IOP": 24
+      }
+    },
+    {
+      "split": "train",
+      "site": "UCLA",
+      "n": 24,
+      "min_age": 22,
+      "max_age": 49,
+      "sex": {
+        "F": 12,
+        "M": 12
+      },
+      "groups": {
+        "CONTROL": 6,
+        "SCHZ": 6,
+        "BIPOLAR": 6,
+        "ADHD": 6
+      },
+      "scanners": {
+        "35343": 12,
+        "35426": 12
+      }
+    },
+    {
+      "split": "valid",
+      "site": "Guys",
+      "n": 6,
+      "min_age": 22,
+      "max_age": 53,
+      "sex": {
+        "M": 3,
+        "F": 3
+      },
+      "groups": {
+        "IXI": 6
+      },
+      "scanners": {
+        "Guys": 6
+      }
+    },
+    {
+      "split": "valid",
+      "site": "HH",
+      "n": 6,
+      "min_age": 24,
+      "max_age": 52,
+      "sex": {
+        "M": 3,
+        "F": 3
+      },
+      "groups": {
+        "IXI": 6
+      },
+      "scanners": {
+        "HH": 6
+      }
+    },
+    {
+      "split": "valid",
+      "site": "IOP",
+      "n": 6,
+      "min_age": 25,
+      "max_age": 58,
+      "sex": {
+        "F": 4,
+        "M": 2
+      },
+      "groups": {
+        "IXI": 6
+      },
+      "scanners": {
+        "IOP": 6
+      }
+    },
+    {
+      "split": "valid",
+      "site": "UCLA",
+      "n": 8,
+      "min_age": 21,
+      "max_age": 40,
+      "sex": {
+        "F": 4,
+        "M": 4
+      },
+      "groups": {
+        "CONTROL": 2,
+        "SCHZ": 2,
+        "BIPOLAR": 2,
+        "ADHD": 2
+      },
+      "scanners": {
+        "35343": 4,
+        "35426": 4
+      }
+    },
+    {
+      "split": "test",
+      "site": "Guys",
+      "n": 6,
+      "min_age": 21,
+      "max_age": 58,
+      "sex": {
+        "F": 3,
+        "M": 3
+      },
+      "groups": {
+        "IXI": 6
+      },
+      "scanners": {
+        "Guys": 6
+      }
+    },
+    {
+      "split": "test",
+      "site": "HH",
+      "n": 6,
+      "min_age": 24,
+      "max_age": 46,
+      "sex": {
+        "M": 4,
+        "F": 2
+      },
+      "groups": {
+        "IXI": 6
+      },
+      "scanners": {
+        "HH": 6
+      }
+    },
+    {
+      "split": "test",
+      "site": "IOP",
+      "n": 6,
+      "min_age": 19,
+      "max_age": 62,
+      "sex": {
+        "F": 4,
+        "M": 2
+      },
+      "groups": {
+        "IXI": 6
+      },
+      "scanners": {
+        "IOP": 6
+      }
+    },
+    {
+      "split": "test",
+      "site": "UCLA",
+      "n": 8,
+      "min_age": 26,
+      "max_age": 49,
+      "sex": {
+        "M": 4,
+        "F": 4
+      },
+      "groups": {
+        "CONTROL": 2,
+        "SCHZ": 2,
+        "BIPOLAR": 2,
+        "ADHD": 2
+      },
+      "scanners": {
+        "35426": 4,
+        "35343": 4
+      }
+    }
+  ],
+  "splits": {
+    "train": [
+      "IXI014",
+      "IXI015",
+      "IXI016",
+      "IXI017",
+      "IXI023",
+      "IXI024",
+      "IXI025",
+      "IXI027",
+      "IXI028",
+      "IXI029",
+      "IXI030",
+      "IXI031",
+      "IXI034",
+      "IXI035",
+      "IXI036",
+      "IXI037",
+      "IXI038",
+      "IXI039",
+      "IXI042",
+      "IXI044",
+      "IXI045",
+      "IXI046",
+      "IXI049",
+      "IXI050",
+      "IXI052",
+      "IXI054",
+      "IXI058",
+      "IXI059",
+      "IXI061",
+      "IXI062",
+      "IXI063",
+      "IXI064",
+      "IXI067",
+      "IXI072",
+      "IXI080",
+      "IXI083",
+      "IXI092",
+      "IXI094",
+      "IXI095",
+      "IXI096",
+      "IXI097",
+      "IXI104",
+      "IXI105",
+      "IXI126",
+      "IXI127",
+      "IXI128",
+      "IXI132",
+      "IXI136",
+      "IXI137",
+      "IXI230",
+      "IXI232",
+      "IXI234",
+      "IXI238",
+      "IXI290",
+      "IXI291",
+      "IXI292",
+      "IXI293",
+      "IXI294",
+      "IXI305",
+      "IXI307",
+      "IXI309",
+      "IXI314",
+      "IXI315",
+      "IXI331",
+      "IXI372",
+      "IXI373",
+      "IXI378",
+      "IXI382",
+      "IXI395",
+      "IXI424",
+      "IXI426",
+      "IXI430",
+      "sub-C001",
+      "sub-C002",
+      "sub-C003",
+      "sub-C004",
+      "sub-C005",
+      "sub-C006",
+      "sub-C007",
+      "sub-C008",
+      "sub-C009",
+      "sub-C010",
+      "sub-C011",
+      "sub-C012",
+      "ucla-10678",
+      "ucla-10940",
+      "ucla-11044",
+      "ucla-11062",
+      "ucla-11082",
+      "ucla-11090",
+      "ucla-50013",
+      "ucla-50014",
+      "ucla-50021",
+      "ucla-50056",
+      "ucla-50058",
+      "ucla-50083",
+      "ucla-60001",
+      "ucla-60036",
+      "ucla-60038",
+      "ucla-60055",
+      "ucla-60072",
+      "ucla-60084",
+      "ucla-70021",
+      "ucla-70029",
+      "ucla-70046",
+      "ucla-70061",
+      "ucla-70065",
+      "ucla-70083"
+    ],
+    "valid": [
+      "IXI012",
+      "IXI020",
+      "IXI026",
+      "IXI040",
+      "IXI043",
+      "IXI048",
+      "IXI053",
+      "IXI060",
+      "IXI079",
+      "IXI093",
+      "IXI102",
+      "IXI131",
+      "IXI231",
+      "IXI303",
+      "IXI306",
+      "IXI322",
+      "IXI371",
+      "IXI423",
+      "ucla-10631",
+      "ucla-10708",
+      "ucla-50064",
+      "ucla-50075",
+      "ucla-60008",
+      "ucla-60011",
+      "ucla-70069",
+      "ucla-70077"
+    ],
+    "test": [
+      "IXI002",
+      "IXI013",
+      "IXI019",
+      "IXI021",
+      "IXI022",
+      "IXI033",
+      "IXI041",
+      "IXI051",
+      "IXI055",
+      "IXI056",
+      "IXI057",
+      "IXI130",
+      "IXI233",
+      "IXI310",
+      "IXI332",
+      "IXI388",
+      "IXI425",
+      "IXI427",
+      "ucla-11112",
+      "ucla-11128",
+      "ucla-50010",
+      "ucla-50023",
+      "ucla-60065",
+      "ucla-60068",
+      "ucla-70004",
+      "ucla-70010"
+    ]
+  },
+  "protected": 85,
+  "sha256_overlap": 0,
+  "metadata": {
+    "participants.tsv": "d39a9697085f209ca7d72ad05792ec4689d99d28d62d3f2c1344bed3627ac4df",
+    "IXI.xls": "8880c4417d8c22f9489439f1b8977b1003ed7908be0294e44462aa71c2a3e78f",
+    "dataset_description.json": "9a360b4bbce9ae7af40eee3f7965c52be42b0369ae43cf8923788587ecab35fd"
+  }
+}

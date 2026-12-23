@@ -1,0 +1,12 @@
+{
+  "guard": "04a7ebe96851c73eaea556092574d83bbea64b473a2c44699e76b3a10c20ee73",
+  "protocol": "ae2434cad7bade6a51fa6ecd3d69c96c64904d7d4cdd1ea425cbfd07638a8d9f",
+  "files": {
+    "abc_eval/results/manual/trials.csv": "7f452335feba016585e3297e4a7308f1893dc7068f03db811c48018a3059acfd",
+    "abc_eval/results/manual/estimates.csv": "d60358c06e4c1da9ceb7a4bb076b69b64ba719741a6ef06761cc87742bbe389c",
+    "abc_eval/results/manual/metrics.csv": "cb693af55fd717a3d04d68d690101e37e9a639b4396805775909935397b32740",
+    "abc_eval/results/manual/inputs.csv": "a6c0913518f2ff6f7718a167c31a6379362cb6414ab0b8c1fedab31f9e0a313d",
+    "abc_eval/results/manual/summary.json": "c49284c03876bac38c8d6a3a03954c08e31f893e8605101110065b827876ae83",
+    "abc_eval/results/manual/reference.json": "c9aec1c2a3bd531e0fdf56ef96a547f3184516bcc4c45dcfdb4e7bc23551e5c1"
+  }
+}

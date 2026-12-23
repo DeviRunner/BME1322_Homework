@@ -1,0 +1,63 @@
+{
+  "utc": "2026-12-18T06:05:14.853317+00:00",
+  "files": {
+    "geometry.py": "ebcae340b8e58893684ff7c8df3153aacddca95f32cf7119c47ea12278bd7293",
+    "full_model.py": "a146bad5c630e8e8f57872a59ad09e92898cb29a66c9b83c9e6ff1443ae5d239",
+    "estimator.py": "88a5a21cd073b6601de8faffd6dbf4b514b3139b609be51d0eef5bc71fbf2f61",
+    "simulate.py": "73809490e064ab7fdbb69edb2de4dc6fc9d42b62385193ca1699411c93f971ba",
+    "plans/whole-acpc.json": "4971aedddb15ddd38e4ebaf5b43d7c61e12377f05274e217984151bd6701e220",
+    "plans/whole-callosal.json": "ef259050110ca0fe7968d6395cfcc5c2904c46efe949af3e85211488c858e56a",
+    "data/atlas/T1w.nii.gz": "f675946c0a077e0682885c3d6085f10acb0dd22b2274a6cbbf04969c08a77258",
+    "data/atlas/brain.nii.gz": "6d540075dac093fa5070a929dc5ea52795d54cc9ab57fe1272086dc70314b428",
+    "abc_eval/__init__.py": "2c7fe68b0b73a7548f6a2099d4db73dde1d0fc248b2956999285c3f495e238e0",
+    "abc_eval/train.py": "5ceb1d736ed4622214252d4d86d3e86b53eddda6ea1a2dfc9d21ff0b8193cc1c",
+    "abc_eval/motion.py": "a3a2ae0d7a2b04ab76a9ad322f04f1523fc42ae9400b3b776aee6748ebe4cd74",
+    "abc_eval/portable.py": "e4136a3cf51c8f24396d5a739158635f72329c51dfe3b879ba9dc9ad8210e3eb",
+    "abc_eval/cohorts.py": "d4c85186e7439090e7548d8882c89e8da9bddea919b25499dee3ffc3968763f0",
+    "abc_eval/pyramid.py": "698d1ac5cdf828f8b830fd7f333c0c72dc6e541809668329c9e1dbeca23a707e",
+    "abc_eval/build.py": "60b9f8e1720220a7361dcfb54e17d4c5f2b0887dc45bbeea17f04c4d1d408993",
+    "abc_eval/engine.py": "e5a50a786926be75633f2dd39ecdb8568ce1eeec517b4dea9e49a7a2e5600c08",
+    "abc_eval/prepare.py": "ef91c51cb62754c7b15abe0372740692c2d309fd2e7de2eaeaf68c5f0d3bdb91",
+    "abc_eval/develop.py": "ca2ec5d70768f06a7289dc11b240b77fd6fc41ccd48e391e5c940bfd1f0c5f35",
+    "abc_eval/register.py": "0be81a5ada2dc6f092adc921da342355ea7ffae6ca0c8208946395bedc3f284f",
+    "abc_eval/protocol.py": "e0bb11f926fe4026a894093470cb44b5575adff5f789ffefc72142c168d8e6e9",
+    "abc_eval/reg_scores.py": "6942931f72f505a2d7ac681b19c49815547aea457f128ade5fefb8e9e3ae7d34",
+    "abc_eval/stats.py": "570ae01aeac47285697e917ac7bd9473f4b02e641b0f4eb90210cd4928daebd9",
+    "abc_eval/manifests/subjects.json": "943ec5ea558b81935f0c9cef3fe325ddde293d17ddc6bd8e9b3be3805ba05de9",
+    "abc_eval/manifests/development.json": "dfd42e31f13b91197c5c5a675cfa4e2f4b77146f77bc6efa29c574abe50ff215",
+    "abc_eval/manifests/images.json": "61daa3df8b114ba6ef027ad915b576bbfe999e1406ae88648451a4dba4ecd42a",
+    "abc_eval/manifests/development_people.json": "6b4a4fad86fd68ea51e66c744e5bfa02541794fd9447d42241ab343f5adf9cb8",
+    "abc_eval/manifests/ds001168.json": "9ec814b1db3bc5145a10e5ad5007af4f35124b7beb7173eb5653652e1ead283b",
+    "abc_eval/models/fit.json": "e733cdbc9e4ddb8c8f9ebebb86ce8f4eff06b4cacb78e30edeaa6f9130e26505",
+    "abc_eval/models/selection.json": "a4e2a3191cc1837c2bee2d24031811bb12f331df7a051a6a189776c7afadaeda",
+    "abc_eval/models/cnn/export_test.json": "868e90fc45008e38eefa1c1beb8eca5ac7af4c2ea5edf34c13d51a59a2b768c6",
+    "abc_eval/models/cnn/cnn.json": "30298b7a34d2a9547bc5a89fbfd826dce990b8d1571cdeb4552bb515cb3535ea",
+    "abc_eval/models/cnn/portable.npz": "f11b54ea0bd8d2d05d7dc0696b3905599b42c9d3171a47bd267537cfbd7b3f7d",
+    "abc_eval/models/cnn/model.pt": "ffa1a18a1b870dcfe7af17e5fd5fd81be5a29e90319a369a0baf0774f92f6e3e",
+    "abc_eval/models/cnn/history.json": "0e280d551c5d403f6a1c5bc0934d4a11c2d8c63820360351a725416358d2d8ce",
+    "abc_eval/models/pyramid/index.json": "6d170aabde872ab30c49d4774e34f34e9cea52e577c415ffc9db7b50e207cc89",
+    "abc_eval/models/T1_appearance.npz": "bda0dda79a00d6a0ac906d0ae395bcc930954418e697b38906b3c3ea32b9b80c",
+    "abc_eval/models/T2_appearance.npz": "80f977a39dc4a14ed20bd9161a089515d71dfc9aaabf12ef32b4104f89b8a262",
+    "abc_eval/models/PD_appearance.npz": "25c6cf851ac85e1bc7b3bec9884dc7af7c84f67a6180713d6d23366fdcb26bd5"
+  },
+  "selection": {
+    "A": {
+      "criterion": "NMI"
+    },
+    "B": {
+      "prior_weight": 1.0
+    }
+  },
+  "people": 58,
+  "weighted_volumes": 130,
+  "extra_qT1": 22,
+  "main": "T1w, T2w and PDw, mean over poses and available sequences within subject, then mean across subjects",
+  "supplemental": "quantitative T1 maps from the same 22 Leipzig participants, separately",
+  "conditions": "Identity for equivariance only. Three moved poses per person shared across contrasts. Each translation coordinate in [-10,10) mm. Axis uniform, angle stratified <10 degrees.",
+  "reference": "C fits a new rigid Mattes MI transform directly to every moved 3D acquisition on an anonymous fixed 1.5 mm grid. No test tuning. Full volume is an operational reference, not human ground truth.",
+  "primary": "A/B versus C on same moved image. SO(3) degrees, anchor distance, AC-PC normal angle and absolute normal displacement. Matched secondary callosal plane, Euclidean center and FOV corners.",
+  "stability": "Relative motion error of A, B and C versus applied transform using each method's own identity pose, no MNI frame assumption.",
+  "threshold": "Plane normal <=5 deg AND abs plane displacement <=3 mm for simulation comparison only. Failures count as misses. Report technical failures and reference instability separately.",
+  "sensitivity": "Unflagged C subset requires C multistart rotation and translation <=6 and C relative pose anchor and rotation errors <=5.",
+  "uncertainty": "Seed 1332, 5000 paired subject cluster bootstrap resamples. 2.5th and 97.5th percentiles. No repeated pose is an independent person."
+}

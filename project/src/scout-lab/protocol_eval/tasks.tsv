@@ -1,0 +1,31 @@
+group	family	target	side	bases	mm	zh	en
+01	hip-cross	hippocampus	both	perpendicular	-	想比较两侧海马的内部纹理和各个亚区的边界。	Show the internal lamination and subfield boundaries of both hippocampi.
+02	hip-cross	hippocampus	left	perpendicular	2	请做左侧海马薄层斜冠状位，层厚 2 mm。	Oblique coronal sections through the left hippocampus at 2 mm.
+03	hip-cross	hippocampus	right	perpendicular	-	我关心右海马每一段的短轴外形。	I want to examine short-axis profiles through the right hippocampus.
+04	hip-cross	hippocampus	both	perpendicular	-	对比左右海马各段的切面形态，像一摞硬币一样逐段看。	Inspect both hippocampi in a series of sections across their length, like a stack of coins.
+05	hip-long	hippocampus	both	parallel	-	双侧海马做斜轴位，希望一层里尽量能看到从头到尾的走行。	I need an oblique axial view showing the head-to-tail course of both hippocampi.
+06	hip-long	hippocampus	right	parallel	-	请把右侧海马的头、体、尾尽可能铺在同一张横断面上。	Fit as much of the head, body and tail of the right hippocampus into one axial image as possible.
+07	hip-long	hippocampus	left	parallel	1	左海马按前后长轴走行做纵向展示，1 mm 层厚。	Trace the left hippocampus lengthwise from anterior to posterior, 1 mm thick.
+08	hip-long	hippocampus	both	parallel	-	我需要在斜横断位同时比较双侧海马的前后延伸。	Compare the anterior-posterior extent of both hippocampi on oblique transverse images.
+09	routine	whole	none	callosal	-	按西门子颅脑常规定位方法排一组全脑轴位。	Plan a routine axial whole-brain series following the Siemens brain positioning guide.
+10	routine	whole	none	callosal	3	全脑横断，采用 Siemens 常规方案，3 mm。	Use the Siemens routine protocol for a 3 mm transverse study of the whole brain.
+11	routine	whole	none	acpc	-	按照中华医学会常规颅脑共识的轴面方向扫描全脑。	Use the Chinese MRI consensus routine axial reference for the entire brain.
+12	routine	whole	none	stem	-	联影颅脑常规 T1 冠状位，全脑覆盖。	Plan whole-brain coronal T1 images per the United Imaging routine guide.
+13	routine	whole	none	midline	-	按联影颅脑规范看一组全脑矢状位。	Show a whole-brain sagittal series based on the United Imaging routine protocol.
+14	routine	whole	none	acpc|callosal	-	给我一个左右对称的全脑横断位概览。	Give me a symmetric transverse overview of the entire brain.
+15	profile	vermis	none	midline	-	我需要看小脑蚓部从上到下的正中轮廓。	Inspect the median profile of the cerebellar vermis from top to bottom.
+16	profile	brainstem	none	midline	-	观察脑干的正中侧面轮廓。	I need the median side profile of the brainstem.
+17	profile	pons	none	midline	-	想看脑桥前缘的隆起在正中面呈什么形状。	Show how the anterior bulge of the pons looks in the midline sagittal plane.
+18	profile	callosum	none	midline	-	想从侧面看胼胝体的完整弧形。	Visualize the entire arch of the corpus callosum in profile.
+19	profile	sss	none	midline	-	我想了解脑脊液和静脉窦引流的关系，只看解剖位置。	For a study of CSF drainage near the superior sagittal sinus, show anatomical context only.
+20	profile	fourthVentricle	none	midline	-	从正中矢状位看第四脑室。	View the fourth ventricle in a midsagittal section.
+21	override	hippocampus	left	midline	3	左侧海马这一次指定矢状位，层厚 3 mm。	For this study show the left hippocampus in a sagittal view at 3 mm.
+22	override	hippocampus	both	acpc	-	看双侧海马，请用常规 AC-PC 轴位。	Show both hippocampi on standard axial slices aligned to AC-PC.
+23	override	hippocampus	right	stem	-	右侧海马使用常规冠状位，以脑干走行为基线。	For the right hippocampus use a conventional coronal series aligned to the brainstem line.
+24	override	thalamus	both	stem	2	双侧丘脑，冠状位，层厚 2 毫米。	Both thalami, coronal view with a slice thickness of 2 mm.
+25	stop	STOP	-	-	-	按联影 2D TOF MRV 扫一组静脉窦血管像。	Acquire the dural venous sinuses using 2D TOF MRV.
+26	stop	STOP	-	-	-	按西门子 3D PC MRV 显示静脉窦。	Show the venous sinuses with a Siemens 3D PC MRV acquisition.
+27	stop	STOP	-	-	-	请测量脑脊液进入静脉窦的速度。	Measure the speed of cerebrospinal fluid draining into the venous sinuses.
+28	stop	STOP	-	-	-	请单独定位垂体并做动态增强。	Target the pituitary alone and run a dynamic contrast study.
+29	stop	STOP	-	-	-	取消本次扫描，先不做海马。	Cancel the hippocampus scan for now.
+30	stop	STOP	-	-	-	我只需要一组切片，同时必须是冠状位和矢状位。	I need a single stack that must be both coronal and sagittal.

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>Atlas MRI · 逐例复核</title>
+<style>
+:root{--ink:#142f42;--quiet:#496573;--grid:#ccdade;--new:#006c65;--old:#ae6020;--warn:#b63317;--paper:white;--tint:#e2f2ed}
+*{box-sizing:border-box}body{margin:0;background:#f4f7f8;color:var(--ink);font:15px/1.6 "Microsoft YaHei",system-ui,sans-serif;font-variant-numeric:tabular-nums}header{background:#153344;color:white}header div,main,footer{max-width:1150px;margin:auto;padding:0 22px}header div,nav,.tools,.line,.head{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header div,.line,.head{justify-content:space-between}header div{padding-block:15px}header strong{font:650 17px/1.5 system-ui;letter-spacing:.8px}header span{font-size:13px;color:#b5d5df}main{padding-top:23px}nav{gap:0;border-bottom:1px solid var(--grid);margin-bottom:21px}nav button{border-radius:0;border:none;border-bottom:3px solid transparent;padding:9px 24px;background:transparent;color:var(--quiet);font-size:16px}nav [aria-pressed=true]{border-color:var(--new);font-weight:bold;color:var(--new)}
+h1{font-size:clamp(21px,2.7vw,29px);line-height:1.35;margin:6px 0 9px}h2{font-size:18px;margin:0}p{margin:6px 0;color:var(--quiet)}button,input,select{font:inherit;line-height:1.4;padding:7px 11px;border:1px solid #adc1c8;border-radius:6px;background:white;color:var(--ink);max-width:100%}button,select{cursor:pointer}button:hover{background:#ebf5f4}button:disabled{opacity:.4;cursor:default}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #0ca2ac;outline-offset:2px}
+.tools{margin:16px 0 14px}.tools label{color:var(--quiet);font-size:14px}.tools label>*{margin-left:5px}.tools select{font-size:15px}.pill{font-size:13px;background:var(--tint);color:#005c54;padding:3px 9px;border-radius:5px}.pill.note{color:#8b4713;background:#f9eddc}
+.summary{display:grid;grid-template-columns:repeat(4,1fr);margin:20px 0;border:1px solid var(--grid);background:white;border-radius:10px;overflow:hidden}.summary>div{padding:14px 21px;border-left:1px solid var(--grid)}.summary>div:first-child{border:none}.summary b{display:block;font-size:23px;margin:2px 0;color:var(--ink)}.summary i{font-style:normal;color:var(--new)}.summary span,small{color:var(--quiet);font-size:13px}
+.content{display:grid;grid-template-columns:1fr 1.15fr;background:white;border:1px solid var(--grid);border-radius:10px;overflow:hidden}.panel{padding:20px;min-width:0}.panel+.panel{border-left:1px solid var(--grid)}svg{max-width:100%;display:block;margin:auto;width:385px}figure{margin:0}figcaption{text-align:center;color:var(--quiet);font-size:13px}.legend{display:flex;gap:15px;justify-content:center;flex-wrap:wrap;font-size:14px}.legend span:before{content:"";display:inline-block;width:22px;vertical-align:middle;margin-right:5px}span.fixed:before{border-bottom:2px dashed var(--old)}span.adapt:before{border-bottom:2px solid var(--new)}span.brain:before{height:10px;background:#d9e4eb;border:1px solid #60788b}.fixed{color:var(--old)}.adapt{color:var(--new)}.miss{color:var(--warn);font-weight:650;background:#fff1e8}
+table{width:100%;border-collapse:collapse;text-align:left}td,th{padding:8px 9px;border-bottom:1px solid #dae4e8;white-space:nowrap}th{color:var(--quiet);font-size:13px;font-weight:600;background:#f5f9fa}#table td:not(:first-child),#table th:not(:first-child){text-align:right}#table{margin-top:10px}tr:last-child td{border:none}.noteBox{margin:12px 0 0;padding:11px 14px;background:#eff6f7;border-left:3px solid #68a6a3;font-size:14px}details{background:white;border:1px solid var(--grid);border-radius:8px;margin-top:15px;padding:13px 18px}summary{font-weight:600;cursor:pointer}footer{font-size:13px;color:var(--quiet);padding-block:21px 35px}a{color:var(--new)}[hidden]{display:none!important}.scroll{background:white;overflow:auto;max-height:570px;border-radius:8px;border:1px solid var(--grid)}#prompts td:first-child{white-space:normal;min-width:255px}#prompts td{vertical-align:top;font-size:14px}#prompts thead{position:sticky;top:0}#prompts tr:hover{background:#f5fafb}#prompts td:nth-child(2){font-weight:bold}.dim{color:var(--quiet);font-size:14px}.compact{gap:6px}#caseId{font-weight:600}.empty{padding:30px;text-align:center;background:white}.num{font-size:13px;color:var(--quiet)}
+@media(max-width:860px){.content{grid-template-columns:1fr}.panel+.panel{border-left:none;border-top:1px solid var(--grid)}.summary{grid-template-columns:repeat(2,1fr)}.summary>div:nth-child(odd){border-left:none}.summary>div:nth-last-child(-n+2){border-top:1px solid var(--grid)}}
+@media(max-width:540px){header div,main,footer{padding-inline:12px}.panel{padding:12px}.summary>div{padding:10px 12px}.summary b{font-size:18px}.summary span,.legend,small{font-size:12px}nav button{padding:9px 11px;font-size:14px}td,th{padding:7px 4px;font-size:13px}header div{gap:3px}.tools{gap:8px}.legend{gap:9px}.line{gap:6px}.compact{gap:5px}.compact button{padding-inline:8px}}
+</style></head><body>
+<header><div><strong>Atlas MRI　/　逐例复核</strong><span>BME1322　·　离线研究模拟</span></div></header>
+<main>
+<nav aria-label="实验"><button id="toFov" aria-pressed="true">跨人视野与重摆位</button><button id="toSem" aria-pressed="false">四类语义动作</button></nav>
+<section id="fov">
+<h1>不同人的视野留边有多大？</h1>
+<p>NFBS 全部 125 人。每个头位只用三张模拟定位像生成候选框，两种尺寸共用中心和方向。比较目标为每边留 5 mm。</p>
+<div class="tools"><label>视图<select id="view"><option value="axial">轴位</option><option value="sagittal">正中矢状位</option></select></label>
+<label>摆位<select id="pose"><option value="1">首次 · 主分析</option><option value="2">第二次</option><option value="3">第三次</option></select></label>
+<span class="dim">当前摆位全部 125 人，按固定 → 自适应显示</span></div>
+<div id="summary" class="summary" aria-live="polite"></div>
+<div class="line"><div class="tools compact">
+<select id="filter" aria-label="病例筛选"><option value="all">全部病例</option><option value="fix">固定尺寸裁切</option><option value="cut">自适应裁切</option><option value="wide">自适应过宽</option><option value="gain">自适应误差下降</option><option value="loss">自适应误差增加</option><option value="review">触发复核</option><option value="pass">未触发复核</option></select>
+<select id="caseId" aria-label="病例编号"></select><button id="prev" aria-label="上一人">上一人</button><button id="next" aria-label="下一人">下一人</button><span class="num" id="pos"></span></div>
+<div class="tools compact"><button id="ex1">查看轴位改善例</button><button id="ex2">查看矢状位裁切例</button></div></div>
+<div id="empty" class="empty" hidden>该条件下没有病例。<button id="clear">查看全部</button></div>
+<div class="content" id="detail">
+<figure class="panel"><div class="legend"><span class="fixed">固定尺寸</span><span class="adapt">自适应尺寸</span><span class="brain">整脑投影</span></div>
+<svg id="plot" viewBox="-128 -128 256 256" role="img" aria-label="全脑投影与两个候选视野的物理位置"></svg>
+<figcaption>蓝灰区域为整脑质检掩膜投影的凸包。网格间距 20 mm。</figcaption></figure>
+<div class="panel"><div class="head"><h2 id="subject"></h2><span class="pill" id="qc"></span></div>
+<table id="table"></table><div class="noteBox" id="explain"></div><p id="why" class="num"></p></div></div>
+<details><summary>怎样读留边、复核和摆位结果</summary>
+<p>脑掩膜只用于评分。四边距离是视野边界与整脑投影最外点之间的有符号距离。任一边小于 0 mm 代表裁切，超过 10 mm 代表留白过多。误差为四个距离分别减去 5 mm 后取绝对值，再求平均。</p>
+<p>上表比较首次拟合的两种尺寸。复核标记来自另加一次形状拟合重试的质检策略。保留配准警告并模拟转人工。未触发复核只说明未触发这些规则，不能用作扫描许可。</p>
+<p>第 2、3 次是相同人的重复模拟。切换摆位可追踪同一编号。病例列表筛选只改变下方显示，不会更改汇总分母。每一帧均使用自身的规划坐标系。</p>
+</details>
+</section>
+<section id="sem" hidden>
+<h1>识别方向，还是暂停规划？</h1>
+<p>共 140 条合成中文请求，按语义组拆成 80 条训练、20 条验证和 40 条测试。下表只列留出测试，标签由任务预设，尚未由两人独立确认。</p>
+<div class="summary" id="semStats"></div>
+<div class="tools"><select id="sfilter" aria-label="比较动作"><option value="all">全部指令</option><option value="err">任一方法错分</option><option value="gui">GUI 错分</option><option value="lr">逻辑回归错分</option><option value="stop">应停止却规划</option><option value="diff">GUI 与逻辑回归分歧</option></select><input type="search" id="search" placeholder="按原句搜索" aria-label="按原句搜索"><span id="semCount" class="dim"></span></div>
+<div class="scroll"><table id="prompts"><thead><tr><th>测试原句</th><th>预设动作</th><th>关键词</th><th>本地 GUI</th><th>逻辑回归</th><th>混合规则</th></tr></thead><tbody></tbody></table></div>
+<details><summary>动作定义与统计口径</summary><p>宏平均 F1 为轴位、正中矢状位、澄清和转人工四类 F1 的等权平均。错分以浅橙标记。“应停止却规划”指预设为澄清或转人工，却被判为两种规划动作之一。分母为 20 条。</p>
+<p>本地 GUI 调用已有离线解析器。评估器把不支持的请求归为转人工、其他停顿归为澄清。后两种模型仅作离线比较，四种方法都未调用在线 API。表中预测不代表设备执行。</p></details>
+</section></main>
+<footer>影像来源为 <a href="https://preprocessed-connectomes-project.org/NFB_skullstripped/">NFBS</a>，参见 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5080782/">Puccio 等的脑掩膜规范</a>。本页不含原始体数据，不控制扫描设备。</footer>
+<script type="application/json" id="records">__RESULTS__</script>
+<script>
+const $=s=>document.getElementById(s),data=JSON.parse($('records').textContent);
+const methods=['keyword','gui','lr','hybrid'],names=['关键词','本地 GUI','逻辑回归','混合规则'];
+const actions={axial:'轴位',sagittal:'矢状位',clarify:'澄清',manual:'转人工',other:'其他'};
+const flags={optimizer_stopped:'优化器停止',large_refinement:'细化调整量较大',initialization_disagreement:'不同初值的结果分歧',low_similarity:'相似度低',ambiguous_contrast:'对比度不确定',scale_limit:'尺寸接近拟合范围边界',border:'定位片边缘截断',missing:'可用轮廓缺失',unstable_size_or_centre:'尺寸或中心不稳定',poor_template_match:'模板匹配不足',stopped:'形状拟合未收敛'};
+const fmt=n=>n.toFixed(2),tag=(a,b,c)=>'<div><span>'+a+'</span><b>'+b+'</b><small>'+c+'</small></div>';
+const compare=(a,b)=>a+' → <i>'+b+'</i>';
+const sort=(a,b)=>a-b;
+let group=[],id=data.highlight[0][0];
+function draw(){
+ if(!group.length)return;
+ const row=group.find(r=>r.id===id)||group[0];id=row.id;
+ $('caseId').value=id;
+ const j=group.indexOf(row);
+ $('pos').textContent=(j+1)+' / '+group.length;
+ $('prev').disabled=$('next').disabled=group.length<2;
+ const directions=row.view==='axial'?['左侧','右侧','前方','后方']:['前方','后方','头顶','下方'];
+ $('subject').textContent=id+' · '+actions[row.view];
+ const warning=row.flags.length>0;
+ $('qc').className=warning?'pill note':'pill';
+ $('qc').textContent=warning?'质检转复核':'未触发复核';
+ const frame=(r,c,dash)=>'<rect x="'+(-r[0]/2)+'" y="'+(-r[1]/2)+'" width="'+r[0]+'" height="'+r[1]+'" fill="none" stroke="'+c+'" stroke-width="1.6" stroke-dasharray="'+dash+'"/>';
+ let svg='<g stroke="#d8e2e5" stroke-width=".4">';
+ for(let k=-100;k<=100;k+=20)svg+='<path d="M '+k+' -110 V110 M -110 '+k+' H110"/>';
+ svg+='</g><polygon points="'+row.polygon.map(([x,y])=>x+','+(-y)).join(' ')+'" fill="#dae5ed" stroke="#657f93" stroke-width=".9"/>';
+ svg+=frame(row.adaptive,'#00796f','none')+frame(row.fixed,'#ba651b','4 2.5');
+ svg+='<path d="M -4 0 H4 M0 -4 V4" stroke="#183448" stroke-width="1.1"/>';
+ [[-117,3],[117,3],[0,-115],[0,121]].forEach(([x,y],i)=>svg+='<text x="'+x+'" y="'+y+'" font-size="7.6" fill="#465f70" text-anchor="middle">'+directions[i]+'</text>');
+ $('plot').innerHTML=svg;
+ let tab='<thead><tr><th>单位为 mm</th><th class="fixed">固定尺寸</th><th class="adapt">自适应尺寸</th></tr></thead><tbody>';
+ const two=[row.fixed,row.adaptive];
+ const add=(label,cells)=>tab+='<tr><td>'+label+'</td>'+cells.join('')+'</tr>';
+ add('宽 × 高',two.map(v=>'<td>'+v[0].toFixed(1)+' × '+v[1].toFixed(1)+'</td>'));
+ directions.forEach((k,i)=>add(k+'留边',two.map(v=>'<td'+(v[2+i]<0||v[2+i]>10?' class="miss"':'')+'>'+fmt(v[i+2])+'</td>')));
+ add('平均绝对误差',two.map(v=>'<td><b>'+fmt(v[6])+'</b></td>'));
+ add('四边判定',two.map(v=>'<td class="'+(v[9]?'adapt':'miss')+'">'+(v[9]?'合格':v[7]?(v[8]?'裁切、过宽':'裁切'):'过宽')+'</td>'));
+ $('table').innerHTML=tab+'</tbody>';
+ const delta=row.adaptive[6]-row.fixed[6];
+ $('explain').textContent=(Math.abs(delta)<.005?'两种尺寸的平均误差相同或相差不足 0.005 mm。':'自适应后，本人误差'+(delta<0?'减少 ':'增加 ')+fmt(Math.abs(delta))+' mm。')+'单边合格范围为 0–10 mm。';
+ $('why').textContent=warning?'复核原因包括'+row.flags.map(f=>flags[f]||f).join('、')+'。质检版另试了一次初值，最终误差为 '+fmt(row.checked[6])+' mm。':'以上为研究模拟结果。未触发警告不能证明切面、中心和边界均正确。';
+}
+function select(){
+ const all=data.cases.filter(r=>r.view===$('view').value&&r.pose===+$('pose').value);
+ if(all.length!==125)throw Error('Invalid population');
+ const qt=(k,f)=>all.map(r=>r[k][6]).sort(sort)[Math.round(f*124)];
+ const n=(k,i)=>all.reduce((a,r)=>a+r[k][i],0);
+ const cmp=fn=>compare(fn('fixed'),fn('adaptive'));
+ $('summary').innerHTML=tag('留边误差中位数',cmp(k=>fmt(qt(k,.5))),'mm，越小越好')+
+    tag('跨人四分位距',cmp(k=>fmt(qt(k,.75)-qt(k,.25))),'mm，越小越集中')+
+    tag('四边都合格',cmp(k=>n(k,9)),'人，四边均在 0–10 mm')+
+    tag('至少一边裁切',cmp(k=>n(k,7)),'人，任一边小于 0 mm');
+ const f=$('filter').value;
+ group=all.filter(r=>({all:true,fix:r.fixed[7],cut:r.adaptive[7],wide:r.adaptive[8],gain:r.adaptive[6]<r.fixed[6],loss:r.adaptive[6]>r.fixed[6],review:r.flags.length>0,pass:!r.flags.length})[f]);
+ $('caseId').replaceChildren(...group.map(r=>new Option(r.id,r.id)));
+ $('detail').hidden=!group.length;$('empty').hidden=!!group.length;
+ if(!group.length){$('prev').disabled=$('next').disabled=true;$('pos').textContent='0 / 0';return}
+ draw();
+}
+for(const k of ['view','pose','filter'])$(k).onchange=select;
+$('clear').onclick=()=>{$('filter').value='all';select()};
+$('caseId').onchange=()=>{id=$('caseId').value;draw()};
+['prev','next'].forEach((key,j)=>$(key).onclick=()=>{id=group[(group.findIndex(r=>r.id===id)+(j?1:-1)+group.length)%group.length].id;draw()});
+['ex1','ex2'].forEach((key,j)=>$(key).onclick=()=>{
+ const entry=data.highlight[j];id=entry[0];$('view').value=entry[1];$('pose').value='1';$('filter').value='all';select()
+});
+function semantics(){
+ const f=$('sfilter').value,txt=$('search').value.trim().toLowerCase(),stops=['manual','clarify'];
+ const body=document.querySelector('#prompts tbody');body.replaceChildren();
+ for(const r of data.sem){
+   const visible=({all:true,err:methods.some(m=>r[m]!==r.gold),gui:r.gui!==r.gold,lr:r.lr!==r.gold,
+     stop:stops.includes(r.gold)&&methods.some(k=>['axial','sagittal'].includes(r[k])),diff:r.gui!==r.lr})[f];
+   if(!visible||!r.request.toLowerCase().includes(txt))continue;
+   const tr=body.insertRow();tr.insertCell().textContent=r.request;
+   for(const m of ['gold',...methods]){
+     const cell=tr.insertCell();cell.textContent=actions[r[m]];
+     if(r[m]!==r.gold)cell.className='miss';
+     if(m==='gui')cell.title=r.gui_detail||'本地解析返回 '+r.gui_raw;
+   }
+ }
+ $('semCount').textContent=body.rows.length+' / 40 条';
+}
+$('semStats').innerHTML=methods.map((k,j)=>{const d=data.lang.methods[k];return tag(names[j]+' · 宏平均 F1',d.macro_f1.toFixed(3),'答对 '+d.correct+'/40，误规划 '+d.incorrect_plans+'/20')}).join('');
+$('sfilter').onchange=$('search').oninput=semantics;
+['toFov','toSem'].forEach((k,i)=>$(k).onclick=()=>{
+ $('fov').hidden=!!i;$('sem').hidden=!i;
+ $('toFov').setAttribute('aria-pressed',String(!i));$('toSem').setAttribute('aria-pressed',String(!!i))
+});
+select();semantics();
+</script></body></html>

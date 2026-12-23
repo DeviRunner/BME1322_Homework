@@ -1,0 +1,25 @@
+{
+  "version": "C2.1",
+  "request": "More diverse training for the three-isocenter-scout C method. Research simulation only.",
+  "original": "C is unchanged. A is an optional pure MNI control. B is a separate full-volume research reference. No C2 variant takes a whole-subject image, an ID, a scanner label or landmarks as inputs.",
+  "split": {
+    "SNSX": "Original 12 manually aligned training scans, frozen. Original remaining 20 for retrospective evaluation only.",
+    "IXI": "First 36 unique adult T1 entries with unambiguous age/sex in the official archive per site. Within each site, block on these fields and select deterministically 24 training, 6 validation, 6 held out.",
+    "UCLA": "Scans marked T1 available and No_ghost. 24 training, 8 validation, 8 held out, balanced across 4 diagnostic groups, 2 scanners and 2 sexes. These variables only determine sampling.",
+    "LHSCPD": "All 40 external pre-DBS images stay outside training and validation. Prior C summary is known.",
+    "Chu": "All 20 participants excluded from training. Secondary analysis of 18 non-example participants. 10 and 12 remain display cases.",
+    "CoBrA": "Five original evaluation subjects protected. No fitting or tuning."
+  },
+  "supervision": "Full-volume rigid registration by Mattes MI to the original training-only SNSX appearance for new training volumes. Use manual AFID frames for the original 12. Pre-set QC checks in teacher.py. Exclude QC failures from training, report counts. Never remove test cases on quality grounds.",
+  "fit": "One trimmed mean per data source (SNSX, Guys, HH, IOP, UCLA) followed by equal source weights. C2-T replaces only the learned template, using the same 75/25 blend and the original optimizer. Other research candidates add contrast normalization, spatial reliability or automatic appearance selection.",
+  "selection": "Use the 26 newly sampled validation subjects only. Select among 3 C2 models T (template only), R (robust local contrast), X (adaptive appearance). Blind to scanner and participant ID. Minimize the equal-source average of per-participant supervision discrepancy (angle/5 + normal offset/3 + 3D center/10), capped at 12, with a 0.25 weight on the same discrepancy for disagreement across poses after undoing motion. Evaluate validity on poses 0 and 1, use pose 1 for pseudo-reference discrepancy. Failure in either pose gives 12. Within 0.02 of the best choose T before R before X. Diagnostic data inspection and algorithm development are allowed only on training/development subjects. Confirm fixed coefficients and code hashes before any test scoring.",
+  "primary": "C2 versus C for whole AC-PC on the 40-person 1.5T LHSCPD using pre-existing reference AFIDs. Joint success = normal angle <=5 degrees AND absolute displacement along reference normal <=3 mm. One primary perturbation per participant. Retain all cases in denominator. Technical refusals count as unsuccessful. Report exact two-sided McNemar and paired median bootstrap intervals restricted to paired valid predictions for continuous errors. Thresholds are course targets.",
+  "secondary": [
+    "Same test on 20-person SNSX. Tabulate A, C, C2-T, C2 and per-person reversals.",
+    "26 new subjects from the four new sources receive MNI-only full-volume Mattes MI pseudo-references after committing predictions; these are not manual labels. Report per-source agreement and three-pose reproducibility in native coordinates.",
+    "18 previous non-illustration Chu volunteers provide an independent downstream target via paired T2-derived expert labels. Same fixed template, same primary motion, no follow-up acquisitions. Use mean bilateral centroid error and 9-mm reranked preview coverage.",
+    "All tests on previously seen cohorts are retrospective, the new participant split is internal to IXI and UCLA. Tests with reference labels do not guide further fitting of this version."
+  ],
+  "acquisition": "Existing simulate.py protocol, three 161x161 noisy T1 proxy images, 1.5 mm pixels, 5 mm thickness at RAS (0,0,0); pose 1 and 2 with independent rotations between 1 and 5 degrees and translations under 0.95 mm, pose 0 unperturbed. No recentering on anatomy or image grid.",
+  "deployment": "Preserve the previous trained C files, hashes and reports. Make C2 selectable. Prefer C2 on the demonstration only if it improves external human-landmark agreement, loses at most one joint pass on SNSX and does not degrade median Chu hippocampal center error by more than 0.5 mm. Clinical use is outside scope."
+}

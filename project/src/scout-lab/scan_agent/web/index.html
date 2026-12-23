@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="atlas-local-key" content="__LOCAL_KEY__">
+<meta name="atlas-initial-mode" content="__AI_START__">
+<title>Atlas MRI · 脑部模拟扫描</title>
+<link rel="icon" type="image/svg+xml" href="/mark.svg">
+<link rel="stylesheet" href="/studio.css">
+<link rel="stylesheet" href="/guides.css">
+<script defer src="/atlas/anatomy.js"></script>
+<script defer src="/atlas/intent.js"></script>
+<script defer src="/atlas/agent.js"></script>
+<script defer src="/atlas/volume.js"></script>
+<script defer src="/atlas/planner.js"></script>
+<script defer src="/atlas/planning-intent.js"></script>
+<script defer src="/atlas/brain-envelope.js"></script>
+<script defer src="/atlas/stack-render.js"></script>
+<script defer src="/atlas/speech.js"></script>
+<script defer src="/speech-tokens.js"></script>
+<script defer src="/indirect-data.js"></script>
+<script defer src="/indirect.js"></script>
+<script defer src="/language.js"></script>
+<script defer src="/recommend.js"></script>
+<script defer src="/scenes.js"></script>
+<script defer src="/controls.js"></script>
+<script defer src="/semantic.js"></script>
+<script defer src="/protocol-plan.js"></script>
+<script defer src="/guides.js"></script>
+<script defer src="/workflow.js"></script>
+</head>
+<body>
+<header class="top">
+ <div class="top-inner">
+  <div class="brand"><img src="/mark.svg" width="39" height="39" alt="">Atlas MRI</div>
+  <nav id="steps" aria-label="扫描流程">
+    <span data-step="1" aria-current="step"><b>1</b>扫描需求</span>
+    <span data-step="2"><b>2</b>图谱规划</span>
+    <span data-step="3"><b>3</b>定位像</span>
+    <span data-step="4"><b>4</b>个体规划</span>
+    <span data-step="5"><b>5</b>扫描结果</span>
+  </nav>
+  <div class="top-actions">
+   <button class="icon-btn" aria-label="使用帮助" title="使用帮助" id="help-open"><i data-i="help"></i></button>
+   <button class="btn secondary compact" id="new"><i data-i="plus"></i>新建扫描</button>
+  </div>
+ </div>
+</header>
+<main>
+ <section id="home" class="page home" aria-label="扫描需求">
+  <div class="compose">
+   <div class="eyebrow"><i data-i="pulse"></i>脑部 MRI 扫描助手</div>
+   <h1>想观察哪个脑区？</h1>
+   <p class="intro">只说脑区也可以。助手会推荐切面和层位，你也可以指定方向。</p>
+   <div class="semantic-tools">
+    <div class="segments" role="group" aria-label="语义解析方式">
+     <button id="mode-local" aria-pressed="true"><i data-i="local"></i>本地解析</button>
+     <button id="mode-openai" aria-pressed="false" aria-haspopup="dialog"><i data-i="spark"></i>OpenAI API</button>
+    </div>
+    <button id="api-settings" class="plain" aria-haspopup="dialog"><i data-i="settings"></i>API 设置</button>
+   </div>
+   <div class="guide-tools">
+    <label for="guide-mode">定位依据</label>
+    <select id="guide-mode" aria-describedby="guide-help">
+     <option value="base">原始规划</option><option selected value="fixed">固定规则</option><option value="retrieve">知识库检索</option>
+    </select>
+    <button class="plain" id="guide-open" aria-haspopup="dialog"><i data-i="book"></i>查阅指南</button>
+   </div>
+   <div id="guide-help" aria-live="polite"></div>
+   <div id="api-notice" hidden><strong id="active-model"></strong> · 使用 API 额度，只发送文本和候选信息。请勿输入个人信息。</div>
+   <div class="composer">
+    <textarea id="request" rows="3" maxlength="240" aria-label="科学问题或扫描指令" placeholder="例如，我想看海马" spellcheck="false"></textarea>
+    <div class="actions">
+     <button class="plain" id="mic" title="普通话语音输入" aria-label="普通话语音输入"><i data-i="mic"></i><span>语音</span></button>
+     <button class="plain" id="catalog-open" title="浏览脑区目录" aria-label="脑区目录"><i data-i="book"></i><span>脑区目录</span></button>
+     <span class="flex"></span>
+     <button class="btn secondary" id="auto" title="自动完成规划、定位与扫描"><i data-i="spark"></i>全自动扫描</button>
+     <button class="btn primary" id="start">生成规划<i data-i="right"></i></button>
+    </div>
+   </div>
+   <div id="feedback" role="status" hidden></div>
+   <div class="examples">
+    <div class="subhead"><span>试试这些提问</span><button class="plain" id="shuffle"><i data-i="rotate"></i>换一组</button></div>
+    <div id="examples"></div>
+   </div>
+  </div>
+  <div class="anatomy">
+   <div class="hero-view" id="hero">
+    <div class="reticle"></div>
+    <div class="hero-tag"><i data-i="focus"></i>MNI152<span> / </span>T1w</div>
+    <img id="anatomy-demo" src="/axial.webp" width="1000" height="920" alt="标准图谱三维横断位示意图" fetchpriority="high">
+    <span class="hero-caption" id="hero-caption">AXIAL</span>
+    <div class="viewaxes" aria-hidden="true">
+     <svg viewBox="0 0 85 75" width="78" height="69">
+       <path d="M42 45V14M42 45 13 60M42 45 67 60" stroke="currentColor" stroke-width="1.5" fill="none"/>
+       <circle cx="42" cy="45" r="2.8" fill="currentColor"/>
+       <g fill="currentColor"><text x="38" y="11">S</text><text x="1" y="67">A</text><text x="71" y="67">L</text></g>
+     </svg>
+    </div>
+   </div>
+   <div class="hero-controls"><span>扫描切面</span>
+    <div class="segments" id="sample-planes" role="group" aria-label="选择扫描切面，文字中指定的方向优先">
+     <button data-sample="auto" aria-pressed="true">自动</button>
+     <button data-sample="axial" aria-pressed="false">横断位</button>
+     <button data-sample="coronal" aria-pressed="false">冠状位</button>
+     <button data-sample="sagittal" aria-pressed="false">矢状位</button>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section id="atlas" class="page workspace" hidden>
+  <div class="page-head">
+   <button class="icon-btn back" title="修改需求" aria-label="修改需求" id="edit"><i data-i="back"></i></button>
+   <div><h1>确认图谱规划</h1><p id="request-copy"></p></div>
+  </div>
+  <div class="layout">
+   <div class="board atlas-board">
+    <div class="toolbar">
+     <strong><i data-i="layers"></i>MNI152 图谱</strong>
+     <div class="toggles">
+      <label id="target-toggle"><input type="checkbox" id="roi" checked><em class="gold"></em><span id="roi-label">目标区</span></label>
+      <label><input type="checkbox" id="tracks" checked><em></em>定位线</label>
+      <label><input type="checkbox" id="marks" checked><em class="lilac"></em>解剖参考</label>
+     </div>
+    </div>
+    <div id="atlas-tiles" class="atlas-tiles">
+      <div class="tile main-tile"><div class="tile-name"></div><canvas id="a-main" aria-label="图谱推荐切面"></canvas></div>
+      <div class="tile ref-tile"><div class="tile-name"></div><canvas id="a-ref1" aria-label="图谱第一参考面"></canvas></div>
+      <div class="tile ref-tile"><div class="tile-name"></div><canvas id="a-ref2" aria-label="图谱第二参考面"></canvas></div>
+    </div>
+    <div id="a-nav" class="layer-nav"></div>
+   </div>
+   <aside class="panel atlas-panel">
+    <div class="panel-title"><h2>切片参数</h2><button id="restore" class="plain"><i data-i="undo"></i>还原</button></div>
+    <div id="rationale" class="note" hidden></div>
+    <div class="control-group"><label for="structure">解剖目标</label><div class="twin">
+     <select id="structure" aria-label="目标脑区"></select>
+     <select id="side" aria-label="目标侧别"><option value="both">双侧</option><option value="left">左侧</option><option value="right">右侧</option><option value="none">居中</option></select>
+    </div></div>
+    <div class="control-group"><div class="field-name">切片方向</div>
+     <div class="segments" id="directions" role="group" aria-label="切片方向">
+       <button data-dir="axial">横断位</button><button data-dir="coronal">冠状位</button><button data-dir="sagittal">矢状位</button>
+     </div>
+    </div>
+    <div class="control-group"><label for="basis">定位基线</label><select id="basis"></select></div>
+    <div class="control-group"><div class="field-name">覆盖范围</div>
+      <div class="segments" id="scope" role="group" aria-label="覆盖范围"><button data-scope="target">目标区</button><button data-scope="whole">全脑</button></div>
+    </div>
+    <div class="control-group twin equal">
+      <label>层厚<select id="thickness"></select></label>
+      <label>面内留边<select id="margin"></select></label>
+    </div>
+    <div class="summary" id="atlas-summary"></div>
+    <button class="btn primary broad" id="confirm">确认规划<i data-i="right"></i></button>
+   </aside>
+  </div>
+ </section>
+ <section id="individual" class="page workspace" hidden>
+   <div class="page-head">
+    <button class="icon-btn back" title="返回图谱" aria-label="返回图谱" id="back-atlas"><i data-i="back"></i></button>
+    <div><h1 id="individual-title">采集定位像</h1><p id="individual-desc"></p></div>
+   </div>
+   <div class="board scout-board">
+    <div class="toolbar">
+     <strong><i data-i="focus"></i>三平面定位像<span class="muted code">Localizer</span></strong>
+     <div class="flex"></div>
+     <span id="signal-state" class="status">等待采集</span>
+     <div id="scout-labels" class="toggles" hidden>
+      <label><input type="checkbox" id="show-plan" checked>显示切片规划</label>
+     </div>
+    </div>
+    <div class="scout-tiles" id="s-tiles"></div>
+    <div id="s-nav" class="layer-nav" hidden></div>
+    <div id="tracks-key" class="tracks-key" hidden>
+     <span><i class="guide-line"></i>当前切面交线</span><span><i class="guide-line faint"></i>其余切面交线</span><span><i class="guide-line dotted"></i>层组投影</span><span><em class="gold"></em>推荐层中心投影</span>
+    </div>
+   </div>
+   <div class="next-card" id="scout-controls">
+    <div class="stage-info"><strong id="ind-target"></strong><p id="ind-blurb"></p></div>
+    <div class="flex"></div><div class="summary" id="scout-summary"></div>
+    <button class="btn primary" id="localize"><i data-i="scan"></i>采集定位像</button>
+    <button class="btn primary" id="acquire" hidden><i data-i="play"></i>开始正式扫描</button>
+   </div>
+   <div id="more-info" class="details" hidden></div>
+ </section>
+ <section id="results" class="page workspace" hidden>
+   <div class="page-head">
+    <div><h1>扫描结果</h1><p id="result-text"></p></div>
+    <div class="flex"></div>
+    <button class="btn secondary compact" id="view-plan"><i data-i="layers"></i>查看规划</button>
+   </div>
+   <div class="layout result-layout">
+    <div class="board result-board">
+     <div class="toolbar"><strong id="image-label"></strong>
+       <div class="toggles">
+        <label id="estimate-toggle" hidden title="只在推荐层标出推测的位置，不写入 PNG 或 NIfTI"><input id="show-estimate" type="checkbox">估计点</label>
+        <button class="plain" id="cine"><i data-i="play"></i>播放</button>
+        <button class="plain" id="zoom"><i data-i="maximize"></i>放大</button>
+       </div>
+     </div>
+     <div class="output-view" id="output-view">
+      <canvas id="main-image" aria-label="当前正式扫描切片"></canvas>
+      <span id="result-point" aria-hidden="true" hidden></span>
+      <div id="orientation" aria-hidden="true"></div>
+      <div id="current-layer"></div>
+      <div id="scale"></div>
+     </div>
+     <div class="film" id="film" aria-label="相邻切片"></div>
+     <div id="r-nav" class="layer-nav"></div>
+    </div>
+    <aside class="panel result-panel">
+     <div class="panel-title"><h2 id="final-target"></h2><span class="badge">T1w</span></div>
+     <div id="result-summary"></div>
+     <div id="auto-info" class="note" hidden></div>
+     <div class="window">
+      <div class="panel-title"><h3>图像显示</h3><button id="window-reset" class="plain"><i data-i="undo"></i>还原</button></div>
+      <label>亮度<input id="brightness" type="range" min="-60" max="60" value="0"></label>
+      <label>对比度<input id="contrast" type="range" min="40" max="180" value="100"></label>
+     </div>
+     <div class="exports">
+      <button class="btn primary broad" id="png"><i data-i="image"></i>保存当前图像<span>PNG</span></button>
+      <button class="btn secondary broad" id="nii"><i data-i="download"></i>导出完整层组<span>NIfTI</span></button>
+      <button class="plain" id="save-plan"><i data-i="file"></i>导出切片规划 JSON</button>
+     </div>
+    </aside>
+   </div>
+ </section>
+ <section id="working" class="page working" hidden aria-live="polite">
+   <div class="scan-animation"><img src="/axial.webp" width="1000" height="920" alt=""><div></div></div>
+   <h1 id="work-title">正在生成切片规划</h1>
+   <p id="work-desc"></p>
+   <div class="job-progress"><div id="work-progress"></div></div>
+   <button id="cancel" class="btn secondary compact">取消并返回</button>
+ </section>
+ <noscript>需要启用 JavaScript 才能使用本机模拟器。</noscript>
+</main>
+<footer>
+ <span><span class="online"></span><span id="mode-footer">本地模拟</span></span>
+ <span>仅用于研究与教学，未连接真实扫描设备</span>
+</footer>
+<dialog id="api-dialog" aria-labelledby="api-title">
+ <div class="panel-title"><h2 id="api-title">OpenAI API 设置</h2><button data-close class="icon-btn" aria-label="关闭"><i data-i="x"></i></button></div>
+ <p>模型根据问题推荐脑区和切面。明确指定的方向优先。切片坐标、配准和影像处理均在本机计算。</p>
+ <div class="key-card">
+  <div class="key-header"><span>本机密钥</span><span id="key-state" role="status">正在检查</span></div>
+  <p id="key-detail"></p>
+  <div class="key-controls">
+   <button id="configure-key" class="btn secondary compact">配置密钥</button>
+   <button id="refresh-key" class="plain"><i data-i="rotate"></i>刷新状态</button>
+  </div>
+ </div>
+ <div class="model-line"><label for="api-model">语义模型</label><select class="code" id="api-model">
+  <option value="gpt-6.2-sol">GPT-6.2 Sol</option><option value="gpt-5.4-mini">GPT-5.4 mini</option>
+ </select></div>
+ <p class="privacy">测试仅发送固定指令。启用后提交会发送问题和图谱名称。选用知识库检索时，可能再发送一次问题、初始方向和候选协议摘要。每次调用消耗 API 额度。影像留在本机，请勿输入个人信息。</p>
+ <p id="api-message" role="status" hidden></p>
+ <div class="dialog-actions">
+  <button id="test-api" class="btn secondary" disabled>测试连接</button>
+  <button id="use-api" class="btn primary" disabled>启用 OpenAI<i data-i="right"></i></button>
+ </div>
+</dialog>
+<dialog id="catalog" aria-labelledby="catalog-title">
+ <div class="panel-title"><h2 id="catalog-title">脑区目录</h2><button data-close class="icon-btn" aria-label="关闭"><i data-i="x"></i></button></div>
+ <label class="search"><i data-i="search"></i><input id="query" type="search" placeholder="搜索中文、英文或别名" aria-label="搜索脑区"></label>
+ <div id="regions"></div>
+</dialog>
+<dialog id="guides" aria-labelledby="guide-title">
+ <div class="panel-title"><div><h2 id="guide-title">定位知识库</h2><p id="guide-version"></p></div><button data-close class="icon-btn" aria-label="关闭"><i data-i="x"></i></button></div>
+ <div class="guide-filters">
+  <label class="search"><i data-i="search"></i><input id="guide-query" type="search" placeholder="搜索结构、厂商或协议" aria-label="搜索定位知识库"></label>
+  <select id="guide-filter" aria-label="筛选用途"><option value="all">全部用途</option><option value="plan">可用于规划</option><option value="note">只作参考</option></select>
+ </div>
+ <div id="guide-count" role="status"></div>
+ <div id="guide-items"></div>
+ <div class="guide-foot">本机只模拟静态 T1 结构像。条目为课程整理的定位摘要，不能替代设备操作手册。</div>
+</dialog>
+<dialog id="help" aria-labelledby="help-title">
+ <div class="panel-title"><h2 id="help-title">使用扫描助手</h2><button data-close class="icon-btn" aria-label="关闭"><i data-i="x"></i></button></div>
+ <div class="instructions">
+  <h3>定位依据</h3><p>原始规划沿用默认基线。固定规则按脑区和关键词选协议。知识库检索先在本机筛选，联网模式下可再调用一次模型，从候选协议中选取。仅本地解析时采用检索排序，不调用模型。文字指定的方向和基线优先。展开规划或结果中的依据可查看出处，手动更改目标或基线后会标记原推荐。</p>
+  <h3>手动规划</h3><p>输入研究问题或一个脑区，按 Enter 生成图谱规划。可以调整解剖目标、侧别、切面、层厚与覆盖范围。确认后采集定位像，助手会自动完成配准与个体规划。点击“开始正式扫描”生成整组图像。</p>
+  <h3>全自动扫描</h3><p>使用同一套规划流程，自动进入结果页。多目标问题优先选用一个主目标，研究主题匹配为建议。请在手动模式下调整目标。</p>
+  <h3>自动选面</h3><p>只输入结构名称即可生成规划。文字中指定的切面优先，其次是首页选择的方向。选择“自动”时，助手结合观察目的和目标结构推荐方向。仅指定切面时按全脑覆盖。</p>
+  <h3>OpenAI API</h3><p>使用 OpenAI 启动入口，或在“API 设置”中选好模型并启用。仅在提交和测试时联网。点击规划页或结果页的 OpenAI 模型名，可核对本次推荐和用量。遇到网络或额度问题可切回本地解析。</p>
+  <h3>研究问题与解剖参考</h3><p>助手根据本地解剖词典、研究主题和切面指令规划。研究脑脊液与静脉窦的引流关系时，助手会建议沿正中矢状面查看上矢状窦附近。图谱中没有单独分割静脉窦，静态 T1 图像无法测量引流。目标不明时，可以点选参考结构，先查看图谱规划。</p>
+  <h3>浏览与保存</h3><p>拖动滑条或用方向键、滚轮切换层面，也可以点参考图或定位像上的交线。浏览不会更改推荐层。图谱分割以金色标出。个体规划中的虚线框是空间投影，实线只表示与定位像相交的切片。图像可保存为 PNG，层组可导出为 NIfTI。</p>
+  <h3>模拟范围</h3><p>助手使用本地 MNI152 图谱和预训练模型。只将三张定位像交给配准与目标搜索。结构图像由公开 T1w 体数据重采样，不提供诊断、功能测量或设备控制。普通话语音适合简短的脑区指令，转写后可编辑。</p>
+  <h3>间接定位</h3><p>松果体、第三脑室、下丘脑、脑桥、第四脑室和中脑脑桥交界没有独立分割。助手按邻近结构推测观察窗。图谱上的色块表示参照结构，虚线框表示估计范围。三张定位像只用于配准和核对参照，无法确认目标边界。</p>
+ </div>
+</dialog>
+<dialog id="reset-dialog" aria-labelledby="reset-title">
+ <div class="panel-title"><h2 id="reset-title">新建扫描？</h2></div>
+ <p>当前层组将从界面清除。已保存的文件会保留。</p>
+ <div class="dialog-actions"><button class="btn secondary" data-close>取消</button><button class="btn primary" id="reset-yes">新建扫描</button></div>
+</dialog>
+<div role="alert" id="toast" hidden></div>
+</body>
+</html>

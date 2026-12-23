@@ -1,0 +1,296 @@
+<div id="abc-scout-comparison" lang="zh-CN">
+  <style>
+    #abc-scout-comparison { display:grid; gap:14px; min-width:0; }
+    #abc-scout-comparison .abc-meta { display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px }
+    #abc-scout-comparison .abc-meta>h3 {margin:0}
+    #abc-scout-comparison .abc-graphs { display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,284px),1fr));gap:16px;min-width:0 }
+    #abc-scout-comparison .abc-graphs>div { min-width:0;display:grid;align-content:start;gap:5px }
+    #abc-scout-comparison .abc-graphs svg { display:block;max-width:100%;font-family:inherit;overflow:visible }
+    #abc-scout-comparison .abc-graphs .abc-caption {font-size:var(--font-size-base);font-weight:500}
+    #abc-scout-comparison .abc-tiny { display:inline-block;height:10px;width:10px;margin-right:6px;border-radius:2px }
+    #abc-scout-comparison .abc-delta { display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 18px;line-height:1.65 }
+    #abc-scout-comparison .abc-legend {display:flex;flex-wrap:wrap;gap:5px 18px}
+    #abc-scout-comparison .abc-meta small {line-height:1.6}
+    #abc-scout-comparison .abc-lower { border-top:1px solid var(--border);padding-top:9px;display:grid;gap:3px}
+    #abc-scout-comparison .abc-sides {display:grid;gap:6px}
+    #abc-scout-comparison .abc-point { transition:opacity 90ms linear }
+    #abc-scout-comparison .abc-delta strong {font-weight:500}
+    #abc-scout-comparison .abc-metric-head {display:grid;gap:4px}
+    #abc-scout-comparison .abc-sr { position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden }
+  </style>
+  <div class="viz-row" role="group" aria-label="对照实验">
+    <button class="btn" type="button" data-stage="reg" aria-pressed="true">配准</button>
+    <button class="btn" type="button" data-stage="plan" aria-pressed="false">规划</button>
+    <button class="btn" type="button" data-stage="leiden" aria-pressed="false">跨设备</button>
+    <button class="btn" type="button" data-stage="manual" aria-pressed="false">人工复核</button>
+  </div>
+  <div class="viz-controls">
+    <label class="form-label">比较指标
+      <select class="form-select" id="abc-metric"></select>
+    </label>
+    <label class="form-label">样本分组
+      <select class="form-select" id="abc-sample"></select>
+    </label>
+  </div>
+  <div class="abc-metric-head">
+    <div class="abc-meta" aria-live="polite">
+      <h3 id="abc-title"></h3>
+      <small id="abc-size" class="text-muted text-small tabular-nums"></small>
+    </div>
+    <div id="abc-legend" class="abc-legend"></div>
+    <div id="abc-ref" class="text-small text-muted"></div>
+  </div>
+  <div class="abc-graphs tabular-nums" id="abc-plots">
+    <div>
+      <div class="abc-caption" id="abc-mean-title"></div>
+      <div id="abc-means"></div>
+    </div>
+    <div>
+      <div class="abc-caption" id="abc-box-title"></div>
+      <div id="abc-boxes"></div>
+    </div>
+  </div>
+  <div class="abc-lower tabular-nums" aria-live="polite">
+    <div id="abc-change-label" class="text-muted text-small"></div>
+    <div id="abc-changes" class="abc-delta"></div>
+  </div>
+</div>
+<script type="application/json" id="abc-observations">__DATA__</script>
+<script>
+(()=>{
+"use strict"
+const root=document.getElementById("abc-scout-comparison")
+const byId=id=>document.getElementById("abc-"+id)
+const db=JSON.parse(byId("observations").textContent)
+const stageButtons=[...root.querySelectorAll("[data-stage]")]
+const metric=byId("metric"), sample=byId("sample")
+const color={A:"var(--viz-series-2)",B:"var(--viz-series-6)",C:"var(--viz-series-5)"}
+const ink="var(--foreground)", faded="var(--muted-foreground)", grid="var(--border)"
+const colors={A:"color-mix(in srgb,var(--viz-series-2) 82%,var(--foreground))",B:"color-mix(in srgb,var(--viz-series-6) 82%,var(--foreground))",C:"color-mix(in srgb,var(--viz-series-5) 82%,var(--foreground))"}
+const regNames={A:"三片刚性配准",B:"三片模型配准",C:"全脑配准"}
+const planNames={A:"图谱直接迁移",B:"重选推荐层",C:"三片搜索目标"}
+const common=[["all","主测总体"],["1.5T","1.5 T · IXI"],["3T","3 T · IXI"],["7T","7 T · Leipzig T1w"],["T1","T1w"],["T2","T2w"],["PD","PDw"],["T1map","定量 T1 · 额外测试"]]
+const parts=[...common]
+for(const f of ["1.5","3"])for(const c of ["T1","T2","PD"])parts.push([f+"T_"+c,f+" T · "+c+"w"])
+parts.push(["angle1","旋转较小 · 第 1 档"],["angle2","旋转中等 · 第 2 档"],["angle3","旋转较大 · 第 3 档"])
+const cohorts=[["UNC","UNC · 五个目标"],["UNC/3T","UNC · 3 T"],["UNC/7T","UNC · 7 T"],["UNC/caudate","UNC · 尾状核"],["UNC/putamen","UNC · 壳核"],["UNC/thalamus","UNC · 丘脑"],["UNC/hippocampus","UNC · 海马"],["UNC/cerebellum","UNC · 小脑"],["THA","THA · 人工丘脑标注"],["ED","ED · 人工皮层标注"]]
+const stability=[["poses","同图不同头位"],["fields","同人 3 T 与 7 T"]]
+const manual=[["SNSX","SNSX · 7 T"],["LHSCPD","LHSCPD · 1.5 T 增强"]]
+const protocols=[]
+for(const [o,r] of [["grid","居中"],["header","文件原点"]])for(const [k,p] of [["lf","64 mT"],["lr","3 T 低分辨率"],["hr","3 T 高分辨率"]])for(const c of ["T1","T2","FLAIR"])protocols.push([[o,k,c].join("/"),p+" · "+(c==="FLAIR"?c:c+"w")+" · "+r])
+const menu={
+  reg:[
+    ["reg_repeat","corner_rms_mm","重复定位的视野角点 RMS",common,0],
+    ["reg","pass","AC–PC 达标率",parts,1],["reg","cc_pass","胼胝体基线达标率",parts,1],
+    ["reg","movement_deg","旋转恢复误差",parts,0],["reg","movement_origin_mm","原点位移误差",parts,0],
+    ["reg","angle_deg","AC–PC 夹角",parts,0],["reg","normal_offset_mm","AC–PC 法向偏移",parts,0],
+    ["reg","cc_angle_deg","胼胝体基线夹角",parts,0],["reg","cc_normal_offset_mm","胼胝体基线法向偏移",parts,0]
+  ],
+  plan:[
+    ["plan","band_rel_pct","5 mm 相对目标含量",cohorts,1],
+    ["plan","paper_rms_mm","距论文切面的 RMS",[["paper","3 篇论文 · 8 个切面"]],0],
+    ["plan","actual_mid_offset_mm","距实扫中层的偏移",[["HE","28andHe · 海马 T2"]],0],
+    ["stability","symmetric_offset_mm","推荐层偏移",stability,0],
+    ["stability","corner_rms_mm","视野角点 RMS",stability,0],
+    ["plan","coverage_pct","整组目标覆盖率",cohorts,1],["plan","target_to_selected_mm","目标中心距推荐层",cohorts,0],
+    ["stability","same_index_pct","不同头位的层号一致率",[stability[0]],1],
+    ["stability","matched_index_pct","跨场强层号一致率",[stability[1]],1],
+    ["plan","paper_angle_deg","与论文切面的夹角",[["paper","3 篇论文 · 8 个切面"]],0]
+  ],
+  leiden:[["leiden","pass","AC–PC 达标率",protocols,1],["leiden","cc_pass","胼胝体基线达标率",protocols,1]],
+  manual:[["manual","pass","对人工标志的达标率",manual,1],["manual","c_pass","对全脑 C 的达标率",manual,1]]
+}
+const fmt=(x,p=2,sign=false)=>{
+  if(Math.abs(x)<.5*10**-p)x=0
+  return (sign&&x>0?"+":"")+x.toFixed(p).replace("-","−")
+}
+let stage="reg", active, group, selected, methods=[]
+const setOptions=(el,options,v)=>{
+  el.replaceChildren(...options.map(([id,label])=>new Option(label,id)))
+  el.value=options.some(x=>x[0]===v)?v:options[0][0]
+}
+function configure(ss={}){
+  stage=Object.hasOwn(menu,ss.stage)?ss.stage:"reg"
+  stageButtons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.stage===stage)))
+  setOptions(metric,menu[stage].map(x=>[x[1],x[2]]),ss.metric)
+  configureSample(ss.group)
+}
+function configureSample(wanted){
+  active=menu[stage].find(v=>v[1]===metric.value)
+  setOptions(sample,active[3],wanted)
+  sample.disabled=active[3].length===1
+  update()
+}
+function state(){
+  return {stage,metric:metric.value,group:sample.value}
+}
+function save(){
+  const api=window.openai
+  if(api&&typeof api.setWidgetState==="function"){
+    api.setWidgetState({modelContent:{experiment:stage,metric:active[2],sample:sample.selectedOptions[0].text},privateContent:state()}).catch(()=>{})
+  }
+}
+function restore(ss){
+  const s=ss?.privateContent??ss
+  configure(s||{})
+}
+const displayUnit=unit=>unit==="mm"?" mm":unit
+const change=(id,q)=>{
+  const tag=id.replace("-"," − ")
+  const ci=q.ci?"  ["+q.ci.map(a=>fmt(a,2,true)).join(", ")+"]":""
+  return tag+"   "+fmt(q.mean,2,true)+ci
+}
+function update(){
+  const key=[active[0],sample.value,metric.value].join("/")
+  group=db[key]
+  if(!group)throw Error("Missing series "+key)
+  root.dataset.selection=key
+  selected=stage==="plan"?planNames:regNames
+  methods=Object.keys(group.methods)
+  const unit=group.unit
+  const people=group.people+" 人"
+  const kind=group.kind
+  const nLine=kind==="session"?"1 人 · 40 次实扫":kind==="paper"?"3 人 · 8 个切面":people+" · "+group.n+(["reg_repeat","stability"].includes(active[0])?" 对":" 个场景")
+  byId("title").textContent=active[2]+"（"+unit+"）"
+  byId("size").textContent=nLine+" · "+(active[4]?"越高越好":"越低越好")
+  byId("legend").replaceChildren(...methods.map(m=>{
+    const s=document.createElement("span"),dot=document.createElement("span")
+    dot.className="abc-tiny"
+    dot.style.background=colors[m]
+    s.append(dot,m+"  "+selected[m])
+    return s
+  }))
+  let ref=""
+  const rate=metric.value.endsWith("pass")
+  if(stage==="reg"||stage==="leiden"){
+    ref=rate?"全脑 C 为参考 · 夹角 ≤ 5° 且法向偏移 ≤ 3 mm":active[0]==="reg_repeat"?"撤销头动后的两两比较 · 视野八角点":"全脑 C 为参考"
+    if(metric.value.startsWith("movement"))ref="以已知模拟运动为参考"
+    if(stage==="leiden"&&sample.value.startsWith("header/lf/"))ref="文件原点距网格中心约 171 mm · 坐标压力测试"
+    if(methods.length===2&&Number.isInteger(group.flags))ref+=" · C 待复核 "+group.flags+"/"+group.n
+  }else if(stage==="manual"){
+    ref="历史留出组 · "+(metric.value==="pass"?"32 个人工解剖标志":"全脑 C 为参考")+" · 夹角 ≤ 5° 且法向偏移 ≤ 3 mm"
+  }else{
+    ref="固定配准 B 和切片方向"
+    if(metric.value==="band_rel_pct")ref+=" · 以同方向最佳 5 mm 窗为基准"
+    if(metric.value==="coverage_pct")ref+=" · 统计整个层组内的目标体素"
+    if(sample.value==="fields")ref+=" · 跨场强使用公开仿射对齐"
+    if(kind==="paper")ref+=" · 论文图反查，按人等权"
+    if(kind==="session")ref+=" · 同一人的重复采集"
+  }
+  byId("ref").textContent=ref
+  const ci=Boolean(group.methods.A.ci)
+  byId("mean-title").textContent=ci?"均值与 95% 置信区间":"均值 · 描述性比较"
+  byId("box-title").textContent=group.count<5?"个人配对值与中位数":kind==="session"?"实扫分布与中位数":"个体分布与中位数"
+  const diffUnit=unit==="%"?"百分点":unit
+  byId("change-label").textContent="配对均值差（"+diffUnit+"）"+(ci?" · 方括号为按人重采样的 95% 置信区间":" · 样本量小，仅作描述")
+  byId("changes").replaceChildren(...Object.entries(group.paired).filter(([p])=>p.endsWith("-A")).map(([id,q])=>{
+    const el=document.createElement("strong")
+    el.textContent=change(id,q)
+    return el
+  }))
+  draw()
+  root.dispatchEvent(new CustomEvent("abc-view",{detail:{key,group,names:selected,state:state()}}))
+}
+function svgEl(tag,attrs,parent,content){
+  const el=document.createElementNS("http://www.w3.org/2000/svg",tag)
+  for(const [key,v] of Object.entries(attrs))el.setAttribute(key,String(v))
+  if(content!==undefined)el.textContent=content
+  parent.append(el)
+  return el
+}
+function render(host,isBox){
+  const w=Math.floor(host.getBoundingClientRect().width)
+  if(w<50)return
+  const h=267, x0=33,x1=w-9,y0=22,y1=212
+  const spacing=(x1-x0)/methods.length, pos=i=>x0+(i+.5)*spacing
+  const unit=group.unit
+  const simple=group.count<5
+  const values=Object.values(group.methods)
+  const sup=Math.max(...values.flatMap(q=>isBox?q.v:[q.mean,...(q.ci||[])]))
+  const range=unit==="%"?100:Math.max(sup*1.035,.01)
+  const base=10**Math.floor(Math.log10(range/4))
+  const step=unit==="%"?25:base*[1,1.5,2,2.5,3,4,5,6,8,10].find(f=>f*base>=range/5.1)
+  const limit=unit==="%"?100:Math.ceil(range/step)*step
+  const py=v=>y1-(y1-y0)*v/limit
+  const val=q=>isBox?q.median:q.mean
+  const unitLabel=displayUnit(unit)
+  const label=methods.map(m=>m+" "+selected[m]+" "+fmt(val(group.methods[m]))+unitLabel).join("，")
+  const svg=svgEl("svg",{width:w,height:h,viewBox:[0,0,w,h].join(" "),role:"img","aria-label":(isBox?"中位数":"均值")+"，"+label},document.createDocumentFragment())
+  const line=(a,b,c,d,col=grid,lw=1,extra={})=>svgEl("line",{x1:a,y1:b,x2:c,y2:d,stroke:col,"stroke-width":lw,...extra},svg)
+  const txt=(x,y,s,opt={})=>svgEl("text",{x,y,"text-anchor":"middle","font-size":12,fill:ink,...opt},svg,s)
+  for(let j=0;j<=Math.round(limit/step);j++){
+    const v=j*step
+    const y=py(v)
+    line(x0,y,x1,y,j?grid:faded)
+    txt(x0-6,y+4,String(+v.toFixed(3)),{"text-anchor":"end","font-size":11,fill:faded})
+  }
+  const tooltip=(message)=>({"data-tooltip":message,class:"cursor-interaction"})
+  if(isBox&&simple){
+    group.methods.A.v.forEach((_,r)=>{
+      const xy=methods.map((m,i)=>[pos(i),py(group.methods[m].v[r])].join(",")).join(" ")
+      svgEl("polyline",{points:xy,fill:"none",stroke:faded,"stroke-width":1.4,"stroke-dasharray":["none","5 3","2 3"][r]||"none",opacity:.75},svg)
+    })
+  }
+  methods.forEach((m,i)=>{
+    const s=group.methods[m],x=pos(i),c=colors[m],bw=Math.min(spacing*.53,84)
+    const tip=selected[m]+" · 均值 "+fmt(s.mean)+unitLabel+(s.ci?" · 95% CI ["+s.ci.map(z=>fmt(z)).join(", ")+"]":"")
+    if(!isBox){
+      svgEl("rect",{x:x-bw/2,y:py(s.mean),width:bw,height:y1-py(s.mean),fill:c,...tooltip(tip)},svg)
+      if(s.ci){
+        const [lo,hi]=s.ci.map(py)
+        line(x,lo,x,hi,ink,1.4)
+        for(const y of [lo,hi])line(x-7,y,x+7,y,ink,1.4)
+      }
+    }else{
+      if(!simple){
+        const mid=x-spacing*.12
+        const span=Math.min(spacing*.3,46)
+        const readout=selected[m]+" · 中位数 "+fmt(s.median)+unitLabel+" · 四分位范围 ["+fmt(s.q1)+", "+fmt(s.q3)+"]"
+        line(mid,py(s.low),mid,py(s.high),c,1.6)
+        for(const p of [s.high,s.low])line(mid-span*.27,py(p),mid+span*.27,py(p),c,1.5)
+        svgEl("rect",{x:mid-span/2,y:py(s.q3),width:span,height:Math.max(.25,py(s.q1)-py(s.q3)),fill:"color-mix(in srgb,"+color[m]+" 36%,var(--background))",...tooltip(readout)},svg)
+        for(const p of [s.q1,s.q3])line(mid-span/2,py(p),mid+span/2,py(p),c,1.3)
+        line(mid-span/2,py(s.median),mid+span/2,py(s.median),ink,2.3)
+      }
+      const rank=[...s.v.keys()].sort((a,b)=>s.v[a]-s.v[b]||a-b)
+      rank.forEach((r,j)=>{
+        const v=s.v[r]
+        const jitter=((j*.61803398875+.5)%1-.5)*Math.min(spacing*.29,35)
+        const pointX=simple?x:x+spacing*.205+jitter
+        const details=(group.kind==="session"?"实扫 ":"参与者 ")+(r+1)+" · "+methods.map(k=>k+" "+fmt(group.methods[k].v[r])+unitLabel).join("   ")
+        svgEl("circle",{cx:pointX,cy:py(v),r:simple?4.4:s.v.length>20?2.4:3.3,fill:c,opacity:simple?1:.76,"data-i":r,...tooltip(details),class:"abc-point cursor-interaction"},svg)
+      })
+    }
+    txt(x,234,m,{"font-size":13,"font-weight":500})
+    txt(x,256,fmt(val(s))+unitLabel,{"font-size":spacing<84?13:15,"font-weight":500})
+  })
+  host.replaceChildren(svg)
+  if(isBox){
+    const pts=[...svg.querySelectorAll("[data-i]")]
+    const focus=r=>pts.forEach(p=>{p.style.opacity=r==null?"":p.dataset.i===r?"1":".18"})
+    svg.addEventListener("pointerover",e=>focus(e.target.dataset?.i))
+    svg.addEventListener("pointerleave",()=>focus(null))
+  }
+}
+function draw(){
+  render(byId("means"),false)
+  render(byId("boxes"),true)
+}
+stageButtons.forEach(btn=>btn.addEventListener("click",()=>{
+  if(stage!==btn.dataset.stage){configure({stage:btn.dataset.stage});save()}
+}))
+metric.addEventListener("change",()=>{configureSample(sample.value);save()})
+sample.addEventListener("change",()=>{update();save()})
+window.addEventListener("openai:set_globals",event=>{
+  const g=event.detail?.globals
+  if(g&&Object.hasOwn(g,"widgetState"))restore(g.widgetState)
+})
+restore(window.openai?.widgetState)
+let width=0
+const observer=new ResizeObserver(entries=>{
+  const w=entries[0].contentRect.width
+  if(w!==width){width=w;draw()}
+})
+observer.observe(byId("plots"))
+})()
+</script>

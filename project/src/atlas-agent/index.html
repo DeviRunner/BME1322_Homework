@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#10151d">
+  <title>Atlas MRI · 脑部切片规划与图谱浏览</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="planning.css">
+  <script defer src="icons.js"></script>
+  <script defer src="anatomy.js"></script>
+  <script defer src="intent.js"></script>
+  <script defer src="agent.js"></script>
+  <script defer src="volume.js"></script>
+  <script defer src="brain-envelope.js"></script>
+  <script defer src="planner.js"></script>
+  <script defer src="planning-intent.js"></script>
+  <script defer src="stack-render.js"></script>
+  <script defer src="viewer.js"></script>
+  <script defer src="plan-viewer.js"></script>
+  <script defer src="speech.js"></script>
+  <script defer src="atlas-data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <svg class="brand-symbol" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <path d="m4 25.3 13.5 7.8a5 5 0 0 0 5 0L36 25.3" stroke="#398e94" stroke-width="3" stroke-linecap="round"/>
+        <path d="m4 19 13.5 7.8a5 5 0 0 0 5 0L36 19" stroke="#4dc7ba" stroke-width="3" stroke-linecap="round"/>
+        <path d="M17.8 4.9a4.4 4.4 0 0 1 4.4 0L35 12.2a1.6 1.6 0 0 1 0 2.8l-12.8 7.3a4.4 4.4 0 0 1-4.4 0L5 15a1.6 1.6 0 0 1 0-2.8z" fill="#78eed5"/>
+        <ellipse cx="20" cy="13.6" rx="5.8" ry="3.2" fill="#13282b"/>
+      </svg>
+      <span>Atlas <b>MRI</b></span><span class="brand-context">脑部定位助手</span>
+    </div>
+    <div class="plane-select" id="mode-select" role="group" aria-label="工作模式">
+      <button data-mode="planning" aria-pressed="true"><i data-icon="layers"></i>切片规划</button>
+      <button data-mode="atlas" aria-pressed="false"><i data-icon="crosshair"></i>图谱浏览</button>
+    </div>
+    <div class="header-tools">
+      <span class="template-meta"><span class="status-dot"></span>标准脑模拟</span>
+      <button id="guide" class="quiet" title="使用说明" aria-label="使用说明"><i data-icon="circle-help"></i><span>使用说明</span></button>
+      <button id="export" class="outlined" disabled title="保存当前三视图为 PNG 图片" aria-label="导出视图"><i data-icon="download"></i><span>导出视图</span></button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <aside class="conversation" aria-label="定位对话">
+      <div class="conversation-head">
+        <h1><i data-icon="messages-square"></i>定位对话</h1>
+        <button class="quiet new" id="new" title="清空对话并恢复全脑规划"><i data-icon="square-pen"></i>新对话</button>
+      </div>
+      <div id="history" role="log" aria-live="polite" aria-relevant="additions" aria-label="对话记录"></div>
+      <div class="input-area">
+        <div class="prompt-head">
+          <span id="prompt-label">试试这样说</span>
+          <button id="catalog" class="quiet" title="查找并选择脑区"><i data-icon="book-open"></i>脑区列表</button>
+        </div>
+        <div id="prompts" class="prompts" aria-label="快捷指令"></div>
+        <form id="composer" autocomplete="off">
+          <textarea aria-label="输入定位指令" id="request" rows="2" maxlength="240" placeholder="输入脑区、切面或规划要求…" disabled></textarea>
+          <div class="composer-tools">
+            <button type="button" class="mic" id="mic" aria-label="语音输入" aria-pressed="false" disabled>
+              <i data-icon="mic"></i><span>语音输入</span>
+            </button>
+            <button type="submit" id="send" aria-label="发送定位指令" title="发送 (Enter)" disabled><i data-icon="arrow-up"></i></button>
+          </div>
+        </form>
+        <div id="voice-status" role="status" hidden></div>
+      </div>
+    </aside>
+    <section class="viewer" aria-label="MNI 标准脑三视图">
+      <div class="viewer-head">
+        <div class="heading-block">
+          <div class="heading-line"><h2 id="target-name">正在加载</h2><span id="view-flag" hidden></span></div>
+          <div id="target-english">MNI152NLin6Asym</div>
+        </div>
+        <div class="view-tools">
+          <button id="overlay" class="layer-tool" aria-pressed="true" title="显示或隐藏目标分割" aria-label="目标区域"><span class="swatch region"></span><span>目标区域</span></button>
+          <button id="lines" class="layer-tool" aria-pressed="true" title="显示或隐藏定位线与切片组" aria-label="定位线"><span class="swatch line"></span><span>定位线</span></button>
+          <button id="landmarks" class="layer-tool" aria-pressed="true" title="显示或隐藏解剖参考线" aria-label="基线"><span class="swatch purple"></span><span>基线</span></button>
+          <span class="tool-divider"></span>
+          <button id="zoom" class="square" aria-pressed="false" title="局部放大 (Z)" aria-label="局部放大"><i data-icon="zoom-in"></i></button>
+          <button id="home" class="square" title="回到定位点 (Home)" aria-label="回到定位点"><i data-icon="locate-fixed"></i></button>
+        </div>
+      </div>
+      <div id="plan-bar">
+        <div class="plane-select" id="scope-select" role="group" aria-label="覆盖范围">
+          <button data-scope="whole" aria-pressed="true">全脑</button>
+          <button data-scope="target" aria-pressed="false" disabled>目标区</button>
+        </div>
+        <label class="param baseline"><span>基准</span>
+          <select id="baseline" aria-label="定位基线">
+            <optgroup label="常规解剖基准">
+              <option value="acpc">AC–PC</option><option value="callosal">胼胝体前后缘</option>
+              <option value="stem">脑干走行</option><option value="midline">大脑纵裂</option>
+            </optgroup>
+            <optgroup label="分割投影 · 探索">
+              <option value="parallel">沿目标长轴</option><option value="perpendicular">垂直目标长轴</option>
+            </optgroup>
+          </select>
+        </label>
+        <label class="param thick"><span>层厚</span>
+          <select id="thickness" aria-label="层厚">
+            <option value="1">1 mm</option><option value="2">2 mm</option>
+            <option value="3">3 mm</option><option value="4">4 mm</option>
+            <option value="5" selected>5 mm</option><option value="6">6 mm</option>
+            <option value="7">7 mm</option><option value="8">8 mm</option>
+            <option value="9">9 mm</option><option value="10">10 mm</option>
+          </select>
+        </label>
+        <div class="plan-metrics"><span>FOV</span> <b id="field-size"></b> mm <span id="layer-summary"></span></div>
+        <button id="plan-options" class="quiet" aria-label="规划详情" title="规划参数、显示选项与导出"><i data-icon="info"></i><span>详情</span></button>
+      </div>
+      <div id="view-grid" class="view-grid" aria-label="联动切片">
+        <div id="loading" role="status"><span class="loader"></span><span>正在读取本地图谱…</span></div>
+      </div>
+      <div class="slice-bar">
+        <div class="plane-select" id="plane-select" role="group" aria-label="主切面">
+          <button data-plane="axial" aria-pressed="true">横断位</button>
+          <button data-plane="coronal" aria-pressed="false">冠状位</button>
+          <button data-plane="sagittal" aria-pressed="false">矢状位</button>
+        </div>
+        <div class="slice-slider">
+          <button class="square" id="prev" title="上一层 (←)" aria-label="上一层"><i data-icon="chevron-left"></i></button>
+          <div class="track"><div class="rail"><div id="roi-range" title="目标所在的切片范围"></div></div>
+            <input id="slice" aria-label="主切面层号" type="range" min="1" max="218" value="105" step="1">
+          </div>
+          <button class="square" id="next" title="下一层 (→)" aria-label="下一层"><i data-icon="chevron-right"></i></button>
+        </div>
+        <output id="slice-count" for="slice"></output>
+      </div>
+      <div class="viewer-footer">
+        <div id="coords" class="coords" aria-label="当前 MNI 坐标（毫米）"></div>
+        <div class="view-hint"><i data-icon="mouse-pointer-2"></i><span>单击定位</span><span class="hint-dot">·</span><span>滚轮切层</span><span class="hint-dot">·</span><span>双击切换主图</span></div>
+      </div>
+    </section>
+  </main>
+  <dialog id="plan-dialog" aria-labelledby="plan-title">
+    <div class="dialog-head"><h2 id="plan-title">规划详情</h2><button class="square" data-close aria-label="关闭"><i data-icon="x"></i></button></div>
+    <div class="guide-content">
+      <p id="plan-summary"></p><p id="plan-how"></p>
+      <dl class="plan-facts">
+        <dt>层组中心</dt><dd id="plan-center"></dd>
+        <dt>层序方向</dt><dd id="plan-normal"></dd>
+        <dt>倾角</dt><dd id="plan-angle"></dd>
+        <dt>覆盖深度</dt><dd id="plan-depth"></dd>
+        <dt>推荐预览</dt><dd id="plan-focus"></dd>
+        <dt>目标长轴</dt><dd id="plan-axis"></dd>
+      </dl>
+      <div class="option-list">
+        <label>目标区面内留边<select id="margin"><option value="0">0 mm</option><option value="6">6 mm</option><option value="12" selected>12 mm</option><option value="18">18 mm</option><option value="24">24 mm</option></select></label>
+        <label>显示每一层的定位线<input type="checkbox" id="all-slices" checked></label>
+        <label>模拟定位图内旋转 10°<input type="checkbox" id="pose"></label>
+      </div>
+      <p class="credit">坐标以 MNI RAS+ 表示。旋转只改变横断或冠状定位图的显示，规划保留在解剖坐标系。导出包括每层中心和切片方向，仅供标准脑教学模拟。</p>
+      <button id="save-plan" class="outlined"><i data-icon="download"></i>导出规划 JSON</button>
+    </div>
+  </dialog>
+  <dialog id="brain-dialog" aria-labelledby="brain-title">
+    <div class="dialog-head"><h2 id="brain-title">脑区列表</h2><button class="square" data-close aria-label="关闭"><i data-icon="x"></i></button></div>
+    <div class="dialog-controls">
+      <label class="search-box"><i data-icon="search"></i><input id="search" type="search" placeholder="搜索中文名称或英文名称" aria-label="搜索脑区"></label>
+      <div class="plane-select" id="side-select" role="group" aria-label="选择侧别">
+        <button data-side="left" aria-pressed="true">左侧</button>
+        <button data-side="right" aria-pressed="false">右侧</button>
+        <button data-side="both" aria-pressed="false">双侧</button>
+      </div>
+    </div>
+    <div id="catalog-items"></div>
+  </dialog>
+  <dialog id="help-dialog" aria-labelledby="help-title">
+    <div class="dialog-head"><h2 id="help-title">使用说明</h2><button class="square" data-close aria-label="关闭"><i data-icon="x"></i></button></div>
+    <div class="guide-content">
+      <h3>用一句话定位</h3>
+      <p>输入“看双侧丘脑的横断位”，接着说“改成右侧”“只覆盖目标区”或“层厚改成三毫米”。也可以用脑区列表直接选。成对结构通常先预览双侧。多个目标或方向冲突时，请按提示选择。</p>
+      <h3>切片规划</h3>
+      <p>先按基线定方向，再按覆盖范围算视野和层数。横断位可选 AC–PC 或胼胝体前后缘，冠状位参考脑干走行，矢状位平行大脑纵裂。换脑区会沿用所选方向。使用固定解剖基线、全脑覆盖和相同层厚时，视野与层组位置保持一致。</p>
+      <p>切到“目标区”后，按照分割的投影范围和面内留边计算视野。也可以选“沿目标长轴”或“垂直目标长轴”，用分割在矢状面上的投影估计方向。投影偏圆或左右方向差异大时，停用长轴选项。点“详情”可调整留边、显示每层定位线，或导出规划。</p>
+      <h3>读懂三视图</h3>
+      <p><b class="gold">金色</b>为目标分割。滑条的金色段代表层厚范围内包含目标体素中心，主图显示该层的中心面。<b class="mint">青色实线</b>为当前层交线，虚框是层组边界。<b class="violet">紫色</b>表示解剖基线或中线。目标区模式下基线可能以投影表示。</p>
+      <p>单击小图框内或拖动来选层，单击主图标记位置。点击小图标题、双击小图或使用下方按钮切换方向。滚轮或方向键切层，按 Z 放大，按 Home 或 <i data-icon="locate-fixed"></i> 回到推荐层。放大只改变显示比例。</p>
+      <h3>图谱浏览</h3>
+      <p>在三个正交面上自由拖动交点，青色线显示另两幅图的位置。输入“向上移 5 毫米”“X = 12”或“回到原点”会进入图谱浏览。切回规划可继续调整层组。</p>
+      <h3>坐标与定位依据</h3>
+      <p>使用 1 mm MNI152NLin6Asym 标准脑，按神经学方向显示。L/R 为左/右，A/P 为前/后，S/I 为上/下。坐标单位为 mm，X 向右、Y 向前、Z 向上为正。层号从 1 开始。模板原点与扫描仪等中心属于不同坐标系。</p>
+      <p>推荐预览结合目标附近的分割面积与距定位点的距离。双侧结构以左侧为锚，优先寻找同时经过两侧的层。皮层按 MNI 中线划分左右。上矢状窦与胼胝体仅提供中线参考。</p>
+      <p>这是标准脑教学模拟。定位图从模板重切，AC、PC 来自同空间的 AFIDs 标注，胼胝体、脑干与颞底参考点为模板示意。参数为演示值，未接入个体定位像或扫描设备。</p>
+      <h3>定位参考</h3>
+      <p><a href="https://eshare.shanghaitech.edu.cn/sbme/yxyx/!upload/file/20220325140903_90536.pdf" target="_blank" rel="noopener noreferrer">联影头部扫描资料</a> · <a href="https://cmab.yiigle.com/uploads/guide_html/MRI检查技术专家共识.html" target="_blank" rel="noopener noreferrer">MRI 检查技术专家共识</a> · <a href="https://academy.siemens-healthineers.com/_/zh-cn/brain-scanning-standard-protocol-zh/" target="_blank" rel="noopener noreferrer">头颅常规定位教学</a> · <a href="https://github.com/afids/tpl-MNI152NLin6Asym/blob/3fe7da44a7ce069a08ec4066723ef7e6b816583c/tpl-MNI152NLin6Asym_res-01_desc-groundtruth_afids.fcsv" target="_blank" rel="noopener noreferrer">AFIDs 标志点</a></p>
+      <h3>语音输入</h3>
+      <p>点击麦克风，允许访问后用普通话说一句话，停顿片刻即可自动发送。首次使用会从本地载入 Vosk 中文模型。遇到不确定的词语时，请核对输入框后再发送。建议使用简短的脑区或切面指令。若麦克风权限受限，可用键盘输入或系统听写。</p>
+      <p>录音仅用于本次本地识别。关闭或离开页面会停止录音。识别引擎与模型采用 <a href="voice/LICENSE.txt" target="_blank" rel="noopener noreferrer">Apache 2.0 许可</a>。</p>
+      <h3>图谱来源</h3>
+      <p><a href="https://github.com/templateflow/tpl-MNI152NLin6Asym" target="_blank" rel="noopener noreferrer">TemplateFlow</a> · <a href="https://fsl.fmrib.ox.ac.uk/fsl/docs/other/datasets.html" target="_blank" rel="noopener noreferrer">Harvard–Oxford（25% 阈值）</a> · <a href="https://doi.org/10.1016/j.neuroimage.2009.01.045" target="_blank" rel="noopener noreferrer">Diedrichsen 小脑图谱</a></p>
+      <p class="credit">MNI template © 1993–2004 Louis Collins, McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University.</p>
+      <details class="credit"><summary>模板和标志点许可</summary><p>Copyright (C) 1993–2009 Louis Collins, McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University. Permission to use, copy, modify, and distribute this software and its documentation for any purpose and without fee is hereby granted, provided that the above copyright notice appear in all copies. The authors and McGill University make no representations about the suitability of this software for any purpose. It is provided "as is" without express or implied warranty. The authors are not responsible for any data loss, equipment damage, property loss, or injury to subjects or patients resulting from the use or misuse of this software package.</p></details>
+    </div>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+  <noscript>启用 JavaScript 后即可浏览本地脑图谱。</noscript>
+</body>
+</html>

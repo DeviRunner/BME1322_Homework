@@ -1,0 +1,1190 @@
+[
+  {
+    "id": "LUMC0011",
+    "protocol": "lf",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0011/ses-01/anat/sub-0011_ses-01_run-1_T1w.nii.gz",
+      "size": 663681,
+      "crc": 2379761574
+    },
+    "field_T": 0.064,
+    "source": "LUMC0011_lf_T1"
+  },
+  {
+    "id": "LUMC0011",
+    "protocol": "lf",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0011/ses-01/anat/sub-0011_ses-01_run-1_T2w.nii.gz",
+      "size": 650162,
+      "crc": 2285954261
+    },
+    "field_T": 0.064,
+    "source": "LUMC0011_lf_T2"
+  },
+  {
+    "id": "LUMC0011",
+    "protocol": "lf",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0011/ses-01/anat/sub-0011_ses-01_run-1_FLAIR.nii.gz",
+      "size": 613863,
+      "crc": 972200262
+    },
+    "field_T": 0.064,
+    "source": "LUMC0011_lf_FLAIR"
+  },
+  {
+    "id": "LUMC0011",
+    "protocol": "lr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0011/anat/sub-0011_acq-lowres_T1w.nii.gz",
+      "size": 721837,
+      "crc": 1837936279
+    },
+    "field_T": 3.0,
+    "source": "LUMC0011_lr_T1"
+  },
+  {
+    "id": "LUMC0011",
+    "protocol": "lr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0011/anat/sub-0011_acq-lowres_T2w.nii.gz",
+      "size": 23301253,
+      "crc": 83886402
+    },
+    "field_T": 3.0,
+    "source": "LUMC0011_lr_T2"
+  },
+  {
+    "id": "LUMC0011",
+    "protocol": "lr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0011/anat/sub-0011_acq-lowres_FLAIR.nii.gz",
+      "size": 608080,
+      "crc": 3747991936
+    },
+    "field_T": 3.0,
+    "source": "LUMC0011_lr_FLAIR"
+  },
+  {
+    "id": "LUMC0011",
+    "protocol": "hr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0011/anat/sub-0011_acq-highres_T1w.nii.gz",
+      "size": 22925980,
+      "crc": 175753877
+    },
+    "field_T": 3.0,
+    "source": "LUMC0011_hr_T1"
+  },
+  {
+    "id": "LUMC0011",
+    "protocol": "hr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0011/anat/sub-0011_acq-highres_T2w.nii.gz",
+      "size": 31923202,
+      "crc": 1929111954
+    },
+    "field_T": 3.0,
+    "source": "LUMC0011_hr_T2"
+  },
+  {
+    "id": "LUMC0011",
+    "protocol": "hr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0011/anat/sub-0011_acq-highres_FLAIR.nii.gz",
+      "size": 5234006,
+      "crc": 2314536263
+    },
+    "field_T": 3.0,
+    "source": "LUMC0011_hr_FLAIR"
+  },
+  {
+    "id": "LUMC0015",
+    "protocol": "lf",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0015/ses-01/anat/sub-0015_ses-01_run-1_T1w.nii.gz",
+      "size": 767094,
+      "crc": 2153632669
+    },
+    "field_T": 0.064,
+    "source": "LUMC0015_lf_T1"
+  },
+  {
+    "id": "LUMC0015",
+    "protocol": "lf",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0015/ses-01/anat/sub-0015_ses-01_run-1_T2w.nii.gz",
+      "size": 703180,
+      "crc": 3563666334
+    },
+    "field_T": 0.064,
+    "source": "LUMC0015_lf_T2"
+  },
+  {
+    "id": "LUMC0015",
+    "protocol": "lf",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0015/ses-01/anat/sub-0015_ses-01_run-1_FLAIR.nii.gz",
+      "size": 654118,
+      "crc": 189561037
+    },
+    "field_T": 0.064,
+    "source": "LUMC0015_lf_FLAIR"
+  },
+  {
+    "id": "LUMC0015",
+    "protocol": "lr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0015/anat/sub-0015_acq-lowres_T1w.nii.gz",
+      "size": 667451,
+      "crc": 2211817589
+    },
+    "field_T": 3.0,
+    "source": "LUMC0015_lr_T1"
+  },
+  {
+    "id": "LUMC0015",
+    "protocol": "lr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0015/anat/sub-0015_acq-lowres_T2w.nii.gz",
+      "size": 675651,
+      "crc": 355471614
+    },
+    "field_T": 3.0,
+    "source": "LUMC0015_lr_T2"
+  },
+  {
+    "id": "LUMC0015",
+    "protocol": "lr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0015/anat/sub-0015_acq-lowres_FLAIR.nii.gz",
+      "size": 632179,
+      "crc": 2000755867
+    },
+    "field_T": 3.0,
+    "source": "LUMC0015_lr_FLAIR"
+  },
+  {
+    "id": "LUMC0015",
+    "protocol": "hr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0015/anat/sub-0015_acq-highres_T1w.nii.gz",
+      "size": 23019795,
+      "crc": 3002475674
+    },
+    "field_T": 3.0,
+    "source": "LUMC0015_hr_T1"
+  },
+  {
+    "id": "LUMC0015",
+    "protocol": "hr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0015/anat/sub-0015_acq-highres_T2w.nii.gz",
+      "size": 32338038,
+      "crc": 3752048885
+    },
+    "field_T": 3.0,
+    "source": "LUMC0015_hr_T2"
+  },
+  {
+    "id": "LUMC0015",
+    "protocol": "hr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0015/anat/sub-0015_acq-highres_FLAIR.nii.gz",
+      "size": 5170344,
+      "crc": 2697116268
+    },
+    "field_T": 3.0,
+    "source": "LUMC0015_hr_FLAIR"
+  },
+  {
+    "id": "LUMC0023",
+    "protocol": "lf",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0023/ses-01/anat/sub-0023_ses-01_run-1_T1w.nii.gz",
+      "size": 782432,
+      "crc": 2048480148
+    },
+    "field_T": 0.064,
+    "source": "LUMC0023_lf_T1"
+  },
+  {
+    "id": "LUMC0023",
+    "protocol": "lf",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0023/ses-01/anat/sub-0023_ses-01_run-1_T2w.nii.gz",
+      "size": 767774,
+      "crc": 1141141646
+    },
+    "field_T": 0.064,
+    "source": "LUMC0023_lf_T2"
+  },
+  {
+    "id": "LUMC0023",
+    "protocol": "lf",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0023/ses-01/anat/sub-0023_ses-01_run-1_FLAIR.nii.gz",
+      "size": 698167,
+      "crc": 4292195719
+    },
+    "field_T": 0.064,
+    "source": "LUMC0023_lf_FLAIR"
+  },
+  {
+    "id": "LUMC0023",
+    "protocol": "lr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0023/anat/sub-0023_acq-lowres_T1w.nii.gz",
+      "size": 780357,
+      "crc": 1798214077
+    },
+    "field_T": 3.0,
+    "source": "LUMC0023_lr_T1"
+  },
+  {
+    "id": "LUMC0023",
+    "protocol": "lr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0023/anat/sub-0023_acq-lowres_T2w.nii.gz",
+      "size": 796615,
+      "crc": 703727997
+    },
+    "field_T": 3.0,
+    "source": "LUMC0023_lr_T2"
+  },
+  {
+    "id": "LUMC0023",
+    "protocol": "lr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0023/anat/sub-0023_acq-lowres_FLAIR.nii.gz",
+      "size": 717494,
+      "crc": 3319146360
+    },
+    "field_T": 3.0,
+    "source": "LUMC0023_lr_FLAIR"
+  },
+  {
+    "id": "LUMC0023",
+    "protocol": "hr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0023/anat/sub-0023_acq-highres_T1w.nii.gz",
+      "size": 25166680,
+      "crc": 980919569
+    },
+    "field_T": 3.0,
+    "source": "LUMC0023_hr_T1"
+  },
+  {
+    "id": "LUMC0023",
+    "protocol": "hr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0023/anat/sub-0023_acq-highres_T2w.nii.gz",
+      "size": 37082825,
+      "crc": 1774891310
+    },
+    "field_T": 3.0,
+    "source": "LUMC0023_hr_T2"
+  },
+  {
+    "id": "LUMC0023",
+    "protocol": "hr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0023/anat/sub-0023_acq-highres_FLAIR.nii.gz",
+      "size": 5854503,
+      "crc": 891944621
+    },
+    "field_T": 3.0,
+    "source": "LUMC0023_hr_FLAIR"
+  },
+  {
+    "id": "LUMC0025",
+    "protocol": "lf",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0025/ses-01/anat/sub-0025_ses-01_run-1_T1w.nii.gz",
+      "size": 698526,
+      "crc": 2135506472
+    },
+    "field_T": 0.064,
+    "source": "LUMC0025_lf_T1"
+  },
+  {
+    "id": "LUMC0025",
+    "protocol": "lf",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0025/ses-01/anat/sub-0025_ses-01_run-1_T2w.nii.gz",
+      "size": 699024,
+      "crc": 1361516542
+    },
+    "field_T": 0.064,
+    "source": "LUMC0025_lf_T2"
+  },
+  {
+    "id": "LUMC0025",
+    "protocol": "lf",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0025/ses-01/anat/sub-0025_ses-01_run-1_FLAIR.nii.gz",
+      "size": 652075,
+      "crc": 85287808
+    },
+    "field_T": 0.064,
+    "source": "LUMC0025_lf_FLAIR"
+  },
+  {
+    "id": "LUMC0025",
+    "protocol": "lr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0025/anat/sub-0025_acq-lowres_T1w.nii.gz",
+      "size": 734476,
+      "crc": 2464809411
+    },
+    "field_T": 3.0,
+    "source": "LUMC0025_lr_T1"
+  },
+  {
+    "id": "LUMC0025",
+    "protocol": "lr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0025/anat/sub-0025_acq-lowres_T2w.nii.gz",
+      "size": 743150,
+      "crc": 1654449881
+    },
+    "field_T": 3.0,
+    "source": "LUMC0025_lr_T2"
+  },
+  {
+    "id": "LUMC0025",
+    "protocol": "lr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0025/anat/sub-0025_acq-lowres_FLAIR.nii.gz",
+      "size": 650965,
+      "crc": 1028631167
+    },
+    "field_T": 3.0,
+    "source": "LUMC0025_lr_FLAIR"
+  },
+  {
+    "id": "LUMC0025",
+    "protocol": "hr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0025/anat/sub-0025_acq-highres_T1w.nii.gz",
+      "size": 23605856,
+      "crc": 275711367
+    },
+    "field_T": 3.0,
+    "source": "LUMC0025_hr_T1"
+  },
+  {
+    "id": "LUMC0025",
+    "protocol": "hr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0025/anat/sub-0025_acq-highres_T2w.nii.gz",
+      "size": 35136803,
+      "crc": 1037892489
+    },
+    "field_T": 3.0,
+    "source": "LUMC0025_hr_T2"
+  },
+  {
+    "id": "LUMC0025",
+    "protocol": "hr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0025/anat/sub-0025_acq-highres_FLAIR.nii.gz",
+      "size": 5439900,
+      "crc": 3564975292
+    },
+    "field_T": 3.0,
+    "source": "LUMC0025_hr_FLAIR"
+  },
+  {
+    "id": "LUMC0027",
+    "protocol": "lf",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0027/ses-01/anat/sub-0027_ses-01_run-1_T1w.nii.gz",
+      "size": 743027,
+      "crc": 1063815886
+    },
+    "field_T": 0.064,
+    "source": "LUMC0027_lf_T1"
+  },
+  {
+    "id": "LUMC0027",
+    "protocol": "lf",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0027/ses-01/anat/sub-0027_ses-01_run-1_T2w.nii.gz",
+      "size": 671680,
+      "crc": 1196962163
+    },
+    "field_T": 0.064,
+    "source": "LUMC0027_lf_T2"
+  },
+  {
+    "id": "LUMC0027",
+    "protocol": "lf",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0027/ses-01/anat/sub-0027_ses-01_run-1_FLAIR.nii.gz",
+      "size": 643249,
+      "crc": 2345362424
+    },
+    "field_T": 0.064,
+    "source": "LUMC0027_lf_FLAIR"
+  },
+  {
+    "id": "LUMC0027",
+    "protocol": "lr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0027/anat/sub-0027_acq-lowres_T1w.nii.gz",
+      "size": 684864,
+      "crc": 2422699544
+    },
+    "field_T": 3.0,
+    "source": "LUMC0027_lr_T1"
+  },
+  {
+    "id": "LUMC0027",
+    "protocol": "lr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0027/anat/sub-0027_acq-lowres_T2w.nii.gz",
+      "size": 775965,
+      "crc": 2427045618
+    },
+    "field_T": 3.0,
+    "source": "LUMC0027_lr_T2"
+  },
+  {
+    "id": "LUMC0027",
+    "protocol": "lr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0027/anat/sub-0027_acq-lowres_FLAIR.nii.gz",
+      "size": 675514,
+      "crc": 3762744901
+    },
+    "field_T": 3.0,
+    "source": "LUMC0027_lr_FLAIR"
+  },
+  {
+    "id": "LUMC0027",
+    "protocol": "hr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0027/anat/sub-0027_acq-highres_T1w.nii.gz",
+      "size": 24735933,
+      "crc": 2010805781
+    },
+    "field_T": 3.0,
+    "source": "LUMC0027_hr_T1"
+  },
+  {
+    "id": "LUMC0027",
+    "protocol": "hr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0027/anat/sub-0027_acq-highres_T2w.nii.gz",
+      "size": 33747381,
+      "crc": 4045232788
+    },
+    "field_T": 3.0,
+    "source": "LUMC0027_hr_T2"
+  },
+  {
+    "id": "LUMC0027",
+    "protocol": "hr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0027/anat/sub-0027_acq-highres_FLAIR.nii.gz",
+      "size": 5628954,
+      "crc": 4178537332
+    },
+    "field_T": 3.0,
+    "source": "LUMC0027_hr_FLAIR"
+  },
+  {
+    "id": "LUMC0035",
+    "protocol": "lf",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0035/ses-01/anat/sub-0035_ses-01_run-1_T1w.nii.gz",
+      "size": 817338,
+      "crc": 3905704651
+    },
+    "field_T": 0.064,
+    "source": "LUMC0035_lf_T1"
+  },
+  {
+    "id": "LUMC0035",
+    "protocol": "lf",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0035/ses-01/anat/sub-0035_ses-01_run-1_T2w.nii.gz",
+      "size": 779363,
+      "crc": 3304705822
+    },
+    "field_T": 0.064,
+    "source": "LUMC0035_lf_T2"
+  },
+  {
+    "id": "LUMC0035",
+    "protocol": "lf",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0035/ses-01/anat/sub-0035_ses-01_run-1_FLAIR.nii.gz",
+      "size": 730056,
+      "crc": 235248189
+    },
+    "field_T": 0.064,
+    "source": "LUMC0035_lf_FLAIR"
+  },
+  {
+    "id": "LUMC0035",
+    "protocol": "lr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0035/anat/sub-0035_acq-lowres_T1w.nii.gz",
+      "size": 893434,
+      "crc": 1961995896
+    },
+    "field_T": 3.0,
+    "source": "LUMC0035_lr_T1"
+  },
+  {
+    "id": "LUMC0035",
+    "protocol": "lr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0035/anat/sub-0035_acq-lowres_T2w.nii.gz",
+      "size": 881950,
+      "crc": 3728455652
+    },
+    "field_T": 3.0,
+    "source": "LUMC0035_lr_T2"
+  },
+  {
+    "id": "LUMC0035",
+    "protocol": "lr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0035/anat/sub-0035_acq-lowres_FLAIR.nii.gz",
+      "size": 785248,
+      "crc": 2493895559
+    },
+    "field_T": 3.0,
+    "source": "LUMC0035_lr_FLAIR"
+  },
+  {
+    "id": "LUMC0035",
+    "protocol": "hr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0035/anat/sub-0035_acq-highres_T1w.nii.gz",
+      "size": 29142258,
+      "crc": 2825566085
+    },
+    "field_T": 3.0,
+    "source": "LUMC0035_hr_T1"
+  },
+  {
+    "id": "LUMC0035",
+    "protocol": "hr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0035/anat/sub-0035_acq-highres_T2w.nii.gz",
+      "size": 41238375,
+      "crc": 147608485
+    },
+    "field_T": 3.0,
+    "source": "LUMC0035_hr_T2"
+  },
+  {
+    "id": "LUMC0035",
+    "protocol": "hr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0035/anat/sub-0035_acq-highres_FLAIR.nii.gz",
+      "size": 6490570,
+      "crc": 1785330560
+    },
+    "field_T": 3.0,
+    "source": "LUMC0035_hr_FLAIR"
+  },
+  {
+    "id": "LUMC0046",
+    "protocol": "lf",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0046/ses-01/anat/sub-0046_ses-01_run-1_T1w.nii.gz",
+      "size": 811288,
+      "crc": 496384842
+    },
+    "field_T": 0.064,
+    "source": "LUMC0046_lf_T1"
+  },
+  {
+    "id": "LUMC0046",
+    "protocol": "lf",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0046/ses-01/anat/sub-0046_ses-01_run-1_T2w.nii.gz",
+      "size": 752674,
+      "crc": 1323330828
+    },
+    "field_T": 0.064,
+    "source": "LUMC0046_lf_T2"
+  },
+  {
+    "id": "LUMC0046",
+    "protocol": "lf",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0046/ses-01/anat/sub-0046_ses-01_run-1_FLAIR.nii.gz",
+      "size": 698089,
+      "crc": 3252361507
+    },
+    "field_T": 0.064,
+    "source": "LUMC0046_lf_FLAIR"
+  },
+  {
+    "id": "LUMC0046",
+    "protocol": "lr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0046/anat/sub-0046_acq-lowres_T1w.nii.gz",
+      "size": 844298,
+      "crc": 3568522745
+    },
+    "field_T": 3.0,
+    "source": "LUMC0046_lr_T1"
+  },
+  {
+    "id": "LUMC0046",
+    "protocol": "lr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0046/anat/sub-0046_acq-lowres_T2w.nii.gz",
+      "size": 825298,
+      "crc": 1962709621
+    },
+    "field_T": 3.0,
+    "source": "LUMC0046_lr_T2"
+  },
+  {
+    "id": "LUMC0046",
+    "protocol": "lr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0046/anat/sub-0046_acq-lowres_FLAIR.nii.gz",
+      "size": 735519,
+      "crc": 1395622997
+    },
+    "field_T": 3.0,
+    "source": "LUMC0046_lr_FLAIR"
+  },
+  {
+    "id": "LUMC0046",
+    "protocol": "hr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0046/anat/sub-0046_acq-highres_T1w.nii.gz",
+      "size": 26301835,
+      "crc": 661897992
+    },
+    "field_T": 3.0,
+    "source": "LUMC0046_hr_T1"
+  },
+  {
+    "id": "LUMC0046",
+    "protocol": "hr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0046/anat/sub-0046_acq-highres_T2w.nii.gz",
+      "size": 37227191,
+      "crc": 853963262
+    },
+    "field_T": 3.0,
+    "source": "LUMC0046_hr_T2"
+  },
+  {
+    "id": "LUMC0046",
+    "protocol": "hr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0046/anat/sub-0046_acq-highres_FLAIR.nii.gz",
+      "size": 5850976,
+      "crc": 2446405168
+    },
+    "field_T": 3.0,
+    "source": "LUMC0046_hr_FLAIR"
+  },
+  {
+    "id": "LUMC0047",
+    "protocol": "lf",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0047/ses-01/anat/sub-0047_ses-01_run-1_T1w.nii.gz",
+      "size": 776598,
+      "crc": 2983430887
+    },
+    "field_T": 0.064,
+    "source": "LUMC0047_lf_T1"
+  },
+  {
+    "id": "LUMC0047",
+    "protocol": "lf",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0047/ses-01/anat/sub-0047_ses-01_run-1_T2w.nii.gz",
+      "size": 702887,
+      "crc": 295775189
+    },
+    "field_T": 0.064,
+    "source": "LUMC0047_lf_T2"
+  },
+  {
+    "id": "LUMC0047",
+    "protocol": "lf",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0047/ses-01/anat/sub-0047_ses-01_run-1_FLAIR.nii.gz",
+      "size": 666505,
+      "crc": 1643621153
+    },
+    "field_T": 0.064,
+    "source": "LUMC0047_lf_FLAIR"
+  },
+  {
+    "id": "LUMC0047",
+    "protocol": "lr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0047/anat/sub-0047_acq-lowres_T1w.nii.gz",
+      "size": 841315,
+      "crc": 2750102444
+    },
+    "field_T": 3.0,
+    "source": "LUMC0047_lr_T1"
+  },
+  {
+    "id": "LUMC0047",
+    "protocol": "lr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0047/anat/sub-0047_acq-lowres_T2w.nii.gz",
+      "size": 829636,
+      "crc": 3145174272
+    },
+    "field_T": 3.0,
+    "source": "LUMC0047_lr_T2"
+  },
+  {
+    "id": "LUMC0047",
+    "protocol": "lr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0047/anat/sub-0047_acq-lowres_FLAIR.nii.gz",
+      "size": 762210,
+      "crc": 3206224290
+    },
+    "field_T": 3.0,
+    "source": "LUMC0047_lr_FLAIR"
+  },
+  {
+    "id": "LUMC0047",
+    "protocol": "hr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0047/anat/sub-0047_acq-highres_T1w.nii.gz",
+      "size": 26471667,
+      "crc": 2157204383
+    },
+    "field_T": 3.0,
+    "source": "LUMC0047_hr_T1"
+  },
+  {
+    "id": "LUMC0047",
+    "protocol": "hr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0047/anat/sub-0047_acq-highres_T2w.nii.gz",
+      "size": 37600711,
+      "crc": 1278526828
+    },
+    "field_T": 3.0,
+    "source": "LUMC0047_hr_T2"
+  },
+  {
+    "id": "LUMC0047",
+    "protocol": "hr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0047/anat/sub-0047_acq-highres_FLAIR.nii.gz",
+      "size": 6399848,
+      "crc": 2452372182
+    },
+    "field_T": 3.0,
+    "source": "LUMC0047_hr_FLAIR"
+  },
+  {
+    "id": "LUMC0048",
+    "protocol": "lf",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0048/ses-01/anat/sub-0048_ses-01_run-1_T1w.nii.gz",
+      "size": 795711,
+      "crc": 3859675322
+    },
+    "field_T": 0.064,
+    "source": "LUMC0048_lf_T1"
+  },
+  {
+    "id": "LUMC0048",
+    "protocol": "lf",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0048/ses-01/anat/sub-0048_ses-01_run-1_T2w.nii.gz",
+      "size": 718221,
+      "crc": 3767901267
+    },
+    "field_T": 0.064,
+    "source": "LUMC0048_lf_T2"
+  },
+  {
+    "id": "LUMC0048",
+    "protocol": "lf",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0048/ses-01/anat/sub-0048_ses-01_run-1_FLAIR.nii.gz",
+      "size": 685928,
+      "crc": 2326089553
+    },
+    "field_T": 0.064,
+    "source": "LUMC0048_lf_FLAIR"
+  },
+  {
+    "id": "LUMC0048",
+    "protocol": "lr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0048/anat/sub-0048_acq-lowres_T1w.nii.gz",
+      "size": 801994,
+      "crc": 856272121
+    },
+    "field_T": 3.0,
+    "source": "LUMC0048_lr_T1"
+  },
+  {
+    "id": "LUMC0048",
+    "protocol": "lr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0048/anat/sub-0048_acq-lowres_T2w.nii.gz",
+      "size": 800385,
+      "crc": 32445909
+    },
+    "field_T": 3.0,
+    "source": "LUMC0048_lr_T2"
+  },
+  {
+    "id": "LUMC0048",
+    "protocol": "lr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0048/anat/sub-0048_acq-lowres_FLAIR.nii.gz",
+      "size": 707670,
+      "crc": 173076700
+    },
+    "field_T": 3.0,
+    "source": "LUMC0048_lr_FLAIR"
+  },
+  {
+    "id": "LUMC0048",
+    "protocol": "hr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0048/anat/sub-0048_acq-highres_T1w.nii.gz",
+      "size": 25966178,
+      "crc": 1734567141
+    },
+    "field_T": 3.0,
+    "source": "LUMC0048_hr_T1"
+  },
+  {
+    "id": "LUMC0048",
+    "protocol": "hr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0048/anat/sub-0048_acq-highres_T2w.nii.gz",
+      "size": 35419167,
+      "crc": 3452184994
+    },
+    "field_T": 3.0,
+    "source": "LUMC0048_hr_T2"
+  },
+  {
+    "id": "LUMC0048",
+    "protocol": "hr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0048/anat/sub-0048_acq-highres_FLAIR.nii.gz",
+      "size": 5538165,
+      "crc": 1914369383
+    },
+    "field_T": 3.0,
+    "source": "LUMC0048_hr_FLAIR"
+  },
+  {
+    "id": "LUMC0064",
+    "protocol": "lf",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0064/ses-01/anat/sub-0064_ses-01_run-1_T1w.nii.gz",
+      "size": 2352002,
+      "crc": 4064855737
+    },
+    "field_T": 0.064,
+    "source": "LUMC0064_lf_T1"
+  },
+  {
+    "id": "LUMC0064",
+    "protocol": "lf",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0064/ses-01/anat/sub-0064_ses-01_run-1_T2w.nii.gz",
+      "size": 1914374,
+      "crc": 4080502255
+    },
+    "field_T": 0.064,
+    "source": "LUMC0064_lf_T2"
+  },
+  {
+    "id": "LUMC0064",
+    "protocol": "lf",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0064/ses-01/anat/sub-0064_ses-01_run-1_FLAIR.nii.gz",
+      "size": 2255183,
+      "crc": 4055503756
+    },
+    "field_T": 0.064,
+    "source": "LUMC0064_lf_FLAIR"
+  },
+  {
+    "id": "LUMC0064",
+    "protocol": "lr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0064/anat/sub-0064_acq-lowres_T1w.nii.gz",
+      "size": 904047,
+      "crc": 133865355
+    },
+    "field_T": 3.0,
+    "source": "LUMC0064_lr_T1"
+  },
+  {
+    "id": "LUMC0064",
+    "protocol": "lr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0064/anat/sub-0064_acq-lowres_T2w.nii.gz",
+      "size": 838010,
+      "crc": 1787606614
+    },
+    "field_T": 3.0,
+    "source": "LUMC0064_lr_T2"
+  },
+  {
+    "id": "LUMC0064",
+    "protocol": "lr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0064/anat/sub-0064_acq-lowres_FLAIR.nii.gz",
+      "size": 764417,
+      "crc": 3460391985
+    },
+    "field_T": 3.0,
+    "source": "LUMC0064_lr_FLAIR"
+  },
+  {
+    "id": "LUMC0064",
+    "protocol": "hr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0064/anat/sub-0064_acq-highres_T1w.nii.gz",
+      "size": 27544577,
+      "crc": 1140546124
+    },
+    "field_T": 3.0,
+    "source": "LUMC0064_hr_T1"
+  },
+  {
+    "id": "LUMC0064",
+    "protocol": "hr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0064/anat/sub-0064_acq-highres_T2w.nii.gz",
+      "size": 39304375,
+      "crc": 3570901042
+    },
+    "field_T": 3.0,
+    "source": "LUMC0064_hr_T2"
+  },
+  {
+    "id": "LUMC0064",
+    "protocol": "hr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0064/anat/sub-0064_acq-highres_FLAIR.nii.gz",
+      "size": 6484060,
+      "crc": 3449661091
+    },
+    "field_T": 3.0,
+    "source": "LUMC0064_hr_FLAIR"
+  },
+  {
+    "id": "LUMC0066",
+    "protocol": "lf",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0066/ses-01/anat/sub-0066_ses-01_run-1_T1w.nii.gz",
+      "size": 697446,
+      "crc": 895741141
+    },
+    "field_T": 0.064,
+    "source": "LUMC0066_lf_T1"
+  },
+  {
+    "id": "LUMC0066",
+    "protocol": "lf",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0066/ses-01/anat/sub-0066_ses-01_run-1_T2w.nii.gz",
+      "size": 643360,
+      "crc": 2773911427
+    },
+    "field_T": 0.064,
+    "source": "LUMC0066_lf_T2"
+  },
+  {
+    "id": "LUMC0066",
+    "protocol": "lf",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/64mT data/sub-0066/ses-01/anat/sub-0066_ses-01_run-1_FLAIR.nii.gz",
+      "size": 626065,
+      "crc": 1383873428
+    },
+    "field_T": 0.064,
+    "source": "LUMC0066_lf_FLAIR"
+  },
+  {
+    "id": "LUMC0066",
+    "protocol": "lr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0066/anat/sub-0066_acq-lowres_T1w.nii.gz",
+      "size": 773030,
+      "crc": 4190912480
+    },
+    "field_T": 3.0,
+    "source": "LUMC0066_lr_T1"
+  },
+  {
+    "id": "LUMC0066",
+    "protocol": "lr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0066/anat/sub-0066_acq-lowres_T2w.nii.gz",
+      "size": 771802,
+      "crc": 2962145731
+    },
+    "field_T": 3.0,
+    "source": "LUMC0066_lr_T2"
+  },
+  {
+    "id": "LUMC0066",
+    "protocol": "lr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0066/anat/sub-0066_acq-lowres_FLAIR.nii.gz",
+      "size": 678223,
+      "crc": 365163216
+    },
+    "field_T": 3.0,
+    "source": "LUMC0066_lr_FLAIR"
+  },
+  {
+    "id": "LUMC0066",
+    "protocol": "hr",
+    "contrast": "T1",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0066/anat/sub-0066_acq-highres_T1w.nii.gz",
+      "size": 25257895,
+      "crc": 1222467689
+    },
+    "field_T": 3.0,
+    "source": "LUMC0066_hr_T1"
+  },
+  {
+    "id": "LUMC0066",
+    "protocol": "hr",
+    "contrast": "T2",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0066/anat/sub-0066_acq-highres_T2w.nii.gz",
+      "size": 35205695,
+      "crc": 199987548
+    },
+    "field_T": 3.0,
+    "source": "LUMC0066_hr_T2"
+  },
+  {
+    "id": "LUMC0066",
+    "protocol": "hr",
+    "contrast": "FLAIR",
+    "member": {
+      "name": "Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research v3/Data/3T data/sub-0066/anat/sub-0066_acq-highres_FLAIR.nii.gz",
+      "size": 5645590,
+      "crc": 3737604722
+    },
+    "field_T": 3.0,
+    "source": "LUMC0066_hr_FLAIR"
+  }
+]

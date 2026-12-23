@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Atlas MRI · 间接定位独立实验</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header><div class="wrapper">
+  <a class="brand" href="#summary"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 10 16 3 30 10 16 17ZM2 16 16 23 30 16M2 22 16 29 30 22" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2.5"/></svg>Atlas MRI</a>
+  <nav><a href="#distribution">误差分布</a><a href="#coverage">层组命中</a><a href="#viewer">逐例看图</a><a href="#protocol">实验方法</a></nav>
+  <span class="offline">离线报告</span>
+</div></header>
+<main class="wrapper" id="summary">
+ <div class="intro">
+   <div class="overline">三片定位像　/　人工标志对照　/　回顾性留出实验</div>
+   <h1>没有目标分割，能靠邻近结构定位吗？</h1>
+   <p>用 60 份原始全脑影像模拟 180 次不同头位的扫描。推理只使用三张定位像、固定图谱和预训练配准模型。所有预测封存后，才读取个体人工点计算误差。</p>
+   <div class="picker" role="group" aria-label="实验目标"><button data-target="pineal" aria-pressed="true">松果体<span>主实验</span></button><button data-target="pmj" aria-pressed="false">中脑脑桥交界<span>探索</span></button></div>
+ </div>
+ <section class="snapshot" id="snapshot">
+  <div class="title-line"><div><div id="tag" class="overline"></div><h2 id="headline"></h2></div><span class="stamp">三维中心误差 · 越小越好</span></div>
+  <div class="twocol" id="cards"></div>
+  <div id="finding" class="callout"></div>
+  <div id="distribution" class="title-line"><div><h2>每个人的定位误差</h2><p class="cap">一个点代表一人三次头位的平均误差。箱内竖线是中位数，箱体覆盖中间 50%，须线延伸到 1.5 倍四分位距内的最远观测。</p></div>
+    <label class="ctrl" id="scale-toggle"><input type="checkbox" id="linear">线性刻度</label>
+  </div>
+  <div class="twocol" id="plots"></div>
+  <p id="plot-note" class="cap"></p>
+  <div class="forfigure">Atlas MRI　·　AFIDs 回顾性实验　/　每位受试者 3 个新头位　/　T1w 重采样模拟　/　仅供教学</div>
+ </section>
+ <section>
+   <div class="title-line"><div><h2>几何关系和局部搜索各起了多大作用？</h2><p class="cap">下面的差值都用 B+C 减去对照，负值表示 B+C 误差更低。置信区间以受试者为单位配对重抽样 10,000 次。</p></div></div>
+   <div class="scroll"><table id="pairs"></table></div>
+   <p class="cap" id="test-note"></p>
+ </section>
+ <section id="coverage">
+   <h2>一个点命中了哪几层？</h2>
+   <p class="desc">每次规划 19 层矢状位切片，层厚 1 mm、无间隔。人工点必须同时落在面内视野和对应层厚内。三维距离还考虑面内偏移，所以大范围覆盖与精确居中应分开判断。</p>
+   <div class="twocol" id="rates"></div>
+   <details><summary>查看全部方法的误差、命中率与跨头位重复性</summary>
+    <div class="scroll"><table id="fulltable"></table></div>
+    <p class="cap">法向误差为人工点到推荐层平面的垂直距离。重复性用反变换回原空间的三个预测点相对个体均值的均方根距离衡量，越小越稳定。所有距离单位均为 mm。重复性高仍可能存在系统性偏移。</p>
+   </details>
+ </section>
+ <section id="viewer">
+   <div class="title-line"><div><div id="case-tag" class="overline"></div><h2>核对实际推荐层与人工点</h2></div><label class="ctrl"><input type="checkbox" id="marks" checked>显示标记</label></div>
+   <div class="controls">
+    <label>队列<select id="cohort"><option value="SNSX">SNSX · 7 T</option><option value="LHSCPD">LHSCPD · 1.5 T 增强</option></select></label>
+    <label>受试者<select id="person"></select></label>
+    <label>随机头位<select id="trial"><option value="1">第 1 次</option><option value="2">第 2 次</option><option value="3">第 3 次</option></select></label>
+    <div class="casebtns"><button id="typical">中位病例</button><button id="worst">最大误差病例</button></div>
+   </div>
+   <div class="lightbox">
+    <div class="twocol">
+     <figure><figcaption>Agent 推荐层<span id="actual-desc"></span></figcaption>
+       <div class="film" id="actual-film"><img alt="按封存规划模拟采集的推荐层" id="actual"><i id="prediction-dot" class="marker center"></i><i class="marker reference" id="actual-label"></i></div>
+     </figure>
+     <figure><figcaption>人工点居中重切<span>评分后生成</span></figcaption>
+       <div class="film" id="reference-film"><img alt="保持相同方向、以人工标注为中心的模拟对照层" id="reference"><i class="marker reference"></i></div>
+     </figure>
+    </div>
+    <div class="legend"><span><b class="cyan">○</b> 估计中心</span><span><b class="gold">＋</b> 人工点的平面投影</span><span>前 A 在左　后 P 在右　上 S 在上</span></div>
+    <div id="verdict"></div>
+   </div>
+   <div class="case-grid">
+    <div><h3>这次配准看到的全部输入</h3><div class="scouts"><img id="scouts" alt="横断、冠状和矢状定位像"><div><span>横断位</span><span>冠状位</span><span>矢状位</span></div></div><p id="motion" class="cap"></p></div>
+    <div><h3>同一次扫描的对照</h3><div id="case-metrics"></div><p id="match" class="cap"></p></div>
+   </div>
+   <p class="cap">左图为按计划实际采集的第 10 层。右图保持相同角度，把视野中心移到人工标志，仅用于核对位置。两图独立调窗。点在层外时，左图的金色虚线标记只表示投影。若超出视野则隐藏该标记。人工标注没有提供专家选定的切片角度或完整器官边界。</p>
+   <p class="cap">中位病例先选个人均值最接近组内中位数的受试者，再选误差最接近其均值的头位。最大误差病例先选个人均值最高者，再选其最差头位。可展开全部受试者逐次复核。</p>
+ </section>
+ <section>
+   <div class="overline">评分后分析 · 不改变主实验</div>
+   <h2>偏差主要来自哪里？</h2>
+   <p class="desc">排除 4 号和 14 号测试点，使用其余 30 个人工标志拟合独立的 AC–PC 及中线参考坐标系。把同一条图谱规则分别放到这个参考系和 B 的配准结果中，以区分规则偏差与头位偏差。</p>
+   <div class="scroll"><table id="diagnostic"></table></div>
+   <p class="cap">参考系下的规则误差仍包含个体解剖差异与标注噪声。各项为向量长度的均值，不能直接相加。人工参考只用于这项事后核查。</p>
+   <div id="diagnostic-note" class="callout"></div>
+ </section>
+ <section id="protocol">
+   <div class="overline">可复核记录</div><h2>方法与独立性</h2>
+   <ol class="steps">
+    <li><strong>固定任务与几何</strong><p id="method-copy"></p></li>
+    <li><strong>分开模拟器与推理程序</strong><p>以原生 NIfTI 的坐标零点为扫描中心。各轴平移在 ±10 mm 内，旋转轴随机，总角度小于 10°，将角度范围等分为三段，每人每段取一次。模拟器产生三张 161 × 161、面内 1.5 mm、层厚 5 mm 的正交定位像。它们是带噪声的 T1w 厚层重采样，未模拟真实 GRE 脉冲序列。</p></li>
+    <li><strong>用 B 确定头位，用 C 核对参照</strong><p>C 在同一组三片中按原算法匹配可见的分割参照。参照可用时按共同位移修正观察窗，缺少的部分按零位移计算。局部位移超过 4 mm 或各参照相差超过 4 mm 时保留原位置。所有退回初始位置和建议复核的结果均纳入分析。</p><p id="evidence"></p></li>
+    <li><strong>锁定预测后再读人工点</strong><p>本次推理不读取人工点文件、被试全脑、扰动参数或图谱目标坐标。训练、验证、配准主测试、规划及场强补充组的编号与影像哈希均无重合。60 人曾用于历史配准检查，图谱标志也曾在早期项目中查阅。此次独立的是定位任务、盲推理和新头位，不能当作全新外部人群的前瞻验证。</p></li>
+    <li><strong>区分人工监督的用途</strong><p>B 在其他 92 人上训练，其中 12 名 SNSX 训练者的人工点曾用于整体头位监督，包含 4 号与 14 号对中线拟合的贡献。B 未学习这两个目标的专用回归。A 使用固定 MNI 图像，不加载训练权重。两者都沿用既有图谱 AC、PC 基线。评分中的直接迁移对照在封存之后才使用图谱对应人工点。</p></li>
+   </ol>
+   <details open><summary>刚性对照的 4 次失败与补救</summary><p id="failures"></p></details>
+   <details><summary>适用范围与数据来源</summary>
+    <p>六个观察窗中有两个接受了点位评估。第三脑室、第四脑室、下丘脑和脑桥只做了软件检查，不能根据这两个标志推断定位精度。此实验没有评估开放式语言模型、语音转写、器官分割、临床可用性或真实扫描仪性能。5 mm 是项目评价尺度，不能作为临床阈值。</p>
+    <p>原始影像来自 <a href="https://doi.org/10.18112/openneuro.ds004470.v1.0.1">Lau 等的 SNSX</a> 和 <a href="https://doi.org/10.18112/openneuro.ds004471.v1.0.1">Abbass 等的 LHSCPD</a>，均按 CC0 发布。后者为帕金森病患者术前钆增强数据。两组在人群、场强、序列与采集流程上同时存在差异，不能把表现差异单独归因于场强。</p>
+    <p>人工标志来自 <a href="https://www.nature.com/articles/s41597-023-02330-9">Taha 等的 AFIDs 数据论文</a>、<a href="https://github.com/afids/afids-data">AFIDs 数据库</a>和<a href="https://afids.readthedocs.io/en/latest/AFIDSprotocol.html">人工放点规范</a>，按 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 署名。对坐标进行已知刚体变换并用于评分。模板为 <a href="https://github.com/templateflow/tpl-MNI152NLin6Asym">MNI152NLin6Asym</a>，丘脑与脑干参照来自 Harvard–Oxford。解剖背景见<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3675249/">松果体区影像解剖</a>及<a href="https://www.ncbi.nlm.nih.gov/books/NBK560589/">脑桥解剖</a>。定位公式由本项目设定。</p>
+   </details>
+   <details><summary>封存时间与 SHA-256</summary><div id="hashes"></div></details>
+   <h3>下载复核数据</h3><div id="downloads" class="casebtns"></div>
+   <p class="cap">CSV 表的 rigid 或 A_star 表示含 4 次补救的刚性敏感性对照。diagnostic.csv 的 a_failed 标出这些记录。labelled 仅用于封存后比较。</p>
+ </section>
+</main>
+<footer>Atlas MRI　/　BME1332　·　仅供课程研究与教学　·　无真实设备接口</footer>
+<noscript>请在支持 JavaScript 的浏览器中打开此离线报告。</noscript>
+<script>const D=__DATA__,PIX=__IMAGES__,FILES=__FILES__;</script>
+<script>/*SCRIPT*/</script>
+</body>
+</html>

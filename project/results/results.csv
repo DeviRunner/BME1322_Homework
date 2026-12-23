@@ -1,0 +1,36 @@
+﻿panel,kind,test_id,cohort,metric,unit,first,first_value,second,second_value,n,sample_unit,method,family,p_raw,p_holm,p_holm_344,source
+2,comparison,2-本地-Agent,四类中文请求,宏平均 F1,F1,本地,0.647235736399823,Agent,0.761437908496732,40,题,按题交换两版预测的双侧精确置换,宏 F1 原 6 项加本地与 Sol 共 7 项,0.125,0.4375,,evidence/questions.csv|evidence/other_f1_p.csv
+2,comparison,2-本地-Sol,四类中文请求,宏平均 F1,F1,本地,0.647235736399823,Sol,0.8986215538847118,40,题,按题交换两版预测的双侧精确置换,宏 F1 原 6 项加本地与 Sol 共 7 项,0.0052490234375,0.0367431640625,,evidence/questions.csv|evidence/other_f1_p.csv
+2,comparison,2-Agent-Sol,四类中文请求,宏平均 F1,F1,Agent,0.761437908496732,Sol,0.8986215538847118,40,题,按题交换两版预测的双侧精确置换,宏 F1 原 6 项加本地与 Sol 共 7 项,0.109375,0.4375,,evidence/questions.csv|evidence/other_f1_p.csv
+3A,comparison,3A-V1-V2,双语规划任务,完整规划正确率,%,V1,60.416666666666664,V2,89.58333333333333,24,个双语任务,双语任务整体交换的双侧精确置换,主协议 3 项,0.00390625,0.0078125,,evidence/tasks.csv
+3A,comparison,3A-V1-V3,双语规划任务,完整规划正确率,%,V1,60.416666666666664,V3,93.75,24,个双语任务,双语任务整体交换的双侧精确置换,主协议 3 项,0.001953125,0.005859375,,evidence/tasks.csv
+3B,comparison,3B-V1-V2,Chu,实采 T2 夹角,deg,V1,17.501793086295645,V2,4.303134415972006,18,人,逐人均值差的双侧精确符号翻转,海马 4 个不同终点,7.62939453125e-06,3.0517578125e-05,,evidence/angles.csv
+3B,reused,3B-V1-V2,Chu,实采 T2 夹角,deg,V1,17.501793086295645,V3,4.303134415972006,18,人,逐人均值差的双侧精确符号翻转,海马 4 个不同终点,7.62939453125e-06,3.0517578125e-05,,evidence/angles.csv
+4A,comparison,4A-A-B,IXI+Leipzig,视野角点偏差,mm,A,20.691455899172496,B,7.398757126958132,58,人,双侧配对 t 检验,配准和规划主比较 10 项,5.015381047857423e-06,4.513842943071681e-05,0.0015898757921708033,evidence/paired.csv|evidence/sensitivity.csv
+4A,comparison,4A-A-C,IXI+Leipzig,视野角点偏差,mm,A,20.691455899172496,C,4.158753152877187,58,人,双侧配对 t 检验,配准和规划主比较 10 项,2.3628982329319568e-08,2.362898232931957e-07,7.915709080322055e-06,evidence/paired.csv|evidence/sensitivity.csv
+4A,comparison,4A-B-C,IXI+Leipzig,视野角点偏差,mm,B,7.398757126958132,C,4.158753152877187,58,人,双侧配对 t 检验,配准和规划主比较 10 项,0.015400122913584653,0.07700061456792326,1.0,evidence/paired.csv|evidence/sensitivity.csv
+4B,comparison,4B-A-B,IXI+Leipzig,AC-PC 达标率,%,A,62.64367816091954,B,74.3295019157088,58,人,双侧配对 t 检验,配准和规划主比较 10 项,0.0171724006320608,0.07700061456792326,1.0,evidence/paired.csv|evidence/sensitivity.csv
+5A,comparison,5A-A-C,UNC,目标相对含量,%,A,78.08663033833916,C,80.99600893133868,10,人,双侧配对 t 检验,配准和规划主比较 10 项,0.005150447625264232,0.03090268575158539,1.0,evidence/paired.csv|evidence/sensitivity.csv
+5B,comparison,5B-A-B,UNC,重摆位偏移,mm,A,2.005946492917942,B,2.0059830398229943,10,人,双侧配对 t 检验,配准和规划主比较 10 项,0.2881134132587986,0.7014547483286556,1.0,evidence/paired.csv|evidence/sensitivity.csv
+5B,comparison,5B-A-C,UNC,重摆位偏移,mm,A,2.005946492917942,C,3.401447789453851,10,人,双侧配对 t 检验,配准和规划主比较 10 项,7.023531755046616e-06,5.6154525318670065e-05,0.002191538514278645,evidence/paired.csv|evidence/sensitivity.csv
+5B,comparison,5B-B-C,UNC,重摆位偏移,mm,B,2.0059830398229943,C,3.401447789453851,10,人,双侧配对 t 检验,配准和规划主比较 10 项,7.019315664833758e-06,5.6154525318670065e-05,0.002191538514278645,evidence/paired.csv|evidence/sensitivity.csv
+6A,comparison,6A-NFBS 原始实采-NFBS Agent,NFBS,相对离散度 D,%FOV,NFBS 原始实采,4.790635020734687,NFBS Agent,1.2032926512384405,125,人,以 D² 差为统计量，逐人整组交换，蒙特卡洛 + 1,07a 跨人 3 队列,0.000984995075024625,0.00196999015004925,,evidence/points.csv|evidence/grids.csv
+6A,comparison,6A-SNSX 原始实采-SNSX Agent,SNSX,相对离散度 D,%FOV,SNSX 原始实采,5.6703189960959595,SNSX Agent,2.1763251580429372,20,人,以 D² 差为统计量，逐人整组交换，精确,07a 跨人 3 队列,0.007160186767578125,0.007160186767578125,,evidence/points.csv|evidence/grids.csv
+6A,comparison,6A-IXI 原始实采-IXI Agent,IXI,相对离散度 D,%FOV,IXI 原始实采,7.61629620138199,IXI Agent,1.3086689573350518,40,人,以 D² 差为统计量，逐人整组交换，蒙特卡洛 + 1,07a 跨人 3 队列,1.4999925000374999e-05,4.4999775001124996e-05,,evidence/points.csv|evidence/grids.csv
+6B,comparison,6B-NFBS 原始实采-NFBS Agent,NFBS,去平移后的 D,%FOV,NFBS 原始实采,1.287707069061784,NFBS Agent,0.7626975343251898,125,人,以 D² 差为统计量，逐人整组交换，蒙特卡洛 + 1,07b 跨人 3 队列,0.000279998600007,0.000559997200014,,evidence/points.csv|evidence/grids.csv
+6B,comparison,6B-SNSX 原始实采-SNSX Agent,SNSX,去平移后的 D,%FOV,SNSX 原始实采,2.69307379383097,SNSX Agent,1.9117441433689288,20,人,以 D² 差为统计量，逐人整组交换，精确,07b 跨人 3 队列,0.42963409423828125,0.42963409423828125,,evidence/points.csv|evidence/grids.csv
+6B,comparison,6B-IXI 原始实采-IXI Agent,IXI,去平移后的 D,%FOV,IXI 原始实采,1.532497689948657,IXI Agent,0.9066154178942496,40,人,以 D² 差为统计量，逐人整组交换，蒙特卡洛 + 1,07b 跨人 3 队列,0.00012999935000325,0.00038999805000974994,,evidence/points.csv|evidence/grids.csv
+7,descriptive,,NFBS,全脑质心跨人距离 D,mm,原始实采,12.110614823642008,Agent,2.2004582763504703,125,人,,,,,,evidence/points.csv
+8,case,,Tullo,轴位图窗匹配次数,次,方向匹配,3,中心达标,2,3,同一影像的摆位,,,,,,evidence/paper.csv
+9,descriptive,,LHSCPD,松果体平均三维误差,mm,文件原点自动选模板,13.338406130347812,,,40,人，每人三次,,,,,,evidence/transfer.csv
+9,descriptive,,LHSCPD,松果体误差≤5 mm,%,文件原点自动选模板,40.833333333333336,,,120,次摆位,,,,,,evidence/transfer.csv
+9,descriptive,,LHSCPD,模板误选,次,文件原点自动选模板,69,,,120,次摆位,,,,,,evidence/transfer.csv
+9,descriptive,,SNSX,松果体平均三维误差,mm,文件原点自动选模板,3.003239637074406,,,20,人，每人三次,,,,,,evidence/transfer.csv
+9,descriptive,,SNSX,松果体误差≤5 mm,%,文件原点自动选模板,91.66666666666666,,,60,次摆位,,,,,,evidence/transfer.csv
+9,descriptive,,SNSX,模板误选,次,文件原点自动选模板,0,,,60,次摆位,,,,,,evidence/transfer.csv
+9,case,,LHSCPD,扰动前 AC-PC 中点距原点,mm,失败例,101.76758889734748,,,1,次摆位,,,,,,evidence/transfer.csv|evidence/geometry.csv
+9,case,,LHSCPD,失败例横向距离,mm,标志距中心,60.584173067199885,半视野宽,36.0,1,次摆位,,,,,,evidence/geometry.csv
+10,case,,LHSCPD,松果体三维误差,mm,文件原点 / 自动 T2,65.93767388653207,,,1,同一次摆位,,,,,,evidence/replay.csv
+10,case,,LHSCPD,松果体三维误差,mm,文件原点 / 指定 T1,55.0735686323683,,,1,同一次摆位,,,,,,evidence/replay.csv
+10,case,,LHSCPD,松果体三维误差,mm,网格中心 / 自动 T2,17.379267748764047,,,1,同一次摆位,,,,,,evidence/replay.csv
+10,case,,LHSCPD,松果体三维误差,mm,网格中心 / 指定 T1,3.2141724420823032,,,1,同一次摆位,,,,,,evidence/replay.csv

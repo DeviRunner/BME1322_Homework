@@ -1,0 +1,71 @@
+{
+  "dataset": "OpenNeuro ds004470 v1.0.1",
+  "acquisition": "native-space 7T MP2RAGE T1w, no prior MNI warp used",
+  "development": [
+    "sub-C001",
+    "sub-C002",
+    "sub-C003",
+    "sub-C004",
+    "sub-C005",
+    "sub-C006",
+    "sub-C007",
+    "sub-C008",
+    "sub-C009",
+    "sub-C010",
+    "sub-C011",
+    "sub-C012"
+  ],
+  "held_out": [
+    "sub-C013",
+    "sub-C015",
+    "sub-C016",
+    "sub-C018",
+    "sub-C019",
+    "sub-C020",
+    "sub-C021",
+    "sub-C022",
+    "sub-C023",
+    "sub-C024",
+    "sub-C025",
+    "sub-C026",
+    "sub-C027",
+    "sub-C028",
+    "sub-C029",
+    "sub-C030",
+    "sub-C031",
+    "sub-C032",
+    "sub-C033",
+    "sub-C034"
+  ],
+  "unit_of_analysis": "subject, one primary perturbation per subject",
+  "primary_trial": 1,
+  "stability_trials": [
+    0,
+    2
+  ],
+  "seed": 1332,
+  "perturbations": "0: identity. 1 and 2: uniform direction with magnitude U(1,5) degrees, independent translation uniform in ball of radius 0.95 mm; scanner RAS+ origin is pivot.",
+  "scout": "axial, coronal and sagittal 161x161, 1.5 mm pitch, 5 mm slab, center 0. Seven sub-samples, 0.48 px Gaussian, exponent 0.82 and magnitude noise sigma 0.018.",
+  "control_input_mm": 1.5,
+  "primary_plan": "whole-acpc",
+  "secondary_plans": [
+    "whole-callosal",
+    "whole-midline",
+    "whole-stem"
+  ],
+  "A": "Scout-only 6DOF wNCC directly to MNI, Gaussian support [22,36,19] mm centered at [0,-16,-2] mm.",
+  "B": "Full 3D input, SimpleITK Mattes MI to 12-person dev population mean with 3 rotation starts.",
+  "C": "Secondary ablation, scout-only 75% development appearance / 25% MNI and wider Gaussian weighting. Shares development appearance with B.",
+  "reference": "Held-out manual AFIDs define AC–PC, mid-sagittal direction and offset for quantitative evaluation. Not used by the models.",
+  "primary_metrics": [
+    "unoriented normal angle (degrees)",
+    "absolute displacement of planned stack center along reference normal (mm)",
+    "3D distance of stack centers (mm)"
+  ],
+  "joint_thresholds": {
+    "angle_deg": 5,
+    "normal_offset_mm": 3
+  },
+  "guard": "The paired 5 degree and 3 mm threshold is a partial course target only, not a clinical acceptance test. No independent manual FOV boxes.",
+  "analysis": "Use every subject including QC flags. No tuning after held-out scores are produced. Report missing outcomes. Secondary tests do not increase n. Baseline zero additional pose assumes scanner RAS = MNI RAS."
+}

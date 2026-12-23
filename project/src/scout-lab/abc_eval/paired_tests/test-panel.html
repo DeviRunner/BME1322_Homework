@@ -1,0 +1,135 @@
+<section id="inference" aria-labelledby="inf-header">
+<style>
+.abc-lower{display:none!important}
+#inference{margin-top:18px;padding-top:13px;border-top:1px solid var(--border);font-variant-numeric:tabular-nums}
+#inference h2{font-size:17px;margin:0;font-weight:650}
+#inference .inf-top{display:flex;gap:8px 20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+#inference .inf-cap,#inference .inf-note{font-size:13px;color:var(--muted-foreground);margin:6px 0}
+#inference .inf-row{display:grid;align-items:baseline;gap:9px 14px;grid-template-columns:.66fr 1fr 1.7fr .72fr .95fr 1fr .75fr;padding:8px 11px}
+#inference .inf-head{font-size:13px;background:var(--soft);border-radius:6px}
+#inference .inf-row>span:not(:nth-child(1)){text-align:right}
+#inference .inf-row small{display:none}
+#inference .inf-result+.inf-result{border-top:1px solid var(--border)}
+#inference .inf-result{font-size:14.2px}
+#inference .inf-hit{color:var(--head);font-weight:700}
+#inference #inf-data{margin:8px 0}
+#inference .inf-none{background:var(--soft);padding:9px 12px;border-radius:6px}
+#inference .inf-explain{color:var(--muted-foreground);margin-top:10px;font-size:13px}
+@media(max-width:890px){
+  #inference .inf-head{display:none}
+  #inference .inf-result{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px 12px;padding:8px 0}
+  #inference .inf-row>span:not(:nth-child(1)){text-align:left}
+  #inference .inf-row small{display:block;font-size:12px;font-weight:400;color:var(--muted-foreground)}
+  #inference .inf-result>span:nth-child(1){grid-column:1/-1;color:var(--head);font-weight:650}
+  #inference .inf-result>span:nth-child(3){grid-column:2/-1}
+  #inference .inf-result>span:nth-child(7){display:none}
+}
+</style>
+<div class="inf-top">
+  <h2 id="inf-header">双侧配对 t 检验</h2>
+  <button type="button" id="inf-export">导出检验结果 CSV</button>
+</div>
+<div id="inf-cap" class="inf-cap"></div>
+<div id="inf-data" role="table" aria-label="双侧配对 t 检验" aria-live="polite"></div>
+<div id="inf-note" class="inf-note"></div>
+</section>
+<script type="application/json" id="inf-payload">__TESTS__</script>
+<script>
+(()=>{
+const by=id=>document.getElementById(id)
+const root=by("abc-scout-comparison")
+const data=JSON.parse(by("inf-payload").textContent)
+const current=()=>data[root.dataset.selection]
+const pText=p=>p===null?"—":(p<.0001?p.toExponential(2):p.toFixed(4)).replace("-","−")
+const nText=(x,prec=2,signed=false)=>{
+  if(x==null)return "—"
+  if(Math.abs(x)<.5*10**(-prec))x=0
+  return (signed&&x>0?"+":"")+x.toFixed(prec).replace("-","−")
+}
+const rowText=r=>{
+  const n=r.delta!==0&&Math.abs(r.delta)<.001?5:2
+  const ci=r.lower95==null?"—":"["+nText(r.lower95,n,true)+", "+nText(r.upper95,n,true)+"]"
+  return [r.contrast.replace("-"," − "),nText(r.delta,n,true),ci,nText(r.t),pText(r.p_raw),pText(r.p_holm),nText(r.cohen_dz)]
+}
+const headers=["比较","平均差","95% t 区间","t","原始 p","Holm p","配对 dᶻ"]
+function noteFor(rows){
+  const a=rows[0], some=rows.find(r=>r.status==="tested")
+  let sum=""
+  if(a.status==="repeated_sessions_one_person")sum="40 次实扫来自同一人，不能据此做受试者间的统计推断。"
+  else if(a.status==="descriptive_small_n")sum="独立受试者不足 5 人，本次分析只报告描述性差值。"
+  else if(!some)sum="所有人的配对差值均相同，无法估计 t 统计量。"
+  else{
+    const family=a.holm_family==="overview"?"总图":"补充分析"
+    sum=family+"共 "+some.family_size+" 项比较，统一做 Holm 校正。95% t 区间未作多重校正。"
+    if(rows.some(r=>r.status==="zero_variance"))sum+=" 横线表示差值没有变异，无法检验。"
+    else sum+=" 校正后 p < 0.05 的结果用粗体标出。"
+  }
+  return sum
+}
+function paint(){
+  const rows=current(),a=rows[0],som=rows.find(r=>r.status==="tested")
+  const u=a.units==="pp"?"百分点":a.units
+  const cap=a.people+" 人"+(som?"  ·  df = "+som.df:"")+"  ·  前者减后者（"+u+"）  ·  事后探索"
+  by("inf-cap").textContent=cap
+  by("inf-note").textContent=noteFor(rows)
+  const body=by("inf-data")
+  body.replaceChildren()
+  function create(texts,r){
+    const el=document.createElement("div")
+    el.className="inf-row "+(r?"inf-result":"inf-head")
+    el.setAttribute("role","row")
+    texts.forEach((v,i)=>{
+      const cell=document.createElement("span")
+      cell.setAttribute("role",r?"cell":"columnheader")
+      if(r&&i!==0){
+        const header=document.createElement("small")
+        header.textContent=headers[i]
+        cell.append(header)
+      }
+      cell.append(document.createTextNode(v))
+      if(r&&i===5&&r.p_holm!==null&&r.p_holm<.05)cell.classList.add("inf-hit")
+      el.append(cell)
+    })
+    body.append(el)
+  }
+  if(som){
+    create(headers,null)
+    rows.forEach(r=>create(rowText(r),r))
+  }else{
+    const el=document.createElement("div")
+    el.className="inf-none"
+    el.textContent=rows.map(r=>rowText(r).slice(0,2).join("  ")).join("      ·      ")
+    body.append(el)
+  }
+}
+root.addEventListener("abc-view",paint)
+paint()
+by("inf-export").addEventListener("click",()=>{
+  const rows=current(),keys=Object.keys(rows[0])
+  const csv=[keys.join(","),...rows.map(r=>keys.map(k=>r[k]??"").join(","))].join("\r\n")
+  const blob=new Blob(["\uFEFF"+csv+"\r\n"],{type:"text/csv;charset=utf-8"})
+  const uri=URL.createObjectURL(blob)
+  const a=document.createElement("a")
+  a.href=uri
+  a.download="MRI_ttest_"+root.dataset.selection.split("/").join("_")+".csv"
+  document.body.appendChild(a)
+  a.click()
+  a.remove()
+  setTimeout(()=>URL.revokeObjectURL(uri),5000)
+  by("notice").textContent="已准备检验结果 CSV 文件"
+})
+root.addEventListener("vector-table",e=>{
+  const {label,add}=e.detail
+  const rows=current()
+  const x=[32,156,302,553,654,783,918]
+  const content=[headers,...rows.map(rowText)]
+  label(32,549,"双侧配对 t 检验    /    "+by("inf-cap").textContent,16,true)
+  content.forEach((line,i)=>line.forEach((v,j)=>{
+    const r=rows[i-1]
+    const flag=r&&j===5&&r.p_holm!==null&&r.p_holm<.05
+    label(x[j],587+i*30,v,15,i===0||flag,flag?"#006d68":"#162f42")
+  }))
+  label(32,624+rows.length*30,noteFor(rows),13,false,"#445970")
+})
+})()
+</script>

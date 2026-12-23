@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';img-src data:;style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>Atlas MRI · 定位知识库三版对照</title>
+<style>
+*{box-sizing:border-box}body{background:#edf3f6;color:#16374c;margin:0;font:16px/1.75 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}nav{display:flex;justify-content:center;flex-wrap:wrap;gap:14px 26px;margin:24px auto;font-size:14px}
+a{color:#006d67;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#93c7c0}a:hover{color:#1e568d}
+.sheet{background:white;margin:20px auto 30px;width:min(100%,960px);padding:44px 60px;box-shadow:0 4px 16px #354c5908;display:flex;flex-direction:column;gap:14px}
+.line,footer{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#007a70;font-weight:600;letter-spacing:.05em;border-bottom:1.5px solid #dce7ea;padding:0 0 10px}
+.line span,footer{color:#5d7181}footer{border:0;border-top:1px solid #dce7ea;padding:12px 0 0;margin-top:auto;letter-spacing:0;font-weight:400}
+h1,h2,p,figure{margin:0}h1{font-size:32px;line-height:1.4;letter-spacing:-.02em;color:#0e3045}h2{font-size:20px;line-height:1.4;color:#0e3045;margin-top:8px}
+.lead{color:#274b60;font-size:17.5px}.small{color:#506a7a;font-size:14px}.graph{width:100%;max-width:100%;height:auto;display:block}
+.note{background:#edfaf6;border-left:4px solid #128477;padding:13px 16px;color:#164d4b;line-height:1.75}.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:14.5px}th,td{text-align:right;border-bottom:1px solid #dae5e9;padding:7px 10px}th{background:#eef4f8;font-weight:600;color:#3c576a}th:first-child,td:first-child{text-align:left}.summary tr:last-child{font-weight:700;background:#f3faf8}.summary td:last-child,.geometry td:nth-child(4){color:#00766a;font-weight:600}.films{display:grid;grid-template-columns:1fr 1fr;gap:14px}.films figure{background:#08151e;display:flex;flex-direction:column;justify-content:space-between}
+.films img{display:block;width:100%;object-fit:contain;aspect-ratio:1.77;background:#05080b}figcaption{color:#f2f5fa;background:#102f45;font-size:14px;padding:6px 12px}
+.filters{display:flex;gap:14px}.filters>*{min-width:0;padding:12px;font:inherit;font-size:15px;border:1px solid #ccdbe2;background:white;color:#16374c;border-radius:8px}.filters input{flex:1}
+details{border-top:1px solid #dce7ea}summary{cursor:pointer;font-size:15px;display:flex;gap:16px;padding:13px 0;align-items:baseline}summary span{color:#526c80;min-width:63px;font-size:13px}summary:before{content:"+";color:#008075;font-weight:bold}details[open] summary:before{content:"−"}summary b{font-weight:500;flex:1}summary i{font-style:normal;display:flex;gap:6px}summary small{white-space:nowrap;border-radius:6px;padding:2px 6px;font-size:13px}.ok{background:#e7f6f1;color:#00665a}.no{color:#954619;background:#fff0e7}
+.record{padding:15px 22px;margin-bottom:14px;background:#f2f7fa;font-size:14px}.record p{margin:6px 0}.rule{margin-bottom:-12px}
+@media(max-width:740px){.sheet{padding:28px 16px;margin:14px 0}.line{font-size:11px}h1{font-size:25px}h2{font-size:18px}body,.lead{font-size:15px}.films{gap:8px}figcaption{font-size:11px;padding:4px}summary{gap:6px;flex-wrap:wrap}summary i{width:100%;margin-left:20px}.filters{flex-wrap:wrap;gap:8px}.filters input{flex-basis:100%}.filters select{width:100%}nav{gap:12px}}
+@page{size:A4;margin:0}
+@media print{html,body{background:white;-webkit-print-color-adjust:exact;print-color-adjust:exact}body{font-size:14px;line-height:1.62}
+nav,.appendix{display:none}.sheet{gap:11px;margin:0;width:210mm;min-height:296.4mm;box-shadow:none;padding:12mm 15mm 10mm;break-after:page;break-inside:avoid}.sheet#s3{break-after:auto}
+h1{font-size:27px}h2{font-size:18px;margin-top:4px}.line,footer{font-size:11.5px}.small{font-size:12.5px}.lead{font-size:15px}.note{padding:10px 12px}
+.tablewrap{overflow:visible}table{font-size:13px}td,th{padding:5px 8px}.geometry{font-size:12.5px}.films{gap:10px}figcaption{font-size:12px}footer{padding-top:8px}.graph{width:100%}}
+</style>
+</head><body>
+<nav><a href="#s1">定位协议</a><a href="#s2">跨人扫描</a><a href="#s3">论文回放</a><a href="#detail">逐题查看与知识库</a></nav>
+<!--REPORT-->
+<script>
+const node=id=>document.getElementById(id);
+function filter(){
+ const q=node("query").value.trim().toLowerCase(),v=node("status").value;let n=0;
+ for (const d of document.querySelectorAll("#items details")){
+    d.hidden=!(d.dataset.status.split(" ").includes(v)&&d.textContent.toLowerCase().includes(q));if(!d.hidden)n++;
+ }
+ node("count").textContent="显示 "+n+" / 60 条　·　✓ 符合任务要求　× 未满足";
+}
+node("query").oninput=filter;node("status").onchange=filter;filter();
+</script>
+</body></html>

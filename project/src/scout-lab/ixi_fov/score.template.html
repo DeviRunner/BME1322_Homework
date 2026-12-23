@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>人工与 Agent 的同片配对评分</title>
+<style>
+:root{font:15px/1.65 "Microsoft YaHei",system-ui,sans-serif;color:#193347;background:#f3f7f8}
+*{box-sizing:border-box}main{max-width:1100px;margin:auto;padding:36px 20px}h1,h2,p{margin:0}h1{font-size:26px}h2{font-size:17px}
+.tag{font-weight:bold;color:#047d72;letter-spacing:.09em;font-size:13px;margin-bottom:5px}
+section{background:white;margin:22px 0;padding:22px;border:1px solid #d3e0e6;border-radius:11px}
+.note,small{color:#566b78;font-size:13px}label,button{display:inline-block;background:#007565;color:white;padding:8px 17px;border-radius:6px;border:0;cursor:pointer;font:inherit}
+button:focus-visible,a:focus-visible{outline:3px solid #5199b8;outline-offset:3px}
+.line{display:flex;flex-wrap:wrap;align-items:center;gap:15px}button[disabled]{background:#9bb4b4;cursor:default}
+#save{color:#006b61;background:white;border:1px solid #b8d0d1;margin-left:auto}
+#save:disabled{color:#728990}.warning{color:#9e432a}.down{color:#007969}.scroll{overflow:auto}
+table{border-collapse:collapse;font-size:14px;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:13px 9px;border-bottom:1px solid #dce7e8;text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}th{color:#516778;font-size:13px;font-weight:500;background:#f2f7f7}
+td:first-child{font-weight:bold}#summary{margin-bottom:16px;display:flex;gap:15px;align-items:center;flex-wrap:wrap}#summary small{font-weight:400}
+li{margin:5px 0}ul{padding-left:18px;margin:9px 0}footer{color:#526c7a;font-size:13px}
+@media(max-width:540px){main{padding:20px 12px}section{padding:14px}h1{font-size:22px}}
+</style></head>
+<body><main>
+<p class="tag">三片定位盲评　/　研究者端</p>
+<h1>同样三张定位像，人工和 Agent 谁摆得更一致？</h1>
+<p>每位读者独立评分。两种规划使用相同的 220 × 220 mm 视野、层厚和层数。</p>
+<section>
+<div class="line"><input type="file" accept=".json,application/json" id="file" hidden><button id="open">导入读者 JSON</button>
+<span id="state" role="status">等待真实读者记录</span><button id="save" disabled>导出 CSV</button></div>
+<p class="note" style="margin-top:14px">只在本机计算。请在读者完成盲评后使用。不会将原始实采框或模拟预测当作人工方案。</p>
+</section>
+<section id="scores" hidden>
+ <h2 id="summary"></h2>
+ <div class="scroll"><table><thead><tr><th>任务组</th><th>有效 / 总数</th><th>无法判读</th><th>未处理</th><th>人工 D</th><th>Agent D</th><th>差值</th><th>标志点全覆盖<br>人工 / Agent</th><th>脑掩膜全覆盖<br>人工 / Agent</th><th>Agent<br>复核提示</th></tr></thead><tbody id="body"></tbody></table></div>
+ <p class="note" style="margin-top:13px">单位为 mm。差值为 Agent 减人工，负值表示 Agent 的位置更集中。只比较同一批有效病例，缺测和无法判读不补值。</p>
+ <p id="extra" style="margin-top:15px"></p>
+</section>
+<section><h2>评分口径</h2>
+<ul>
+<li>主组 NFBS 125 人以人工修正的全脑掩膜质心为参考。IXI 40 人使用双侧八区的自动分割质心。SNSX 20 人使用每人 32 个人工标志。</li>
+<li>D 是不同受试者同名点投影坐标之间的均方根距离。坐标相对于各人的规划框中心，保持真实毫米尺度。即使点超出层组也保留原坐标。</li>
+<li>覆盖两列分别统计全部参考点在层组内的人数、包含整个脑掩膜的人数。后者计入半个体素的边缘。NFBS 使用人工修正掩膜，另两组使用自动掩膜。复核提示给出同一批病例中 Agent 发出警告的人数。</li>
+<li>NFBS 另用双侧丘脑、海马、尾状核和壳核的自动分割质心复核位置。八个结构属于同一个人，补充分析不增加样本量。</li>
+<li>未完成的组仅供进度核对。有效人数少于 2 时不计算距离。不同读者不能简单拼接为更多受试者。</li>
+</ul></section>
+<footer>人工定位数据必须来自盲评页实际导出的文件。研究模拟，不连接扫描仪。</footer>
+</main>
+<script type="application/json" id="refs">__BUNDLE__</script>
+<script>
+const q=id=>document.getElementById(id),ref=JSON.parse(q('refs').textContent);
+const labels={N:'NFBS · 矢状位',I:'IXI · 矢状位',S:'SNSX · 矢状位'};
+let results=[],name='';
+function local(point,p,view){
+  let [x,y,z]=point.map((v,j)=>v-p[j]);
+  const [a,b,c]=p.slice(3).map(d=>-d*Math.PI/180),C=Math.cos,S=Math.sin;
+  [x,y]=[C(c)*x-S(c)*y,S(c)*x+C(c)*y];
+  [x,z]=[C(b)*x+S(b)*z,-S(b)*x+C(b)*z];
+  [y,z]=[C(a)*y-S(a)*z,S(a)*y+C(a)*z];
+  return view==='axial'?[x,y,z]:[-y,z,x];
+}
+function D(pts){
+  if(pts.length<2)return null;
+  let n=0,s=0;
+  for(let i=0;i<pts.length;i++)for(let j=0;j<i;j++)for(let k=0;k<pts[i].length;k++){
+    const a=pts[i][k],b=pts[j][k];
+    s+=(a[0]-b[0])**2+(a[1]-b[1])**2;n++;
+  }
+  return Math.sqrt(s/n);
+}
+function maskFits(r,p){
+  const {affine:A,vertices:V}=r.support,bytes=atob(V);
+  const o=local(A.map(v=>v[3]),p,r.view);
+  const R=[0,1,2].map(i=>local(A.map(v=>v[i]),[0,0,0,...p.slice(3)],r.view));
+  const limit=[110,110,r.view==='axial'?82.5:76.5].map((d,j)=>
+     d+.0001-.5*(Math.abs(R[0][j])+Math.abs(R[1][j])+Math.abs(R[2][j])));
+  const u=i=>bytes.charCodeAt(i)+(bytes.charCodeAt(i+1)<<8);
+  for(let i=0;i<bytes.length;i+=6){
+    const x=u(i),y=u(i+2),z=u(i+4);
+    for(let j=0;j<3;j++)if(Math.abs(o[j]+R[0][j]*x+R[1][j]*y+R[2][j]*z)>limit[j])return false;
+  }
+  return true;
+}
+function score(data){
+  if(data.schema!==ref.schema||data.version!==ref.version)throw Error('盲评文件版本不匹配');
+  if(typeof data.reader!=='string'||!/^[a-zA-Z0-9_-]{1,16}$/.test(data.reader)||!data.answers||Array.isArray(data.answers)||typeof data.answers!=='object')throw Error('记录格式不正确');
+  for(const [key,v] of Object.entries(data.answers)){
+    if(!Object.hasOwn(ref.cases,key))throw Error('含未知病例');
+    if(v.state==='skip'&&['insufficient','unreliable','uncertain','other'].includes(v.reason))continue;
+    if(v.state!=='confirmed'||!Array.isArray(v.pose)||v.pose.length!==6||v.pose.some((x,j)=>!Number.isFinite(x)||Math.abs(x)>(j<3?150:45)))throw Error('中心或角度参数无效');
+  }
+  const out=[];
+  for(const [group,label] of Object.entries(labels)){
+    const pairs=Object.entries(ref.cases).filter(([,r])=>r.group===group);
+    const a=[],b=[],roi=[],refRoi=[];let skip=0,ha=0,hb=0,ma=0,mb=0,warn=0;
+    for(const [k,r] of pairs){
+      const ans=data.answers[k];if(!ans)continue;
+      if(ans.state==='skip'){skip++;continue}
+      const cloud=r.xyz.map(pt=>local(pt,ans.pose,r.view));
+      if(cloud.every(([x,y,z])=>Math.abs(x)<=110&&Math.abs(y)<=110&&Math.abs(z)<=(r.view==='axial'?82.5:76.5)))ha++;
+      if(r.gui_inside===r.gui.length)hb++;
+      if(maskFits(r,ans.pose)) ma++;
+      mb+=r.complete;warn+=r.warning;
+      if(group==='N'){roi.push(r.roi.map(pt=>local(pt,ans.pose,r.view)));refRoi.push(r.gui_roi)}
+      a.push(cloud);b.push(r.gui);
+    }
+    out.push({group,label,n:a.length,total:pairs.length,skip,pending:pairs.length-skip-a.length,
+              manual_mm:D(a),gui_mm:D(b),delta_mm:a.length>=2?D(b)-D(a):null,manual_all:ha,gui_all:hb,
+              manual_mask_complete:ma,gui_mask_complete:mb,gui_warnings:warn,
+              manual_8roi_mm:D(roi),gui_8roi_mm:D(refRoi),change_8roi_mm:roi.length>=2?D(refRoi)-D(roi):null});
+  }
+  return out;
+}
+function show(){
+  const fmt=x=>x===null?'—':x.toFixed(2);
+  q('summary').textContent='读者 '+name+' 的配对结果';
+  q('body').replaceChildren(...results.map(r=>{
+    const tr=document.createElement('tr');
+    for(const v of [r.label,r.n+' / '+r.total,r.skip,r.pending,fmt(r.manual_mm),fmt(r.gui_mm),fmt(r.delta_mm),r.n?r.manual_all+' / '+r.gui_all:'—',r.n?r.manual_mask_complete+' / '+r.gui_mask_complete:'—',r.n?r.gui_warnings:'—'])tr.insertCell().textContent=v;
+    tr.cells[6].className=r.delta_mm<0?'down':r.delta_mm>0?'warning':'';
+    return tr;
+  }));
+  const n=results[0];
+  q('extra').textContent=n.n<2?'主组有至少两人确认后，显示八个脑区的补充分析。':
+    'NFBS 八个脑区 · '+n.n+' 人　人工 '+fmt(n.manual_8roi_mm)+' mm　Agent '+fmt(n.gui_8roi_mm)+' mm　差值 '+fmt(n.change_8roi_mm)+' mm';
+  q('state').textContent='已读取 '+results.reduce((s,x)=>s+x.n,0)+' 个有效病例';
+  q('state').className='';q('scores').hidden=false;q('save').disabled=false;
+}
+q('open').onclick=()=>q('file').click();
+q('file').onchange=async e=>{
+  const f=e.target.files[0];if(!f)return;
+  try{
+    if(f.size>512000)throw Error('文件过大');
+    const j=JSON.parse(await f.text());results=score(j);name=j.reader;show();
+  }catch(err){
+    q('scores').hidden=true;q('save').disabled=true;
+    q('state').textContent='未能读取，请使用本版盲评页导出的记录。';q('state').className='warning'
+  }finally{e.target.value=''}
+};
+q('save').onclick=()=>{
+  const keys=Object.keys(results[0]);const doc=['reader,'+keys.join(','),...results.map(r=>[name,...keys.map(k=>r[k])].join(','))].join('\r\n');
+  const a=document.createElement('a');a.download='FOV-score-'+name+'.csv';a.href=URL.createObjectURL(new Blob(['\uFEFF'+doc],{type:'text/csv;charset=utf-8'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+};
+</script></body>
+</html>

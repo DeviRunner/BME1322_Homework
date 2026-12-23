@@ -1,0 +1,28 @@
+{
+  "protocol": "c3de65a09723d206b218cdd5f2cfbdbfcb6b6d91960ba7826f92999afb6edb41",
+  "initial_seal": "71b9979ea2151a5bf294bdceb5a9edcc35919985d65ce6ebd570f75922f690a4",
+  "initial_utc": "2026-12-18T08:18:40.974455+00:00",
+  "initial_unavailable": [
+    "ED01_T2",
+    "ED02_T2",
+    "ED03_T2",
+    "ED04_T2",
+    "ED06_T2",
+    "ED07_T2",
+    "ED08_T2",
+    "ED10_T2"
+  ],
+  "final_unavailable": [
+    "ED01_T2",
+    "ED02_T2",
+    "ED03_T2",
+    "ED04_T2",
+    "ED06_T2",
+    "ED07_T2",
+    "ED08_T2",
+    "ED10_T2"
+  ],
+  "initial_rows": 1968,
+  "final_rows": 1968,
+  "all_shared_scores_equal": true
+}

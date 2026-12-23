@@ -1,0 +1,310 @@
+{
+  "ED05": {
+    "preserved": 0.5235735419919213,
+    "next_reversal": 0.43469365103376695,
+    "grid": [
+      [
+        -1.0,
+        -0.0,
+        0.0,
+        127.5
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        -97.05900573730469
+      ],
+      [
+        0.0,
+        0.0,
+        2.0,
+        -52.12000274658203
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "derivative_header": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -127.5
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        -127.5
+      ],
+      [
+        0.0,
+        0.0,
+        2.0,
+        -79.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "shape": [
+      256,
+      256,
+      80
+    ],
+    "inputs": [
+      {
+        "task": "cg",
+        "type": "Grey",
+        "file": "sub-005_T1w_LeftCingulateGyrus-GreyMatterBorder_roi.nii",
+        "sha": "c4f35aecb19715fa6d735f000ce1f5a53f7b63d03c64070d864bbf1ff6981121",
+        "positive": 4570,
+        "segments": null
+      },
+      {
+        "task": "cg",
+        "type": "White",
+        "file": "sub-005_T1w_LeftCingulateGyrus-WhiteMatterBorder_roi.nii",
+        "sha": "dae24e65769b5ddb2b97b6d46fa1b7e9d0ce3ce32260115f064401814ddd90b8",
+        "positive": 4381,
+        "segments": null
+      },
+      {
+        "task": "sfg",
+        "type": "Grey",
+        "file": "sub-005_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_roi.nii",
+        "sha": "510af531d7b28cb9217e94fe5d86b661dfb500c51b2411c2172a0612a9c652a7",
+        "positive": 2746,
+        "segments": null
+      },
+      {
+        "task": "sfg",
+        "type": "White",
+        "file": "sub-005_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_roi.nii",
+        "sha": "7877cce8a8bdf2d8a9ec7b6306e18427fbc7ca85490369d993b08c84ecdf66fb",
+        "positive": 2324,
+        "segments": null
+      },
+      {
+        "task": "smg",
+        "type": "Grey",
+        "file": "sub-005_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_roi.nii",
+        "sha": "8023c6714b291e7b6b89c7fc2fca7edf2edcc457e3927440bfda4f27a917e084",
+        "positive": 597,
+        "segments": null
+      },
+      {
+        "task": "smg",
+        "type": "White",
+        "file": "sub-005_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_roi.nii",
+        "sha": "c623c3548d58456ba0e0acb7af7fc78f921491b02bc76f952988884489f930e7",
+        "positive": 485,
+        "segments": null
+      }
+    ],
+    "labels": {
+      "cg": {
+        "n": 8792,
+        "mean_index": [
+          132.397406733394,
+          148.66799363057325,
+          52.456551410373066
+        ],
+        "center": [
+          -4.897406733394007,
+          51.60898789326856,
+          52.7931000741641
+        ]
+      },
+      "sfg": {
+        "n": 5063,
+        "mean_index": [
+          137.83902824412402,
+          160.64586213707287,
+          64.66442820462177
+        ],
+        "center": [
+          -10.339028244124023,
+          63.58685639976818,
+          77.20885366266151
+        ]
+      },
+      "smg": {
+        "n": 1076,
+        "mean_index": [
+          179.14312267657994,
+          99.72118959107807,
+          63.23141263940521
+        ],
+        "center": [
+          -51.643122676579935,
+          2.662183853773385,
+          74.34282253222838
+        ]
+      }
+    },
+    "difference": "ca0e8a08eb7a19d8f313298f1b5cd897c927d9cfbb77b1afaff97af11feb99da",
+    "raw": "ba856bcc9e75129b5bb8dee44667d96176b65fd76b2804e7ee3173d07fefe1ca"
+  },
+  "ED09": {
+    "preserved": 0.5363461925329998,
+    "next_reversal": 0.41162539470661347,
+    "grid": [
+      [
+        -1.0,
+        -0.0,
+        0.0,
+        130.03700256347656
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        -89.44900512695312
+      ],
+      [
+        0.0,
+        0.0,
+        2.0,
+        -81.92400360107422
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "derivative_header": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -127.5
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        -127.5
+      ],
+      [
+        0.0,
+        0.0,
+        2.0,
+        -79.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "shape": [
+      256,
+      256,
+      80
+    ],
+    "inputs": [
+      {
+        "task": "cg",
+        "type": "Grey",
+        "file": "sub-009_T1w_LeftCingulateGyrus-GreyMatterBorder_roi.nii",
+        "sha": "eec343bba9df2bde77a6449714a36f7c8725f79192f289daf950c6317adb716b",
+        "positive": 2476,
+        "segments": null
+      },
+      {
+        "task": "cg",
+        "type": "White",
+        "file": "sub-009_T1w_LeftCingulateGyrus-WhiteMatterBorder_roi.nii",
+        "sha": "cdbe307d3b6c4f183fb8565b39b51d3d04548f3e4dc1b9b1a9f531ae7c4c17dd",
+        "positive": 2226,
+        "segments": null
+      },
+      {
+        "task": "sfg",
+        "type": "Grey",
+        "file": "sub-009_T1w_LeftSuperiorFrontalGyrus-GreyMatterBorder_roi.nii",
+        "sha": "a6b7fe169601fbced7565a04c77cd9bfde841bfcba9cc9999630f24381b86485",
+        "positive": 4203,
+        "segments": null
+      },
+      {
+        "task": "sfg",
+        "type": "White",
+        "file": "sub-009_T1w_LeftSuperiorFrontalGyrus-WhiteMatterBorder_roi.nii",
+        "sha": "93c75accc7330905603c903f06bdb6531045990c98b347de9af75bce15546fa3",
+        "positive": 3679,
+        "segments": null
+      },
+      {
+        "task": "smg",
+        "type": "Grey",
+        "file": "sub-009_T1w_LeftSupraMarginalGyrus-GreyMatterBorder_roi.nii",
+        "sha": "e5f31dd1e0b485fb63ea88fa934c2d9f0a01e4fb0af16f9c04ad97b5729523d3",
+        "positive": 565,
+        "segments": null
+      },
+      {
+        "task": "smg",
+        "type": "White",
+        "file": "sub-009_T1w_LeftSupraMarginalGyrus-WhiteMatterBorder_roi.nii",
+        "sha": "16914254f6b28ec0addab979fe0869f81a2b5481e5dd22e184a3598ea893a3c6",
+        "positive": 462,
+        "segments": null
+      }
+    ],
+    "labels": {
+      "cg": {
+        "n": 4655,
+        "mean_index": [
+          134.81611170784103,
+          115.19033297529538,
+          54.639957035445754
+        ],
+        "center": [
+          -4.779109144364469,
+          25.74132784834225,
+          27.35591046981729
+        ]
+      },
+      "sfg": {
+        "n": 7833,
+        "mean_index": [
+          140.89901697944595,
+          148.39678284182307,
+          63.47682880122559
+        ],
+        "center": [
+          -10.862014415969384,
+          58.94777771486994,
+          45.029654001376954
+        ]
+      },
+      "smg": {
+        "n": 1020,
+        "mean_index": [
+          179.8656862745098,
+          96.08823529411765,
+          60.29509803921569
+        ],
+        "center": [
+          -49.82868371103325,
+          6.639230167164527,
+          38.66619247735716
+        ]
+      }
+    },
+    "difference": "1c885129ebab416b6dd39f4f1029623cfe75897718852e4bc8b0c371e273b90f",
+    "raw": "65b07ead8a804c38afc5c7a9f8d3bf9f54d8241c9822d1d6a031f5e54f229614"
+  }
+}

@@ -1,0 +1,3786 @@
+{
+  "inputs": [
+    {
+      "id": "sub-C001",
+      "site": "SNSX",
+      "field_T": 7,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "sub-C002",
+      "site": "SNSX",
+      "field_T": 7,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "sub-C003",
+      "site": "SNSX",
+      "field_T": 7,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "sub-C004",
+      "site": "SNSX",
+      "field_T": 7,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "sub-C005",
+      "site": "SNSX",
+      "field_T": 7,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "sub-C006",
+      "site": "SNSX",
+      "field_T": 7,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "sub-C007",
+      "site": "SNSX",
+      "field_T": 7,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "sub-C008",
+      "site": "SNSX",
+      "field_T": 7,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "sub-C009",
+      "site": "SNSX",
+      "field_T": 7,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "sub-C010",
+      "site": "SNSX",
+      "field_T": 7,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "sub-C011",
+      "site": "SNSX",
+      "field_T": 7,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "sub-C012",
+      "site": "SNSX",
+      "field_T": 7,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI014",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI017",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI023",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI024",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI025",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI027",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI028",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI029",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI030",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI031",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI035",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI036",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI037",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI038",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI039",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI042",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI044",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI045",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI046",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI049",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI050",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI052",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI054",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI058",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI061",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI062",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI063",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI064",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI072",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI092",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI094",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI096",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI097",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI104",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI105",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI230",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI232",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI234",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI238",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI290",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI291",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI292",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI293",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI294",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI305",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI307",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI309",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI314",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI315",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI331",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI372",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI378",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI382",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI395",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI424",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI426",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI430",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI012",
+      "site": "HH",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI020",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI026",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI040",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI043",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI048",
+      "site": "HH",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI053",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI060",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI079",
+      "site": "HH",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI093",
+      "site": "HH",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI102",
+      "site": "HH",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI131",
+      "site": "HH",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI231",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI303",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI306",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI322",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI371",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI423",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-10678",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-10940",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-11044",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-11062",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-11082",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-11090",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-50013",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-50014",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-50021",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-50056",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-50058",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-50083",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-60001",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-60036",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-60038",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-60055",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-60072",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-60084",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-70021",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-70029",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-70046",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-70065",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-70083",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-10631",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-10708",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-50064",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-50075",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-60008",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-60011",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-70069",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "ucla-70077",
+      "site": "UCLA",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "T1",
+      "origin": "prior"
+    },
+    {
+      "id": "IXI014",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI014",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI017",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI017",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI023",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI023",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI024",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI024",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI025",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI025",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI027",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI027",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI028",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI028",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI029",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI029",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI030",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI030",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI031",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI031",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI035",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI035",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI036",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI036",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI037",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI037",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI038",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI038",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI039",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI039",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI042",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI042",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI044",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI044",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI045",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI045",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI046",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI046",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI049",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI049",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI050",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI050",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI052",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI052",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI054",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI054",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI058",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI058",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI061",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI061",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI062",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI062",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI063",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI063",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI064",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI064",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI072",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI072",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI092",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI092",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI094",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI094",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI096",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI096",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI097",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI097",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI104",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI104",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI105",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI105",
+      "site": "HH",
+      "field_T": 3,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI230",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI230",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI232",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI232",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI234",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI234",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI238",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI238",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI290",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI290",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI291",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI291",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI292",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI292",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI293",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI293",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI294",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI294",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI305",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI305",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI307",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI307",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI314",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI314",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI315",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI315",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI331",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI331",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI372",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI372",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI378",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI378",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI382",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI382",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI395",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI395",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI424",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI424",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI426",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI426",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI430",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI430",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "train",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI012",
+      "site": "HH",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI012",
+      "site": "HH",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI020",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI020",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI026",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI026",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI040",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI040",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI043",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI043",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI048",
+      "site": "HH",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI048",
+      "site": "HH",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI053",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI053",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI060",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI060",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI079",
+      "site": "HH",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI079",
+      "site": "HH",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI093",
+      "site": "HH",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI093",
+      "site": "HH",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI102",
+      "site": "HH",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI102",
+      "site": "HH",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI131",
+      "site": "HH",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI131",
+      "site": "HH",
+      "field_T": 3,
+      "split": "valid",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI231",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI231",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI303",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI303",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI306",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI306",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI322",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI322",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI371",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI371",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI423",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI423",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "valid",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI506",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI506",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI506",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI413",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI413",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI413",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI140",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI140",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI140",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI086",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI086",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI086",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI091",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI091",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI091",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI066",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI066",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI066",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI265",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI265",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI265",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI409",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI409",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI409",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI393",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI393",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI393",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI117",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI117",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI117",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI076",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI076",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI076",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI078",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI078",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI078",
+      "site": "Guys",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI252",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI252",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI252",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI354",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI354",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI354",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI329",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI329",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI329",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI386",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI386",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI386",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI258",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI258",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI258",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI276",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI276",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI276",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI453",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI453",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI453",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI259",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI259",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI259",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI257",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI257",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI257",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI274",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI274",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI274",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI296",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI296",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI296",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI444",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI444",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI444",
+      "site": "HH",
+      "field_T": 3,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI442",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI442",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI442",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI434",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI434",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI434",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI435",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI435",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI435",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI473",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI473",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI473",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI345",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI345",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI345",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI478",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI478",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI478",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI477",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI477",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI477",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI470",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI470",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI470",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI474",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI474",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI474",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI340",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI340",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI340",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI464",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI464",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI464",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI476",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI476",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "T2",
+      "origin": "ixi"
+    },
+    {
+      "id": "IXI476",
+      "site": "IOP",
+      "field_T": 1.5,
+      "split": "reg",
+      "contrast": "PD",
+      "origin": "ixi"
+    },
+    {
+      "id": "LEI01",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1map",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI01",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI02",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1map",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI02",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI03",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1map",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI03",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI04",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1map",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI04",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI05",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1map",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI05",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI06",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1map",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI06",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI07",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1map",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI07",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI08",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1map",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI08",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI09",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1map",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI09",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI10",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1map",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI10",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI11",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1map",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI11",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI12",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1map",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI12",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI13",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1map",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI13",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI14",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1map",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI14",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI15",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1map",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI15",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI16",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1map",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI16",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI17",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1map",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI17",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI18",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1map",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI18",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI19",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1map",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI19",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI20",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1map",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI20",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI21",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1map",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI21",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI22",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1map",
+      "origin": "leipzig"
+    },
+    {
+      "id": "LEI22",
+      "site": "LEI",
+      "field_T": 7,
+      "split": "reg",
+      "contrast": "T1",
+      "origin": "leipzig"
+    }
+  ],
+  "participants": {
+    "train": [
+      "IXI014",
+      "IXI017",
+      "IXI023",
+      "IXI024",
+      "IXI025",
+      "IXI027",
+      "IXI028",
+      "IXI029",
+      "IXI030",
+      "IXI031",
+      "IXI035",
+      "IXI036",
+      "IXI037",
+      "IXI038",
+      "IXI039",
+      "IXI042",
+      "IXI044",
+      "IXI045",
+      "IXI046",
+      "IXI049",
+      "IXI050",
+      "IXI052",
+      "IXI054",
+      "IXI058",
+      "IXI061",
+      "IXI062",
+      "IXI063",
+      "IXI064",
+      "IXI072",
+      "IXI092",
+      "IXI094",
+      "IXI096",
+      "IXI097",
+      "IXI104",
+      "IXI105",
+      "IXI230",
+      "IXI232",
+      "IXI234",
+      "IXI238",
+      "IXI290",
+      "IXI291",
+      "IXI292",
+      "IXI293",
+      "IXI294",
+      "IXI305",
+      "IXI307",
+      "IXI309",
+      "IXI314",
+      "IXI315",
+      "IXI331",
+      "IXI372",
+      "IXI378",
+      "IXI382",
+      "IXI395",
+      "IXI424",
+      "IXI426",
+      "IXI430",
+      "sub-C001",
+      "sub-C002",
+      "sub-C003",
+      "sub-C004",
+      "sub-C005",
+      "sub-C006",
+      "sub-C007",
+      "sub-C008",
+      "sub-C009",
+      "sub-C010",
+      "sub-C011",
+      "sub-C012",
+      "ucla-10678",
+      "ucla-10940",
+      "ucla-11044",
+      "ucla-11062",
+      "ucla-11082",
+      "ucla-11090",
+      "ucla-50013",
+      "ucla-50014",
+      "ucla-50021",
+      "ucla-50056",
+      "ucla-50058",
+      "ucla-50083",
+      "ucla-60001",
+      "ucla-60036",
+      "ucla-60038",
+      "ucla-60055",
+      "ucla-60072",
+      "ucla-60084",
+      "ucla-70021",
+      "ucla-70029",
+      "ucla-70046",
+      "ucla-70065",
+      "ucla-70083"
+    ],
+    "valid": [
+      "IXI012",
+      "IXI020",
+      "IXI026",
+      "IXI040",
+      "IXI043",
+      "IXI048",
+      "IXI053",
+      "IXI060",
+      "IXI079",
+      "IXI093",
+      "IXI102",
+      "IXI131",
+      "IXI231",
+      "IXI303",
+      "IXI306",
+      "IXI322",
+      "IXI371",
+      "IXI423",
+      "ucla-10631",
+      "ucla-10708",
+      "ucla-50064",
+      "ucla-50075",
+      "ucla-60008",
+      "ucla-60011",
+      "ucla-70069",
+      "ucla-70077"
+    ],
+    "reg": [
+      "IXI066",
+      "IXI076",
+      "IXI078",
+      "IXI086",
+      "IXI091",
+      "IXI117",
+      "IXI140",
+      "IXI252",
+      "IXI257",
+      "IXI258",
+      "IXI259",
+      "IXI265",
+      "IXI274",
+      "IXI276",
+      "IXI296",
+      "IXI329",
+      "IXI340",
+      "IXI345",
+      "IXI354",
+      "IXI386",
+      "IXI393",
+      "IXI409",
+      "IXI413",
+      "IXI434",
+      "IXI435",
+      "IXI442",
+      "IXI444",
+      "IXI453",
+      "IXI464",
+      "IXI470",
+      "IXI473",
+      "IXI474",
+      "IXI476",
+      "IXI477",
+      "IXI478",
+      "IXI506",
+      "LEI01",
+      "LEI02",
+      "LEI03",
+      "LEI04",
+      "LEI05",
+      "LEI06",
+      "LEI07",
+      "LEI08",
+      "LEI09",
+      "LEI10",
+      "LEI11",
+      "LEI12",
+      "LEI13",
+      "LEI14",
+      "LEI15",
+      "LEI16",
+      "LEI17",
+      "LEI18",
+      "LEI19",
+      "LEI20",
+      "LEI21",
+      "LEI22"
+    ]
+  },
+  "historical_protected": [
+    "IXI002",
+    "IXI012",
+    "IXI013",
+    "IXI014",
+    "IXI015",
+    "IXI016",
+    "IXI017",
+    "IXI019",
+    "IXI020",
+    "IXI021",
+    "IXI022",
+    "IXI023",
+    "IXI024",
+    "IXI025",
+    "IXI026",
+    "IXI027",
+    "IXI028",
+    "IXI029",
+    "IXI030",
+    "IXI031",
+    "IXI033",
+    "IXI034",
+    "IXI035",
+    "IXI036",
+    "IXI037",
+    "IXI038",
+    "IXI039",
+    "IXI040",
+    "IXI041",
+    "IXI042",
+    "IXI043",
+    "IXI044",
+    "IXI045",
+    "IXI046",
+    "IXI048",
+    "IXI049",
+    "IXI050",
+    "IXI051",
+    "IXI052",
+    "IXI053",
+    "IXI054",
+    "IXI055",
+    "IXI056",
+    "IXI057",
+    "IXI058",
+    "IXI059",
+    "IXI060",
+    "IXI061",
+    "IXI062",
+    "IXI063",
+    "IXI064",
+    "IXI067",
+    "IXI072",
+    "IXI079",
+    "IXI080",
+    "IXI083",
+    "IXI092",
+    "IXI093",
+    "IXI094",
+    "IXI095",
+    "IXI096",
+    "IXI097",
+    "IXI102",
+    "IXI104",
+    "IXI105",
+    "IXI126",
+    "IXI127",
+    "IXI128",
+    "IXI130",
+    "IXI131",
+    "IXI132",
+    "IXI136",
+    "IXI137",
+    "IXI230",
+    "IXI231",
+    "IXI232",
+    "IXI233",
+    "IXI234",
+    "IXI238",
+    "IXI290",
+    "IXI291",
+    "IXI292",
+    "IXI293",
+    "IXI294",
+    "IXI303",
+    "IXI305",
+    "IXI306",
+    "IXI307",
+    "IXI309",
+    "IXI310",
+    "IXI314",
+    "IXI315",
+    "IXI322",
+    "IXI331",
+    "IXI332",
+    "IXI371",
+    "IXI372",
+    "IXI373",
+    "IXI378",
+    "IXI382",
+    "IXI388",
+    "IXI395",
+    "IXI423",
+    "IXI424",
+    "IXI425",
+    "IXI426",
+    "IXI427",
+    "IXI430",
+    "chu-01",
+    "chu-02",
+    "chu-03",
+    "chu-04",
+    "chu-05",
+    "chu-06",
+    "chu-07",
+    "chu-08",
+    "chu-09",
+    "chu-10",
+    "chu-11",
+    "chu-12",
+    "chu-13",
+    "chu-14",
+    "chu-15",
+    "chu-16",
+    "chu-17",
+    "chu-18",
+    "chu-19",
+    "chu-20",
+    "cobra-1",
+    "cobra-2",
+    "cobra-3",
+    "cobra-4",
+    "cobra-5",
+    "prisma-01",
+    "sub-087",
+    "sub-093",
+    "sub-103",
+    "sub-106",
+    "sub-107",
+    "sub-113",
+    "sub-115",
+    "sub-116",
+    "sub-118",
+    "sub-120",
+    "sub-122",
+    "sub-124",
+    "sub-125",
+    "sub-126",
+    "sub-127",
+    "sub-128",
+    "sub-131",
+    "sub-132",
+    "sub-133",
+    "sub-135",
+    "sub-136",
+    "sub-138",
+    "sub-139",
+    "sub-141",
+    "sub-145",
+    "sub-146",
+    "sub-147",
+    "sub-148",
+    "sub-149",
+    "sub-150",
+    "sub-151",
+    "sub-152",
+    "sub-153",
+    "sub-156",
+    "sub-157",
+    "sub-158",
+    "sub-161",
+    "sub-162",
+    "sub-163",
+    "sub-168",
+    "sub-C001",
+    "sub-C002",
+    "sub-C003",
+    "sub-C004",
+    "sub-C005",
+    "sub-C006",
+    "sub-C007",
+    "sub-C008",
+    "sub-C009",
+    "sub-C010",
+    "sub-C011",
+    "sub-C012",
+    "sub-C013",
+    "sub-C015",
+    "sub-C016",
+    "sub-C018",
+    "sub-C019",
+    "sub-C020",
+    "sub-C021",
+    "sub-C022",
+    "sub-C023",
+    "sub-C024",
+    "sub-C025",
+    "sub-C026",
+    "sub-C027",
+    "sub-C028",
+    "sub-C029",
+    "sub-C030",
+    "sub-C031",
+    "sub-C032",
+    "sub-C033",
+    "sub-C034",
+    "ucla-10631",
+    "ucla-10678",
+    "ucla-10708",
+    "ucla-10940",
+    "ucla-11044",
+    "ucla-11062",
+    "ucla-11082",
+    "ucla-11090",
+    "ucla-11112",
+    "ucla-11128",
+    "ucla-50010",
+    "ucla-50013",
+    "ucla-50014",
+    "ucla-50021",
+    "ucla-50023",
+    "ucla-50056",
+    "ucla-50058",
+    "ucla-50064",
+    "ucla-50075",
+    "ucla-50083",
+    "ucla-60001",
+    "ucla-60008",
+    "ucla-60011",
+    "ucla-60036",
+    "ucla-60038",
+    "ucla-60055",
+    "ucla-60065",
+    "ucla-60068",
+    "ucla-60072",
+    "ucla-60084",
+    "ucla-70004",
+    "ucla-70010",
+    "ucla-70021",
+    "ucla-70029",
+    "ucla-70046",
+    "ucla-70061",
+    "ucla-70065",
+    "ucla-70069",
+    "ucla-70077",
+    "ucla-70083"
+  ],
+  "ixi_index": {
+    "T1": "f2325fcd97d59d7f917a02826491bda47d8c39bdb398a4cf4e07c1b92f7d39ca",
+    "T2": "a368f3f10e14a510cc8c370702f5778387da519b01cd183c66198793c07db8da",
+    "PD": "5ba40737251c06120ba5277ecdc1f6b5ba2e8d42383f78f53a24c5cd16a77f1c"
+  },
+  "note": "No training or development subject may enter either test. Within IXI sample 12 previously unused people per center from complete T1/T2/PD pairs, fixed hash order."
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "brain-fov-reader-1",
+  "version": "d6c4d0f1d7a9b890cbffaadce160ed58bdf9d738a41f7d544ae088c1564f0099",
+  "sha256": "100494d0d340835826caf7d2c0a6cad057f9b12fef32274ade49d34fc921f8f5",
+  "primary": "2ba6d8faa485ce67dee6dc1f3b7a9840b914637bed0ed2383aa66bdb03e1bf21",
+  "sizes": {
+    "NFBS": 125,
+    "LHSCPD": 40,
+    "SNSX": 20
+  },
+  "geometry": "RAS+ centre mm, xyz extrinsic Euler degrees. 220 mm square. 3 mm contiguous. 55 axial or 51 sagittal. All cases assigned. Reader may abstain. No automatic labels."
+}

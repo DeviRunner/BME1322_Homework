@@ -1,0 +1,62 @@
+{
+  "UNC01_s2_aligned3.nii.gz": {
+    "filename": "dataset/Aligned/sub-01/ses-1/anat/sub-01_ses-1_T1w_defaced_registered.nii.gz",
+    "crc32": 1205291178,
+    "bytes": 75037971,
+    "sha": "393a6b1f1b5077c2ef974589df3361ecd4fa96f1be424e8f5a765200bdb5fe18"
+  },
+  "UNC02_s2_aligned3.nii.gz": {
+    "filename": "dataset/Aligned/sub-02/ses-1/anat/sub-02_ses-1_T1w_defaced_registered.nii.gz",
+    "crc32": 2244006465,
+    "bytes": 73764389,
+    "sha": "7714512f468826ef21bda2400762ff0d689a5fc539e17f09003187c5c22df445"
+  },
+  "UNC03_s2_aligned3.nii.gz": {
+    "filename": "dataset/Aligned/sub-03/ses-1/anat/sub-03_ses-1_T1w_defaced_registered.nii.gz",
+    "crc32": 1096189510,
+    "bytes": 75454465,
+    "sha": "b4fe5cba79546d4f42d5db9ad68a13140dc40a4a42181311826b35e84189e9c4"
+  },
+  "UNC04_s2_aligned3.nii.gz": {
+    "filename": "dataset/Aligned/sub-04/ses-1/anat/sub-04_ses-1_T1w_defaced_registered.nii.gz",
+    "crc32": 2747802720,
+    "bytes": 78146157,
+    "sha": "894385a41f41a9c27457a02fb62b474fe166fbb6042fe88bc3c9f20745afe333"
+  },
+  "UNC05_s2_aligned3.nii.gz": {
+    "filename": "dataset/Aligned/sub-05/ses-1/anat/sub-05_ses-1_T1w_defaced_registered.nii.gz",
+    "crc32": 2180735158,
+    "bytes": 78422552,
+    "sha": "665aee00fe31f3267644a619d251cac1101d65d1a30e5f20f785644a5dda81b7"
+  },
+  "UNC06_s2_aligned3.nii.gz": {
+    "filename": "dataset/Aligned/sub-06/ses-1/anat/sub-06_ses-1_T1w_defaced_registered.nii.gz",
+    "crc32": 3145569784,
+    "bytes": 76967929,
+    "sha": "47567701885cc1cb4ce120094b084c43979108fc540de19d829fd15e1c17e679"
+  },
+  "UNC07_s2_aligned3.nii.gz": {
+    "filename": "dataset/Aligned/sub-07/ses-1/anat/sub-07_ses-1_T1w_defaced_registered.nii.gz",
+    "crc32": 3845528201,
+    "bytes": 77503107,
+    "sha": "6ba26e177488cb827fcb7da0fa1043f290745b27adc8a746e4e90b93b54e13c4"
+  },
+  "UNC08_s2_aligned3.nii.gz": {
+    "filename": "dataset/Aligned/sub-08/ses-1/anat/sub-08_ses-1_T1w_defaced_registered.nii.gz",
+    "crc32": 2417559936,
+    "bytes": 77607884,
+    "sha": "d11ddbac20c584a26c4661fb87f1a9bec2cbc73d01dbdfee736736b4b224e250"
+  },
+  "UNC09_s2_aligned3.nii.gz": {
+    "filename": "dataset/Aligned/sub-09/ses-1/anat/sub-09_ses-1_T1w_defaced_registered.nii.gz",
+    "crc32": 610830602,
+    "bytes": 76099004,
+    "sha": "f3515468852981c6468f9ace036c20adcd806a00892a499f8c0e6804d0a9aebd"
+  },
+  "UNC10_s2_aligned3.nii.gz": {
+    "filename": "dataset/Aligned/sub-10/ses-1/anat/sub-10_ses-1_T1w_defaced_registered.nii.gz",
+    "crc32": 3591365077,
+    "bytes": 77231933,
+    "sha": "6537993c11a7c077bb9068c29d76a7b88935cbecaec67c3c6d38e34ee3414362"
+  }
+}

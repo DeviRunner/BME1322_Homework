@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逐层复核 · Atlas MRI</title>
+<style>
+:root{color-scheme:dark;font:15px/1.6 "Segoe UI","Microsoft YaHei UI",sans-serif;--edge:#284255;--teal:#6ee7cf;--sub:#aec1d0;--gold:#ffd178;--card:#102334}
+*{box-sizing:border-box}body{margin:0;background:#081520;color:#f5fbff;font-variant-numeric:tabular-nums}
+header{border-bottom:1px solid var(--edge);background:#0d1e2c}
+.row,main{width:min(1160px,94%);margin:auto}
+.row,.bar,.switch,.controls,.toolbar{display:flex;align-items:center;gap:12px}
+.row{padding:14px 0}.row strong{font-size:20px;color:var(--teal)}.row a{margin-left:auto}
+a{color:var(--teal);text-underline-offset:4px}h1,h2,p{margin:0}h1{font-size:23px}h2{font-size:18px}
+main{padding:18px 0}.bar{justify-content:space-between;margin-bottom:14px;flex-wrap:wrap}
+small,.caption,.row span,label,dt{color:var(--sub);font-size:13px}
+.controls{flex-wrap:wrap}.controls label{display:flex;gap:8px;align-items:center}
+select,button,.button{font:600 14px inherit;font-family:inherit;font-size:14px;line-height:1.4;border:1px solid #365469;
+ padding:8px 12px;border-radius:7px;background:#102535;color:#e7f6ff;cursor:pointer;min-height:38px}
+button:disabled{filter:grayscale(1);opacity:.45;cursor:not-allowed}button:hover:not(:disabled),select:hover{background:#1b3849}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 325px;gap:18px}
+.board,aside{border-radius:12px;overflow:hidden;background:var(--card);border:1px solid var(--edge);min-width:0}
+.toolbar,.switch{padding:10px 17px;justify-content:space-between}.switch input{min-width:60px;width:100%;flex:1}
+.toolbar label{display:flex;align-items:center;gap:6px}input{accent-color:var(--teal)}
+.plane{background:#02070c;position:relative;display:flex;align-items:center;justify-content:center;min-height:335px;flex:1}
+.board{display:flex;flex-direction:column}.plane .dir{position:absolute;font:14px Consolas;color:#a8becc}
+.film{width:min(100% - 76px,max(290px,100vh - 334px),580px);position:relative;aspect-ratio:1/1;overflow:hidden}
+.film img{width:1900%;position:absolute;height:100%;top:0;display:block}
+#estimated,#manual{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);filter:drop-shadow(0 0 2px #000)}
+#estimated{width:20px;height:20px;border:2px solid #74eeff;border-radius:50%}
+#manual{font:bold 28px/1 Arial;color:var(--gold)}
+.blue{color:#74eeff}.gold{color:var(--gold)}
+#thumbs{display:grid;grid-template-columns:repeat(19,1fr);gap:3px;margin:10px 10px 0}
+#thumbs button{padding:0;min-height:0;border:1.5px solid transparent;aspect-ratio:1/1;background-color:black;border-radius:4px;background-size:1900% 100%;position:relative}
+#thumbs button.active{border-color:var(--teal)}#thumbs button.hit:after{content:"";position:absolute;background:var(--gold);width:5px;height:5px;top:2px;right:2px;border-radius:50%}
+aside{padding:17px;display:flex;flex-direction:column;gap:12px}
+.big{font-size:34px;font-weight:650;line-height:1.3}.big span{font-size:16px;color:var(--sub)}
+.notice{background:#182f40;border-radius:7px;padding:9px 12px;color:#d3e6f2;font-size:14px}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px;font-size:14px}
+dd{margin:0;text-align:right}.button{background:var(--teal);color:#0a2830;display:block;text-align:center;font-weight:bold;text-decoration:none;border:none;margin-top:auto}
+aside button{width:100%}
+footer{padding:13px 0;color:#93acbf;font-size:12px}
+#warning{color:#f5cd92}
+@media(max-width:890px){.wrap{grid-template-columns:1fr}.controls{gap:8px}.controls label{display:grid;gap:1px}aside{gap:10px}.film{width:min(100% - 54px,470px)}.plane{min-height:310px}}
+@media(max-width:550px){.row span{display:none}.controls{width:100%;display:grid;grid-template-columns:1fr 1fr}.controls label,select{width:100%;min-width:0}#thumbs{grid-template-columns:repeat(10,1fr)}.switch{padding:9px;gap:7px}button{padding:7px 9px}.switch button{font-size:13px}.toolbar{font-size:13px;gap:5px}.film{width:calc(100% - 50px)}}
+</style>
+</head>
+<body>
+<header><div class="row"><strong>Atlas MRI</strong><span>人工标志对照　/　独立实验</span><a href="../../../Atlas-MRI-indirect.html">返回实验报告</a></div></header>
+<main>
+ <div class="bar"><h1>逐层复核</h1><div class="controls">
+  <label>目标<select id="key"><option value="pineal">松果体</option><option value="pmj">中脑脑桥交界</option></select></label>
+  <label>队列<select id="group"><option value="SNSX">SNSX · 7 T</option><option value="LHSCPD">LHSCPD · 1.5 T 增强</option></select></label>
+  <label>受试者<select id="id"></select></label>
+  <label>头位<select id="pose"><option value="1">第 1 次</option><option value="2">第 2 次</option><option value="3">第 3 次</option></select></label>
+ </div></div>
+ <div class="wrap">
+ <div class="board">
+  <div class="toolbar"><strong id="index"></strong><label><input type="checkbox" id="overlay" checked>显示所在层标记</label></div>
+  <div class="plane" id="plane">
+    <span class="dir" style="top:4px">S</span><span class="dir" style="bottom:4px">I</span>
+    <span class="dir" style="left:8px">A</span><span class="dir" style="right:8px">P</span>
+    <div class="film" id="film"><img id="strip" alt="按封存规划采集的矢状位层组" draggable="false"><i id="estimated"></i><span id="manual">+</span></div>
+  </div>
+  <div id="thumbs"></div>
+  <div class="switch"><button id="prev">上一层</button><input type="range" min="1" max="19" value="10" aria-label="层号" id="layer"><button id="next">下一层</button><button id="home">推荐层</button></div>
+ </div>
+ <aside>
+  <h2 id="case"></h2>
+  <div><small>三维中心误差</small><div class="big" id="tre"></div></div>
+  <dl id="attrs"></dl>
+  <div class="notice" id="status"></div>
+  <button id="jump">查看人工点所在层</button>
+  <p class="caption"><b class="blue">○ 估计中心</b> 只在第 10 层显示。<b class="gold">＋ 人工点</b> 仅在该点确实落入当前层时出现。两者均为评分叠加。</p>
+  <p id="warning" class="caption"></p>
+  <a class="button" id="download" download>下载当前层组　NIfTI</a>
+ </aside>
+ </div>
+ <footer>滚动鼠标或按方向键切换层面。共 360 组、6,840 层。仅在本机读取图像，保留同一目录下的 layers 和 nifti 文件夹。原始影像与人工点署名见实验报告。</footer>
+</main>
+<script>
+const records=__VOLUMES__,el=s=>document.getElementById(s);
+let r,hit=0,active=10;
+function move(i){
+ active=Math.min(19,Math.max(1,i));el("layer").value=active;
+ el("strip").style.left=((1-active)*100)+"%";
+ el("index").textContent="矢状位　"+active+" / 19";
+ el("manual").hidden=active!==hit||!el("overlay").checked;
+ el("estimated").hidden=active!==10||!el("overlay").checked;
+ el("prev").disabled=active===1;el("next").disabled=active===19;
+ for(const [j,b] of [...el("thumbs").children].entries()){
+   b.classList.toggle("active",active===j+1);b.setAttribute("aria-pressed",String(active===j+1));
+ }
+}
+function load(){
+ r=records.find(a=>a.cohort===el("group").value&&a.target===el("key").value&&a.trial===+el("pose").value&&a.id===el("id").value);
+ const [w,h]=r.fov,s="layers/"+r.uid+".png";
+ hit=(Math.abs(r.du)<=w/2&&Math.abs(r.dv)<=h/2&&Math.abs(r.dn)<=9.5)?Math.min(19,Math.max(1,Math.round(10+r.dn))):0;
+ el("manual").style.left=(50+r.du/w*100)+"%";el("manual").style.top=(50-r.dv/h*100)+"%";
+ el("film").style.aspectRatio=w+"/"+h;el("strip").src=s;
+ el("thumbs").replaceChildren();
+ for(let j=1;j<=19;j++){
+   const b=document.createElement("button");
+   b.setAttribute("aria-label","第 "+j+" 层");b.title="第 "+j+" 层";
+   b.style.backgroundImage="url("+s+")";b.style.backgroundPosition=(j-1)*100/18+"% 50%";
+   b.onclick=()=>move(j);b.classList.toggle("hit",hit===j);el("thumbs").append(b);
+ }
+ el("case").textContent=el("key").selectedOptions[0].text+" · "+r.id;
+ el("tre").innerHTML=r.tre.toFixed(2)+" <span>mm</span>";
+ const values=[["视野",w+" × "+h+" mm"],["层厚 / 层数","1 mm / 19 层"],["法向偏移",Math.abs(r.dn).toFixed(2)+" mm"],
+ ["面内偏移",Math.hypot(r.du,r.dv).toFixed(2)+" mm"],["局部修正",r.shift.toFixed(2)+" mm"],["推荐层","第 10 层"]];
+ el("attrs").innerHTML=values.map(([k,v])=>"<dt>"+k+"</dt><dd>"+v+"</dd>").join("");
+ el("status").textContent=hit===10?"推荐层覆盖人工标志点。":hit?"人工标志点在第 "+hit+" 层，距推荐层 "+Math.abs(hit-10)+" 层。":"人工标志点超出本次层组范围。";
+ el("warning").textContent=r.review?"原配准程序提示本次头位需要复核。":"原配准程序未触发复核提示。";
+ el("jump").disabled=!hit;
+ const a=el("download");a.href="nifti/"+r.uid+".nii.gz";a.download=[r.cohort,r.id,r.trial,r.target].join("_")+".nii.gz";
+ move(10);
+}
+function list(){
+ const ids=new Set(records.filter(x=>x.cohort===el("group").value).map(x=>x.id));
+ el("id").replaceChildren(...[...ids].map(id=>new Option(id,id)));load();
+}
+for(const id of ["key","id","pose"])el(id).onchange=load;
+el("group").onchange=list;el("layer").oninput=e=>move(+e.target.value);
+el("overlay").onchange=()=>move(active);el("prev").onclick=()=>move(active-1);el("next").onclick=()=>move(active+1);
+el("home").onclick=()=>move(10);el("jump").onclick=()=>{if(hit)move(hit)};
+el("plane").addEventListener("wheel",e=>{e.preventDefault();move(active+Math.sign(e.deltaY))},{passive:false});
+document.addEventListener("keydown",e=>{
+ if(["INPUT","SELECT"].includes(e.target.tagName))return;
+ if(["ArrowLeft","ArrowRight"].includes(e.key)){e.preventDefault();move(active+(e.key==="ArrowRight"?1:-1))}
+});
+list();el("id").value="sub-C021";el("pose").value="2";load();
+</script></body></html>
